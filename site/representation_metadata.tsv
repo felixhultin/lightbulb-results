@@ -1,0 +1,11 @@
+model	family	source_model	representation	protocol	cohort
+llama__legacy_definition_crop	decoder	llama	prompt_generate_definition_sbert	legacy_definition_crop	representation-specific paired words
+llama__hidden_state	decoder	llama	prompt_last_token	hidden_state	representation-specific paired words
+llama__definition_fixed_padding	decoder	llama	prompt_generate_definition_sbert	definition_fixed_padding	representation-specific paired words
+qwen__definition_fixed_padding	decoder	qwen	prompt_generate_definition_sbert	definition_fixed_padding	representation-specific paired words
+FacebookAI_xlm-roberta-base	encoder	FacebookAI_xlm-roberta-base	last	encoder_hidden_state	matched six models
+FacebookAI_xlm-roberta-large	encoder	FacebookAI_xlm-roberta-large	last	encoder_hidden_state	matched six models
+google-bert_bert-base-uncased	encoder	google-bert_bert-base-uncased	last	encoder_hidden_state	matched six models
+pierluigic_xl-lexeme	encoder	pierluigic_xl-lexeme	last	encoder_hidden_state	matched six models
+llama	decoder	llama	target_span_mean	hidden_state	matched six models
+qwen	decoder	qwen	target_span_mean	hidden_state	matched six models

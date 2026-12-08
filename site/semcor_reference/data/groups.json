@@ -1,0 +1,162 @@
+[
+  {
+    "id": 0,
+    "corpus": "semcor",
+    "model": "xlmr_base",
+    "model_repository": "FacebookAI/xlm-roberta-base",
+    "method": "first",
+    "dimension": 768,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+    "id": 1,
+    "corpus": "semcor",
+    "model": "xlmr_base",
+    "model_repository": "FacebookAI/xlm-roberta-base",
+    "method": "last4",
+    "dimension": 768,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+    "id": 2,
+    "corpus": "semcor",
+    "model": "xlmr_base",
+    "model_repository": "FacebookAI/xlm-roberta-base",
+    "method": "last",
+    "dimension": 768,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+    "id": 3,
+    "corpus": "semcor",
+    "model": "xlmr_large",
+    "model_repository": "FacebookAI/xlm-roberta-large",
+    "method": "first",
+    "dimension": 1024,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389"
+  },
+  {
+    "id": 4,
+    "corpus": "semcor",
+    "model": "xlmr_large",
+    "model_repository": "FacebookAI/xlm-roberta-large",
+    "method": "last4",
+    "dimension": 1024,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389"
+  },
+  {
+    "id": 5,
+    "corpus": "semcor",
+    "model": "xlmr_large",
+    "model_repository": "FacebookAI/xlm-roberta-large",
+    "method": "last",
+    "dimension": 1024,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389"
+  },
+  {
+    "id": 6,
+    "corpus": "semcor",
+    "model": "bert",
+    "model_repository": "google-bert/bert-base-uncased",
+    "method": "first",
+    "dimension": 768,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  {
+    "id": 7,
+    "corpus": "semcor",
+    "model": "bert",
+    "model_repository": "google-bert/bert-base-uncased",
+    "method": "last4",
+    "dimension": 768,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  {
+    "id": 8,
+    "corpus": "semcor",
+    "model": "bert",
+    "model_repository": "google-bert/bert-base-uncased",
+    "method": "last",
+    "dimension": 768,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  {
+    "id": 9,
+    "corpus": "semcor",
+    "model": "xl_lexeme",
+    "model_repository": "pierluigic/xl-lexeme",
+    "method": "last",
+    "dimension": 1024,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "c9f85c6f05b85bc7c5014b5c23846f4467476263"
+  },
+  {
+    "id": 10,
+    "corpus": "semcor",
+    "model": "llama",
+    "model_repository": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "target_span_mean",
+    "dimension": 4096,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  {
+    "id": 11,
+    "corpus": "semcor",
+    "model": "llama",
+    "model_repository": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "prompt_last_token",
+    "dimension": 4096,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  {
+    "id": 12,
+    "corpus": "semcor",
+    "model": "llama",
+    "model_repository": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "prompt_generate_definition_sbert",
+    "dimension": 384,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  {
+    "id": 13,
+    "corpus": "semcor",
+    "model": "qwen",
+    "model_repository": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "target_span_mean",
+    "dimension": 3584,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  {
+    "id": 14,
+    "corpus": "semcor",
+    "model": "qwen",
+    "model_repository": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "prompt_last_token",
+    "dimension": 3584,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  {
+    "id": 15,
+    "corpus": "semcor",
+    "model": "qwen",
+    "model_repository": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "prompt_generate_definition_sbert",
+    "dimension": 384,
+    "protocol": "gold_semcor_v2_padding_fixed",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+  }
+]

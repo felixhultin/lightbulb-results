@@ -1,0 +1,139 @@
+corpus	pos	model	metric	high_words	low_words	variant	target_model	target_method	model_method	pos_display	corpus_display	strategy	statistical_test	test_p_value	top_stability_n	bottom_stability_n	joint_stability_n	test_statistic
+ccoha	ADJ	FacebookAI_xlm-roberta-base	prt	33	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	adj	CCOHA	sense_count	cohen-d		10	10	10	0.6250626250414284
+ccoha	ADJ	FacebookAI_xlm-roberta-large	prt	33	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	adj	CCOHA	sense_count	cohen-d		10	10	10	0.6405651207138968
+ccoha	ADJ	google-bert_bert-base-uncased	prt	33	100	raw	google-bert_bert-base-uncased	last	BERT base	adj	CCOHA	sense_count	cohen-d		13	13	13	1.2129731644540607
+ccoha	ADJ	llama	prt	33	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	adj	CCOHA	sense_count	cohen-d		14	13	14	0.6207900127494631
+ccoha	ADJ	llama__hidden_state	prt	33	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	adj	CCOHA	sense_count	cohen-d		19	19	19	-0.2626846625752725
+ccoha	ADJ	llama__legacy_definition_crop	prt	33	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	adj	CCOHA	sense_count	cohen-d		13	12	13	0.7478150237458379
+ccoha	ADJ	pierluigic_xl-lexeme	prt	33	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	adj	CCOHA	sense_count	cohen-d		13	11	13	2.4941779519956446
+ccoha	ADJ	qwen	prt	33	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	adj	CCOHA	sense_count	cohen-d		12	12	12	0.936821108323072
+ccoha	ADJ	qwen__definition_fixed_padding	prt	33	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	adj	CCOHA	sense_count	cohen-d		13	13	13	1.1378987799157694
+ccoha	ADV	FacebookAI_xlm-roberta-base	prt	8	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	adv	CCOHA	sense_count	cohen-d		10	10	10	0.341788092714798
+ccoha	ADV	FacebookAI_xlm-roberta-large	prt	8	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	adv	CCOHA	sense_count	cohen-d		12	10	12	0.10673072600945992
+ccoha	ADV	google-bert_bert-base-uncased	prt	8	100	raw	google-bert_bert-base-uncased	last	BERT base	adv	CCOHA	sense_count	cohen-d		13	13	13	-0.8070388041417887
+ccoha	ADV	llama	prt	8	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	adv	CCOHA	sense_count	cohen-d		18	14	18	-0.4204976033568933
+ccoha	ADV	llama__hidden_state	prt	8	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	adv	CCOHA	sense_count	cohen-d		20	16	20	-1.0084957940479318
+ccoha	ADV	llama__legacy_definition_crop	prt	8	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	adv	CCOHA	sense_count	cohen-d		12	12	12	0.12691017188078163
+ccoha	ADV	pierluigic_xl-lexeme	prt	8	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	adv	CCOHA	sense_count	cohen-d		14	12	14	0.5724056666950045
+ccoha	ADV	qwen	prt	8	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	adv	CCOHA	sense_count	cohen-d		18	12	18	-0.43967286613670936
+ccoha	ADV	qwen__definition_fixed_padding	prt	8	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	adv	CCOHA	sense_count	cohen-d		13	13	13	0.4253119420568603
+ccoha	NOUN	FacebookAI_xlm-roberta-base	prt	100	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	noun	CCOHA	sense_count	cohen-d		10	10	10	1.2016306464284374
+ccoha	NOUN	FacebookAI_xlm-roberta-large	prt	100	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	noun	CCOHA	sense_count	cohen-d		10	11	11	1.0729210957868418
+ccoha	NOUN	google-bert_bert-base-uncased	prt	100	100	raw	google-bert_bert-base-uncased	last	BERT base	noun	CCOHA	sense_count	cohen-d		14	13	14	1.996558975301059
+ccoha	NOUN	llama	prt	100	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	noun	CCOHA	sense_count	cohen-d		14	13	14	1.2513968477879356
+ccoha	NOUN	llama__hidden_state	prt	100	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	noun	CCOHA	sense_count	cohen-d		20	19	20	-0.1252935733360365
+ccoha	NOUN	llama__legacy_definition_crop	prt	100	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	noun	CCOHA	sense_count	cohen-d		12	13	13	1.6449863121070603
+ccoha	NOUN	pierluigic_xl-lexeme	prt	100	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	noun	CCOHA	sense_count	cohen-d		12	11	12	2.096553705428499
+ccoha	NOUN	qwen	prt	100	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	noun	CCOHA	sense_count	cohen-d		12	12	12	0.6430399442572329
+ccoha	NOUN	qwen__definition_fixed_padding	prt	100	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	noun	CCOHA	sense_count	cohen-d		13	12	13	1.91787039015559
+ccoha	VERB	FacebookAI_xlm-roberta-base	prt	100	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	verb	CCOHA	sense_count	cohen-d		10	10	10	0.617003836621698
+ccoha	VERB	FacebookAI_xlm-roberta-large	prt	100	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	verb	CCOHA	sense_count	cohen-d		10	10	10	0.8849427519272395
+ccoha	VERB	google-bert_bert-base-uncased	prt	100	100	raw	google-bert_bert-base-uncased	last	BERT base	verb	CCOHA	sense_count	cohen-d		15	13	15	1.7232083518481898
+ccoha	VERB	llama	prt	100	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	verb	CCOHA	sense_count	cohen-d		14	14	14	0.5700011706634635
+ccoha	VERB	llama__hidden_state	prt	100	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	verb	CCOHA	sense_count	cohen-d		18	18	18	-0.05459517811709591
+ccoha	VERB	llama__legacy_definition_crop	prt	100	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	verb	CCOHA	sense_count	cohen-d		12	12	12	0.8070185889758503
+ccoha	VERB	pierluigic_xl-lexeme	prt	100	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	verb	CCOHA	sense_count	cohen-d		13	11	13	2.2535635001072145
+ccoha	VERB	qwen	prt	100	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	verb	CCOHA	sense_count	cohen-d		12	12	12	0.6476772034865934
+ccoha	VERB	qwen__definition_fixed_padding	prt	100	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	verb	CCOHA	sense_count	cohen-d		13	13	13	0.8920926492421678
+reddit-2015	ADJ	FacebookAI_xlm-roberta-base	prt	2	36	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	adj	Reddit 2015	sense_count	cohen-d		12	10	12	0.8949068617477257
+reddit-2015	ADJ	FacebookAI_xlm-roberta-large	prt	2	36	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	adj	Reddit 2015	sense_count	cohen-d		12	10	12	-0.2971698545755738
+reddit-2015	ADJ	google-bert_bert-base-uncased	prt	2	36	raw	google-bert_bert-base-uncased	last	BERT base	adj	Reddit 2015	sense_count	cohen-d		11	13	13	0.6503927360059913
+reddit-2015	ADJ	llama	prt	2	36	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	adj	Reddit 2015	sense_count	cohen-d		16	13	16	0.6278104470445034
+reddit-2015	ADJ	llama__hidden_state	prt	21	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	adj	Reddit 2015	sense_count	cohen-d		18	18	18	0.2671812814732098
+reddit-2015	ADJ	llama__legacy_definition_crop	prt	21	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	adj	Reddit 2015	sense_count	cohen-d		13	13	13	0.2537383161613256
+reddit-2015	ADJ	pierluigic_xl-lexeme	prt	2	36	raw	pierluigic_xl-lexeme	last	XL-Lexeme	adj	Reddit 2015	sense_count	cohen-d		20	11	20	1.9873607625870213
+reddit-2015	ADJ	qwen	prt	2	36	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	adj	Reddit 2015	sense_count	cohen-d		16	12	16	1.3218036544508214
+reddit-2015	ADJ	qwen__definition_fixed_padding	prt	21	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	adj	Reddit 2015	sense_count	cohen-d		12	12	12	0.4591270666203072
+reddit-2015	ADV	FacebookAI_xlm-roberta-base	prt	2	13	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	adv	Reddit 2015	sense_count	cohen-d		15	11	15	-0.4683178907531233
+reddit-2015	ADV	FacebookAI_xlm-roberta-large	prt	2	13	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	adv	Reddit 2015	sense_count	cohen-d		12	10	12	-0.5294565318266463
+reddit-2015	ADV	google-bert_bert-base-uncased	prt	2	13	raw	google-bert_bert-base-uncased	last	BERT base	adv	Reddit 2015	sense_count	cohen-d		11	13	13	-2.6295538920337957
+reddit-2015	ADV	llama	prt	2	13	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	adv	Reddit 2015	sense_count	cohen-d		16	16	16	-1.1792244429683127
+reddit-2015	ADV	llama__hidden_state	prt	9	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	adv	Reddit 2015	sense_count	cohen-d		15	15	15	-0.29617988886409835
+reddit-2015	ADV	llama__legacy_definition_crop	prt	9	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	adv	Reddit 2015	sense_count	cohen-d		13	13	13	-0.22908363736425522
+reddit-2015	ADV	pierluigic_xl-lexeme	prt	2	13	raw	pierluigic_xl-lexeme	last	XL-Lexeme	adv	Reddit 2015	sense_count	cohen-d		15	13	15	0.01726497516951042
+reddit-2015	ADV	qwen	prt	2	13	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	adv	Reddit 2015	sense_count	cohen-d		11	12	12	-1.879416989020154
+reddit-2015	ADV	qwen__definition_fixed_padding	prt	9	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	adv	Reddit 2015	sense_count	cohen-d		12	12	12	0.8751427350612888
+reddit-2015	NOUN	FacebookAI_xlm-roberta-base	prt	6	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	noun	Reddit 2015	sense_count	cohen-d		10	10	10	1.6410262228622912
+reddit-2015	NOUN	FacebookAI_xlm-roberta-large	prt	6	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	noun	Reddit 2015	sense_count	cohen-d		10	10	10	1.7038586846507235
+reddit-2015	NOUN	google-bert_bert-base-uncased	prt	6	100	raw	google-bert_bert-base-uncased	last	BERT base	noun	Reddit 2015	sense_count	cohen-d		12	13	13	2.4238317801733347
+reddit-2015	NOUN	llama	prt	6	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	noun	Reddit 2015	sense_count	cohen-d		14	13	14	1.2294569190620337
+reddit-2015	NOUN	llama__hidden_state	prt	100	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	noun	Reddit 2015	sense_count	cohen-d		16	17	17	-0.41000461529709414
+reddit-2015	NOUN	llama__legacy_definition_crop	prt	100	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	noun	Reddit 2015	sense_count	cohen-d		14	12	14	1.2335280665341561
+reddit-2015	NOUN	pierluigic_xl-lexeme	prt	6	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	noun	Reddit 2015	sense_count	cohen-d		12	11	12	2.8114990774844646
+reddit-2015	NOUN	qwen	prt	6	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	noun	Reddit 2015	sense_count	cohen-d		14	12	14	0.7930899970833117
+reddit-2015	NOUN	qwen__definition_fixed_padding	prt	100	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	noun	Reddit 2015	sense_count	cohen-d		12	12	12	1.1412214855889646
+reddit-2015	VERB	FacebookAI_xlm-roberta-base	prt	12	31	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	verb	Reddit 2015	sense_count	cohen-d		10	11	11	1.1861717775248917
+reddit-2015	VERB	FacebookAI_xlm-roberta-large	prt	12	31	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	verb	Reddit 2015	sense_count	cohen-d		11	10	11	0.8034795237000316
+reddit-2015	VERB	google-bert_bert-base-uncased	prt	12	31	raw	google-bert_bert-base-uncased	last	BERT base	verb	Reddit 2015	sense_count	cohen-d		14	12	14	2.0043545406679484
+reddit-2015	VERB	llama	prt	12	31	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	verb	Reddit 2015	sense_count	cohen-d		14	14	14	1.2918082565614413
+reddit-2015	VERB	llama__hidden_state	prt	100	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	verb	Reddit 2015	sense_count	cohen-d		14	13	14	-0.06303970931110124
+reddit-2015	VERB	llama__legacy_definition_crop	prt	100	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	verb	Reddit 2015	sense_count	cohen-d		13	13	13	0.6539005341565559
+reddit-2015	VERB	pierluigic_xl-lexeme	prt	12	31	raw	pierluigic_xl-lexeme	last	XL-Lexeme	verb	Reddit 2015	sense_count	cohen-d		19	11	19	2.6891204092834675
+reddit-2015	VERB	qwen	prt	12	31	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	verb	Reddit 2015	sense_count	cohen-d		14	12	14	0.9979243328416058
+reddit-2015	VERB	qwen__definition_fixed_padding	prt	100	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	verb	Reddit 2015	sense_count	cohen-d		12	12	12	0.9111896874438419
+reddit-2017	ADJ	FacebookAI_xlm-roberta-base	prt	2	25	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	adj	Reddit 2017	sense_count	cohen-d		14	10	14	0.3199733076673138
+reddit-2017	ADJ	FacebookAI_xlm-roberta-large	prt	2	25	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	adj	Reddit 2017	sense_count	cohen-d		14	10	14	0.017034101806335737
+reddit-2017	ADJ	google-bert_bert-base-uncased	prt	2	25	raw	google-bert_bert-base-uncased	last	BERT base	adj	Reddit 2017	sense_count	cohen-d		13	12	13	1.0473324436614702
+reddit-2017	ADJ	llama	prt	2	25	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	adj	Reddit 2017	sense_count	cohen-d		15	14	15	0.30221206076202894
+reddit-2017	ADJ	llama__hidden_state	prt	21	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	adj	Reddit 2017	sense_count	cohen-d		18	15	18	-0.0627377727396778
+reddit-2017	ADJ	llama__legacy_definition_crop	prt	21	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	adj	Reddit 2017	sense_count	cohen-d		15	14	15	0.2364367019460142
+reddit-2017	ADJ	pierluigic_xl-lexeme	prt	2	25	raw	pierluigic_xl-lexeme	last	XL-Lexeme	adj	Reddit 2017	sense_count	cohen-d		18	11	18	4.321935330479984
+reddit-2017	ADJ	qwen	prt	2	25	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	adj	Reddit 2017	sense_count	cohen-d		15	12	15	0.19567246046473777
+reddit-2017	ADJ	qwen__definition_fixed_padding	prt	21	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	adj	Reddit 2017	sense_count	cohen-d		13	12	13	0.5591045086852363
+reddit-2017	ADV	llama__hidden_state	prt	9	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	adv	Reddit 2017	sense_count	cohen-d		16	14	16	0.09971499249740365
+reddit-2017	ADV	llama__legacy_definition_crop	prt	9	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	adv	Reddit 2017	sense_count	cohen-d		13	13	13	-0.385592430895834
+reddit-2017	ADV	qwen__definition_fixed_padding	prt	9	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	adv	Reddit 2017	sense_count	cohen-d		12	12	12	0.8253207287612019
+reddit-2017	NOUN	FacebookAI_xlm-roberta-base	prt	11	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	noun	Reddit 2017	sense_count	cohen-d		9	10	10	1.7206136753809484
+reddit-2017	NOUN	FacebookAI_xlm-roberta-large	prt	11	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	noun	Reddit 2017	sense_count	cohen-d		11	10	11	0.8693947654978509
+reddit-2017	NOUN	google-bert_bert-base-uncased	prt	11	100	raw	google-bert_bert-base-uncased	last	BERT base	noun	Reddit 2017	sense_count	cohen-d		14	12	14	3.3642155848478543
+reddit-2017	NOUN	llama	prt	11	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	noun	Reddit 2017	sense_count	cohen-d		14	13	14	1.5097472281393542
+reddit-2017	NOUN	llama__hidden_state	prt	100	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	noun	Reddit 2017	sense_count	cohen-d		17	16	17	-0.37729599671010733
+reddit-2017	NOUN	llama__legacy_definition_crop	prt	100	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	noun	Reddit 2017	sense_count	cohen-d		13	12	13	1.5072255747182544
+reddit-2017	NOUN	pierluigic_xl-lexeme	prt	11	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	noun	Reddit 2017	sense_count	cohen-d		12	11	12	4.215472006056998
+reddit-2017	NOUN	qwen	prt	11	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	noun	Reddit 2017	sense_count	cohen-d		13	12	13	1.0618370923993976
+reddit-2017	NOUN	qwen__definition_fixed_padding	prt	100	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	noun	Reddit 2017	sense_count	cohen-d		12	11	12	1.7673153806933204
+reddit-2017	VERB	FacebookAI_xlm-roberta-base	prt	8	18	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	verb	Reddit 2017	sense_count	cohen-d		11	11	11	0.9963571537442539
+reddit-2017	VERB	FacebookAI_xlm-roberta-large	prt	8	18	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	verb	Reddit 2017	sense_count	cohen-d		9	11	11	1.3292788796408201
+reddit-2017	VERB	google-bert_bert-base-uncased	prt	8	18	raw	google-bert_bert-base-uncased	last	BERT base	verb	Reddit 2017	sense_count	cohen-d		12	14	14	1.6304657743627042
+reddit-2017	VERB	llama	prt	8	18	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	verb	Reddit 2017	sense_count	cohen-d		14	15	15	0.887394379462869
+reddit-2017	VERB	llama__hidden_state	prt	100	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	verb	Reddit 2017	sense_count	cohen-d		15	16	16	0.3936342745785502
+reddit-2017	VERB	llama__legacy_definition_crop	prt	100	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	verb	Reddit 2017	sense_count	cohen-d		14	13	14	0.49655237429584453
+reddit-2017	VERB	pierluigic_xl-lexeme	prt	8	18	raw	pierluigic_xl-lexeme	last	XL-Lexeme	verb	Reddit 2017	sense_count	cohen-d		11	11	11	2.0239299151297248
+reddit-2017	VERB	qwen	prt	8	18	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	verb	Reddit 2017	sense_count	cohen-d		15	13	15	0.836990481274573
+reddit-2017	VERB	qwen__definition_fixed_padding	prt	100	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	verb	Reddit 2017	sense_count	cohen-d		12	12	12	0.904898764122512
+times	ADJ	FacebookAI_xlm-roberta-base	prt	44	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	adj	Times	sense_count	cohen-d		10	10	10	0.762413488703577
+times	ADJ	FacebookAI_xlm-roberta-large	prt	44	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	adj	Times	sense_count	cohen-d		10	10	10	0.7539308555226348
+times	ADJ	google-bert_bert-base-uncased	prt	44	100	raw	google-bert_bert-base-uncased	last	BERT base	adj	Times	sense_count	cohen-d		13	13	13	1.159381642279418
+times	ADJ	llama	prt	44	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	adj	Times	sense_count	cohen-d		14	13	14	0.8054326268671015
+times	ADJ	llama__hidden_state	prt	45	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	adj	Times	sense_count	cohen-d		19	19	19	0.24357371127397318
+times	ADJ	llama__legacy_definition_crop	prt	45	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	adj	Times	sense_count	cohen-d		12	12	12	1.0001371130668553
+times	ADJ	pierluigic_xl-lexeme	prt	44	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	adj	Times	sense_count	cohen-d		14	12	14	2.3042246611436297
+times	ADJ	qwen	prt	44	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	adj	Times	sense_count	cohen-d		14	12	14	0.990454347117563
+times	ADJ	qwen__definition_fixed_padding	prt	45	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	adj	Times	sense_count	cohen-d		12	12	12	1.192452469789835
+times	ADV	FacebookAI_xlm-roberta-base	prt	14	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	adv	Times	sense_count	cohen-d		11	10	11	1.1646062009109475
+times	ADV	FacebookAI_xlm-roberta-large	prt	14	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	adv	Times	sense_count	cohen-d		12	10	12	0.9693510779207098
+times	ADV	google-bert_bert-base-uncased	prt	14	100	raw	google-bert_bert-base-uncased	last	BERT base	adv	Times	sense_count	cohen-d		14	13	14	0.763891444710379
+times	ADV	llama	prt	14	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	adv	Times	sense_count	cohen-d		14	13	14	0.16809090726468673
+times	ADV	llama__hidden_state	prt	15	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	adv	Times	sense_count	cohen-d		17	16	17	-0.3897236183759952
+times	ADV	llama__legacy_definition_crop	prt	15	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	adv	Times	sense_count	cohen-d		12	12	12	0.7419793347887619
+times	ADV	pierluigic_xl-lexeme	prt	14	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	adv	Times	sense_count	cohen-d		15	12	15	1.791609498751699
+times	ADV	qwen	prt	14	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	adv	Times	sense_count	cohen-d		12	12	12	0.42529348660716754
+times	ADV	qwen__definition_fixed_padding	prt	15	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	adv	Times	sense_count	cohen-d		13	13	13	0.963932263446939
+times	NOUN	FacebookAI_xlm-roberta-base	prt	100	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	noun	Times	sense_count	cohen-d		10	11	11	1.4307915806714702
+times	NOUN	FacebookAI_xlm-roberta-large	prt	100	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	noun	Times	sense_count	cohen-d		10	11	11	0.869891085892102
+times	NOUN	google-bert_bert-base-uncased	prt	100	100	raw	google-bert_bert-base-uncased	last	BERT base	noun	Times	sense_count	cohen-d		13	13	13	1.6729361143125863
+times	NOUN	llama	prt	100	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	noun	Times	sense_count	cohen-d		15	14	15	1.380169198219448
+times	NOUN	llama__hidden_state	prt	100	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	noun	Times	sense_count	cohen-d		18	17	18	0.07207363476781714
+times	NOUN	llama__legacy_definition_crop	prt	100	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	noun	Times	sense_count	cohen-d		12	12	12	1.3514207480763865
+times	NOUN	pierluigic_xl-lexeme	prt	100	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	noun	Times	sense_count	cohen-d		12	12	12	2.022659671346366
+times	NOUN	qwen	prt	100	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	noun	Times	sense_count	cohen-d		11	12	12	1.0628876536282796
+times	NOUN	qwen__definition_fixed_padding	prt	100	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	noun	Times	sense_count	cohen-d		13	12	13	1.2231966533385814
+times	VERB	FacebookAI_xlm-roberta-base	prt	100	100	raw	FacebookAI_xlm-roberta-base	last	XLM-R base	verb	Times	sense_count	cohen-d		11	10	11	0.7462733358557349
+times	VERB	FacebookAI_xlm-roberta-large	prt	100	100	raw	FacebookAI_xlm-roberta-large	last	XLM-R large	verb	Times	sense_count	cohen-d		10	10	10	0.946012176436451
+times	VERB	google-bert_bert-base-uncased	prt	100	100	raw	google-bert_bert-base-uncased	last	BERT base	verb	Times	sense_count	cohen-d		14	13	14	1.6297721406724346
+times	VERB	llama	prt	100	100	raw	llama	target_span_mean	Llama 3.1 8B Instruct / target span	verb	Times	sense_count	cohen-d		14	13	14	0.8499950250616631
+times	VERB	llama__hidden_state	prt	100	100	raw	llama__hidden_state	prompt_last_token	Llama 3.1 8B Instruct / Last prompt token / Hidden state	verb	Times	sense_count	cohen-d		17	17	17	0.23216306339111875
+times	VERB	llama__legacy_definition_crop	prt	100	100	raw	llama__legacy_definition_crop	prompt_generate_definition_sbert	Llama 3.1 8B Instruct / Generated definition (SBERT) / Legacy definitions — separate protocol	verb	Times	sense_count	cohen-d		12	12	12	0.9859857664030186
+times	VERB	pierluigic_xl-lexeme	prt	100	100	raw	pierluigic_xl-lexeme	last	XL-Lexeme	verb	Times	sense_count	cohen-d		13	12	13	1.7997157425835562
+times	VERB	qwen	prt	100	100	raw	qwen	target_span_mean	Qwen 2.5 7B Instruct / target span	verb	Times	sense_count	cohen-d		12	11	12	0.7767002999565741
+times	VERB	qwen__definition_fixed_padding	prt	100	100	raw	qwen__definition_fixed_padding	prompt_generate_definition_sbert	Qwen 2.5 7B Instruct / Generated definition (SBERT) / Corrected definitions	verb	Times	sense_count	cohen-d		13	12	13	1.0697683121486883

@@ -1,0 +1,12 @@
+{
+  "models": [
+    "FacebookAI_xlm-roberta-base",
+    "FacebookAI_xlm-roberta-large",
+    "google-bert_bert-base-uncased",
+    "pierluigic_xl-lexeme",
+    "llama",
+    "qwen"
+  ],
+  "note": "<p><strong>All six models:</strong> four last-layer encoders plus Llama and Qwen target-span means. Main comparisons use identical eligible words across all six models, both raw/standardized variants and every plotted n. Definition embeddings are additional, explicitly labelled representation/version comparisons with their own paired word cohorts; their vocabulary can differ from the main cohort.</p><p>Each word contributes its mean over 100 repetitions. PRT is cosine distance throughout. Original available usage pools are retained: sizes and usages can differ between models; matching words does not establish paired usage samples. Selected words, original pool sizes, coverage and representation metadata are downloadable. Missing comparisons remain missing; unknown senses are excluded from sense groups. Knees are descriptive bends, not guaranteed convergence.</p>",
+  "source_config_sha256": "9b8e8858dca02bf75e39790f52a603fe7164c99991fc256147fe96bdb0aa95c8"
+}

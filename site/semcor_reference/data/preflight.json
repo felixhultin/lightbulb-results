@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "words": 9483,
+  "usages": 168763,
+  "models": 6,
+  "groups": 16,
+  "unique_usage_ids": true,
+  "gold_sense_counts_reconciled": true,
+  "pinned_model_dimensions_reconciled": true,
+  "code_snapshot_verified": true,
+  "unit_tests_passed": 6,
+  "tests_sha256": "2ecf095c2f84ae44f0ab64cf3b7a4caf6af9cb33ef1ed08f08c6be3aa0ecd568"
+}

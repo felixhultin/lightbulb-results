@@ -1,0 +1,108 @@
+{
+  "status": "complete",
+  "words": 9483,
+  "usages": 168763,
+  "groups": 16,
+  "summary_rows": 3421504,
+  "summaries": [
+    {
+      "group": 0,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_0.tsv.gz",
+      "rows": 213844,
+      "sha256": "3424fdea3399954593c90a14169af58147801de249b510dd1a4785b34cb66d6b"
+    },
+    {
+      "group": 1,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_1.tsv.gz",
+      "rows": 213844,
+      "sha256": "14acfbcbb28da6deb2558b3cad5e788edb9652781a6deabed4515e5d9ee2175e"
+    },
+    {
+      "group": 2,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_2.tsv.gz",
+      "rows": 213844,
+      "sha256": "d0b2cc350ddd4b406d492c31e987b64bac1e00a1841aeb14832d3f9cf983fa9c"
+    },
+    {
+      "group": 3,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_3.tsv.gz",
+      "rows": 213844,
+      "sha256": "366d1ea04167979f14869ea4576f7a9d23bd3fe3dec3ca244af52f93b78528ef"
+    },
+    {
+      "group": 4,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_4.tsv.gz",
+      "rows": 213844,
+      "sha256": "31f8b55fb08093a0699cac6de0863c7843d9ceab4a7d73f07fc2d4825bea7946"
+    },
+    {
+      "group": 5,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_5.tsv.gz",
+      "rows": 213844,
+      "sha256": "78da7253cddb1ae10f7aba2d98903c33e3c4080534acc3f64906fd36c22d040f"
+    },
+    {
+      "group": 6,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_6.tsv.gz",
+      "rows": 213844,
+      "sha256": "b368548eccf013377094c3f68b56935910f116e6c58d50a574290fa65dff8b7f"
+    },
+    {
+      "group": 7,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_7.tsv.gz",
+      "rows": 213844,
+      "sha256": "f24b3ea069b6aec69291380f5c8b1f3e29d440966262a1fe12eeff7f0136d473"
+    },
+    {
+      "group": 8,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_8.tsv.gz",
+      "rows": 213844,
+      "sha256": "d7db28463c316767f4f734a7962caa93400bc959c66455b1ce2626189b489996"
+    },
+    {
+      "group": 9,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_9.tsv.gz",
+      "rows": 213844,
+      "sha256": "fc08219f7de7bc8c0335ea47e5561b399aa68c4311076ef9994a26d9a64d1f06"
+    },
+    {
+      "group": 10,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_10.tsv.gz",
+      "rows": 213844,
+      "sha256": "91e005a3b7ba34603be43fb9c87beb1ced161ae3596eea417a6c6bc573eff2b4"
+    },
+    {
+      "group": 11,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_11.tsv.gz",
+      "rows": 213844,
+      "sha256": "4e6545592d13ff44b145656056488e6a12af949400dfe2902f964ef771db6631"
+    },
+    {
+      "group": 12,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_12.tsv.gz",
+      "rows": 213844,
+      "sha256": "13cfdd09881b9da8e98f51784e6b4a302b5a913c0f800a1273b9ac474e085a98"
+    },
+    {
+      "group": 13,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_13.tsv.gz",
+      "rows": 213844,
+      "sha256": "91821a2f8211a40f0f5803b9137b808f19d19f14a5f2d92117d7319fb653ed64"
+    },
+    {
+      "group": 14,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_14.tsv.gz",
+      "rows": 213844,
+      "sha256": "f51dc5b1d7fd29af93aec374264496d89dc275c5292bc3bd7765050cb5c33be9"
+    },
+    {
+      "group": 15,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_15.tsv.gz",
+      "rows": 213844,
+      "sha256": "bfd580dc6180555f7c2015d25ef081f7d9de0bf15d7092190d7fd29a43c140eb"
+    }
+  ],
+  "individual_repetition_scores": "results/<group>/<chunk>.npz",
+  "exact_sample_indices": "plans/<chunk>.npz; first/other refer to saved global_indices",
+  "site_status": "Fresh results validated; replace historical reference only after plotting integration"
+}

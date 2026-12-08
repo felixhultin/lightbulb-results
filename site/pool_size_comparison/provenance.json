@@ -1,0 +1,238 @@
+{
+  "source_experiment": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110",
+  "experiment": {
+    "seed": 20261110,
+    "pool_sizes": [
+      200,
+      2000
+    ],
+    "retrieval_cap": 2500,
+    "retrieval_note": "500 spare usages allow for tokenizer alignment losses; exact first 2000 valid vectors are used.",
+    "control": "first 200 valid vectors of the same shuffled retrieved pool",
+    "n": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "n_shuffles": 100,
+    "sampling_mode": "nestedIndependent",
+    "metrics": [
+      "prt",
+      "apd",
+      "mse",
+      "asdm",
+      "dispersion"
+    ],
+    "models": [
+      "FacebookAI/xlm-roberta-base",
+      "FacebookAI/xlm-roberta-large",
+      "google-bert/bert-base-uncased",
+      "pierluigic/xl-lexeme"
+    ],
+    "standardization": "fixed existing 200-pool corpus/model/layer statistics",
+    "standardized_membership": "same word/model/layer membership as existing standardized data",
+    "targets": {
+      "ccoha": 6696,
+      "times": 6696,
+      "reddit": 3134,
+      "reddit-2015": 3562,
+      "reddit-2017": 3562
+    },
+    "tasks": 748
+  },
+  "sources": [
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool200/raw/ccoha_results_nested_independent.tsv",
+      "pool": 200,
+      "variant": "raw",
+      "size": 157229277,
+      "mtime_ns": 1794596969000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool200/raw/reddit-2015_results_nested_independent.tsv",
+      "pool": 200,
+      "variant": "raw",
+      "size": 471404069,
+      "mtime_ns": 1794599777000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool200/raw/reddit-2017_results_nested_independent.tsv",
+      "pool": 200,
+      "variant": "raw",
+      "size": 467488089,
+      "mtime_ns": 1794601349000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool200/raw/times_results_nested_independent.tsv",
+      "pool": 200,
+      "variant": "raw",
+      "size": 373382774,
+      "mtime_ns": 1794598239000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool200/standardized/ccoha_results_nested_independent.tsv",
+      "pool": 200,
+      "variant": "standardized",
+      "size": 154736083,
+      "mtime_ns": 1794601886000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool200/standardized/reddit-2015_results_nested_independent.tsv",
+      "pool": 200,
+      "variant": "standardized",
+      "size": 458826103,
+      "mtime_ns": 1794604814000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool200/standardized/reddit-2017_results_nested_independent.tsv",
+      "pool": 200,
+      "variant": "standardized",
+      "size": 454978041,
+      "mtime_ns": 1794606383000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool200/standardized/times_results_nested_independent.tsv",
+      "pool": 200,
+      "variant": "standardized",
+      "size": 361613776,
+      "mtime_ns": 1794603191000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool2000/raw/ccoha_results_nested_independent.tsv",
+      "pool": 2000,
+      "variant": "raw",
+      "size": 157095644,
+      "mtime_ns": 1794606955000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool2000/raw/reddit-2015_results_nested_independent.tsv",
+      "pool": 2000,
+      "variant": "raw",
+      "size": 471002632,
+      "mtime_ns": 1794609893000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool2000/raw/reddit-2017_results_nested_independent.tsv",
+      "pool": 2000,
+      "variant": "raw",
+      "size": 467108591,
+      "mtime_ns": 1794611517000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool2000/raw/times_results_nested_independent.tsv",
+      "pool": 2000,
+      "variant": "raw",
+      "size": 373056468,
+      "mtime_ns": 1794608267000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool2000/standardized/ccoha_results_nested_independent.tsv",
+      "pool": 2000,
+      "variant": "standardized",
+      "size": 154619449,
+      "mtime_ns": 1794612080000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool2000/standardized/reddit-2015_results_nested_independent.tsv",
+      "pool": 2000,
+      "variant": "standardized",
+      "size": 458495127,
+      "mtime_ns": 1794614856000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool2000/standardized/reddit-2017_results_nested_independent.tsv",
+      "pool": 2000,
+      "variant": "standardized",
+      "size": 454618286,
+      "mtime_ns": 1794616401000000000
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/pool_size_comparison_20261110/summarized/pool2000/standardized/times_results_nested_independent.tsv",
+      "pool": 2000,
+      "variant": "standardized",
+      "size": 361353779,
+      "mtime_ns": 1794613305000000000
+    }
+  ],
+  "models": [
+    "FacebookAI_xlm-roberta-base",
+    "FacebookAI_xlm-roberta-large",
+    "google-bert_bert-base-uncased",
+    "pierluigic_xl-lexeme"
+  ],
+  "layer": "last",
+  "poses": [
+    "NOUN",
+    "VERB",
+    "ADJ",
+    "ADV"
+  ],
+  "metrics": [
+    "prt",
+    "apd",
+    "dispersion_first",
+    "dispersion_both"
+  ],
+  "n": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "bootstrap_resamples": 1000,
+  "seed": 20261118,
+  "bands": "pointwise percentile 95% bootstrap over whole word trajectories, paired across pools/variants/models within each corpus/POS",
+  "cohort": "complete 28 sample sizes and 100 repetitions for every metric, model, pool and embedding variant; >=3 words per corpus/POS",
+  "prt": "cosine distance; 1 - stored similarity",
+  "figures": 512,
+  "analysis_script_sha256": "cf86e7dafbc48feba63b849c3ff5bd1bd3b7deca089c738f6d6c5ac57a245ab9"
+}

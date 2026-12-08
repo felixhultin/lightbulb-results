@@ -1,0 +1,272 @@
+{
+  "sources": [
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/results/summarized/raw/ccoha_results_nested_independent.tsv",
+      "size_bytes": 816032840,
+      "modified_ns": 1793362482000000000,
+      "retained_rows": 613724
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/results/summarized/raw/reddit_results_nested_independent.tsv",
+      "size_bytes": 1356998387,
+      "modified_ns": 1793363530000000000,
+      "retained_rows": 1015482
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/results/summarized/raw/times_results_nested_independent.tsv",
+      "size_bytes": 872032010,
+      "modified_ns": 1793362265000000000,
+      "retained_rows": 644824
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/results/summarized/standardized/ccoha_results_nested_independent.tsv",
+      "size_bytes": 803067617,
+      "modified_ns": 1793362480000000000,
+      "retained_rows": 613724
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/results/summarized/standardized/reddit-2015_results_nested_independent.tsv",
+      "size_bytes": 470548458,
+      "modified_ns": 1793361424000000000,
+      "retained_rows": 364655
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/results/summarized/standardized/reddit-2017_results_nested_independent.tsv",
+      "size_bytes": 472175427,
+      "modified_ns": 1793361536000000000,
+      "retained_rows": 366052
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/results/summarized/standardized/reddit_results_nested_independent.tsv",
+      "size_bytes": 380923407,
+      "modified_ns": 1793361365000000000,
+      "retained_rows": 284775
+    },
+    {
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/results/summarized/standardized/times_results_nested_independent.tsv",
+      "size_bytes": 850399118,
+      "modified_ns": 1793362814000000000,
+      "retained_rows": 644824
+    }
+  ],
+  "wordlist": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/wordlists/all_intersecting_words_lgt_500_extended.tsv",
+  "wordlist_sha256": "08d027c4e8e67d29c2fa4e62863842a9d6a9225eeb7e2d9f5f335cee6b06dabd",
+  "overlay": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/corpus_sense_counts_backfill.tsv",
+  "overlay_sha256": "79511d298e60eba2eafa3592325e002037d520cf8ef4e5d428c2de87cdf2f8bd",
+  "models": [
+    "FacebookAI_xlm-roberta-base",
+    "FacebookAI_xlm-roberta-large",
+    "google-bert_bert-base-uncased",
+    "pierluigic_xl-lexeme"
+  ],
+  "variants": [
+    "raw",
+    "standardized"
+  ],
+  "metrics": [
+    "prt",
+    "apd",
+    "dispersion_first",
+    "dispersion_both"
+  ],
+  "n": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "layer": "last",
+  "repetitions": 100,
+  "eligibility": "Identical complete words across all models, variants and n; positive integer corpus sense count",
+  "all_words": "All eligible words satisfying each threshold, without truncation",
+  "balanced": "Equal-size samples without replacement, min(requested size, high candidates, low candidates); seeded Fisher-Yates",
+  "bands": "Sample SD across per-word means, ddof=1; no band for fewer than two selected words",
+  "data_order": "little-endian float64 [word, model, variant, metric, n]",
+  "prt": "1 - stored cosine similarity",
+  "groups": [
+    {
+      "key": "ccoha__ADJ",
+      "corpus": "ccoha",
+      "pos": "ADJ",
+      "words": 542,
+      "path": "sense_explorer_data/ccoha__ADJ.js",
+      "sha256": "ac1f87d62e53fbee035f0ff866fe58a5bdea35692db53d2520b94e1280b1a7e3"
+    },
+    {
+      "key": "ccoha__ADV",
+      "corpus": "ccoha",
+      "pos": "ADV",
+      "words": 219,
+      "path": "sense_explorer_data/ccoha__ADV.js",
+      "sha256": "1326c6aca01947e03bb943a4d7b63a1c4238ff4b7c0a8cf181728f172441d1e0"
+    },
+    {
+      "key": "ccoha__NOUN",
+      "corpus": "ccoha",
+      "pos": "NOUN",
+      "words": 1962,
+      "path": "sense_explorer_data/ccoha__NOUN.js",
+      "sha256": "a1b7a0387d0d20905fcfc0418a1f0c99a7a961f3687f61588eb90d14e2be1c7e"
+    },
+    {
+      "key": "ccoha__VERB",
+      "corpus": "ccoha",
+      "pos": "VERB",
+      "words": 776,
+      "path": "sense_explorer_data/ccoha__VERB.js",
+      "sha256": "de3b566baf611275323bd6929fe03c8ce6f50894bac93eeab03b499851ca120e"
+    },
+    {
+      "key": "reddit__ADJ",
+      "corpus": "reddit",
+      "pos": "ADJ",
+      "words": 258,
+      "path": "sense_explorer_data/reddit__ADJ.js",
+      "sha256": "47cc3d62be6b7605b8735f4fa96da2d2468e5e298b68ac560c1687a942a6e4f2"
+    },
+    {
+      "key": "reddit__ADV",
+      "corpus": "reddit",
+      "pos": "ADV",
+      "words": 66,
+      "path": "sense_explorer_data/reddit__ADV.js",
+      "sha256": "4d441db052f1203efd7fa66e89ba5a31bca865b8725f0304377d67626e531e94"
+    },
+    {
+      "key": "reddit__NOUN",
+      "corpus": "reddit",
+      "pos": "NOUN",
+      "words": 756,
+      "path": "sense_explorer_data/reddit__NOUN.js",
+      "sha256": "cd5a2535f2d7817a26afd794a6962ee05d4dc56b9b3084fb2f4276536ff8040b"
+    },
+    {
+      "key": "reddit__VERB",
+      "corpus": "reddit",
+      "pos": "VERB",
+      "words": 204,
+      "path": "sense_explorer_data/reddit__VERB.js",
+      "sha256": "a5f8ee176f22364956bf9e585a382bdb2ed531a831faede490fdddcabb01f67f"
+    },
+    {
+      "key": "reddit-2015__ADJ",
+      "corpus": "reddit-2015",
+      "pos": "ADJ",
+      "words": 53,
+      "path": "sense_explorer_data/reddit-2015__ADJ.js",
+      "sha256": "6f1f65458e06ddba5e094bafbbe7037f03d301f26a4bba95f0f224f19e7661ca"
+    },
+    {
+      "key": "reddit-2015__ADV",
+      "corpus": "reddit-2015",
+      "pos": "ADV",
+      "words": 16,
+      "path": "sense_explorer_data/reddit-2015__ADV.js",
+      "sha256": "0c4cfbd6f5f3ef5798c31648adff622c16852c53a15504f353d5b6eb9149b5eb"
+    },
+    {
+      "key": "reddit-2015__NOUN",
+      "corpus": "reddit-2015",
+      "pos": "NOUN",
+      "words": 189,
+      "path": "sense_explorer_data/reddit-2015__NOUN.js",
+      "sha256": "224320d1941272fd3f709c61e47a4a51621e5fd674cf3512d776c7d63991167a"
+    },
+    {
+      "key": "reddit-2015__VERB",
+      "corpus": "reddit-2015",
+      "pos": "VERB",
+      "words": 66,
+      "path": "sense_explorer_data/reddit-2015__VERB.js",
+      "sha256": "290da06fc01941cd6b4288a576af8971dfa73bf3bb718934d6903fdbe1302de5"
+    },
+    {
+      "key": "reddit-2017__ADJ",
+      "corpus": "reddit-2017",
+      "pos": "ADJ",
+      "words": 37,
+      "path": "sense_explorer_data/reddit-2017__ADJ.js",
+      "sha256": "47c692fa9c1b3e307c86fca54eddf1b91999c6cee6af0498345c3b2c546f1e83"
+    },
+    {
+      "key": "reddit-2017__ADV",
+      "corpus": "reddit-2017",
+      "pos": "ADV",
+      "words": 18,
+      "path": "sense_explorer_data/reddit-2017__ADV.js",
+      "sha256": "d2afd12d6cca32054041672b48c024ca39ac3573069e7b38b1e4840faaf6cdf3"
+    },
+    {
+      "key": "reddit-2017__NOUN",
+      "corpus": "reddit-2017",
+      "pos": "NOUN",
+      "words": 175,
+      "path": "sense_explorer_data/reddit-2017__NOUN.js",
+      "sha256": "96ff8ba5eedc03fea87bf10fc588e7435633cc265ca7341901b2ff3d84bd2b3d"
+    },
+    {
+      "key": "reddit-2017__VERB",
+      "corpus": "reddit-2017",
+      "pos": "VERB",
+      "words": 41,
+      "path": "sense_explorer_data/reddit-2017__VERB.js",
+      "sha256": "26f2c54461278cc166eb78ebabde932b481054cd858bc408e156934f759c7b07"
+    },
+    {
+      "key": "times__ADJ",
+      "corpus": "times",
+      "pos": "ADJ",
+      "words": 512,
+      "path": "sense_explorer_data/times__ADJ.js",
+      "sha256": "fa85db6678da0a8a63510f84d62df314750a73f78cf8137c5bcea4dd9316c48b"
+    },
+    {
+      "key": "times__ADV",
+      "corpus": "times",
+      "pos": "ADV",
+      "words": 211,
+      "path": "sense_explorer_data/times__ADV.js",
+      "sha256": "3055adb2a6f21a52264ad924dfbe99803849c822fa1a530efc6a040102290703"
+    },
+    {
+      "key": "times__NOUN",
+      "corpus": "times",
+      "pos": "NOUN",
+      "words": 1742,
+      "path": "sense_explorer_data/times__NOUN.js",
+      "sha256": "1259a2f4620783ab27a6b5388531e97f232cf0c189a84d1615c24fa1b52a92e5"
+    },
+    {
+      "key": "times__VERB",
+      "corpus": "times",
+      "pos": "VERB",
+      "words": 745,
+      "path": "sense_explorer_data/times__VERB.js",
+      "sha256": "aea612b6f704beb67b65dc5ba11cd8e4f3c60eb837f751f3730020f8c7bade6c"
+    }
+  ]
+}

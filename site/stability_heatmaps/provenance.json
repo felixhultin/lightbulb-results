@@ -1,0 +1,5 @@
+{
+  "cell": "max(high knee, low knee) | signed pooled Cohen d at that n",
+  "source": "../comparison_table.tsv",
+  "cohorts": "See ../selected_words.tsv and ../representation_metadata.tsv"
+}

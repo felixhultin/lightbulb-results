@@ -1,0 +1,481 @@
+{
+  "source_kind": "fresh_semcor_v3",
+  "source_run": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3",
+  "source_manifest_sha256": "180d1a269678578dff144939d6474fa811fb3469fe63065378add97ea44acdf6",
+  "config": {
+    "seed": 20261204,
+    "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/semcor_en.jsonl",
+    "source_sha256": "950b6e5e10f98136f70e17aa7589490f998bdda1259ec3d54f7f46ed419a1bd4",
+    "input_sha256": "63903a67c27c16acee90f4cc5fca01f8243f386b3c4adda47dba3a67c9edfbaa",
+    "words": 9483,
+    "usages": 168763,
+    "groups": 16,
+    "extraction_tasks": 16,
+    "models": 6,
+    "repetitions": 100,
+    "n": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "pools": [
+      20,
+      200,
+      0
+    ],
+    "pool_zero": "All available gold usages; other pools use min(requested, available), with fixed-20 omitted below20",
+    "standardization": "Per representation population mean/variance over every eligible SemCor vector; float64 accumulation; applied on demand",
+    "sense_counts": "Both full-corpus and actual selected-pool observed gold synsets saved",
+    "sampling": "100 nestedIndependent repetitions; exact index arrays saved once and shared across every model, representation and variant",
+    "encoder_first": "Embedding layer hidden_states[0], matching existing workflow",
+    "decoder_padding": "Fresh prompt_last_token uses last unmasked token; archived prompt pooling is not reused",
+    "definitions": "Corrected full padded prompt-width cropping, greedy generation, max_new_tokens=40; normalized all-MiniLM-L6-v2",
+    "code_sha256": {
+      "run_semcor_fresh.py": "05876d0b303f06bf8af1f922a4e603693d6c1f7374ceed4b3f69d362dad15a6e",
+      "batch_extract_word_embeddings.py": "7aea6722daac3ecb6203e4a1121bd39ac27aa852bb6c2744fcfec8fb43116fda",
+      "compare_word_embeddings.py": "2dd412917d58c5e443db237821d9e47281593da889c4d31b14d903cace063526",
+      "decoder_embeddings.py": "58a68be5275067b75048d3f305d0a0c6c52399e69a2d533a13373fbfd6892bfb"
+    },
+    "word_counts_by_max_n": {
+      "1": 9483,
+      "10": 1485,
+      "20": 713,
+      "50": 228,
+      "100": 71
+    }
+  },
+  "result_words": 9483,
+  "usages": 168763,
+  "summary_rows": 3421504,
+  "metrics": [
+    "prt",
+    "apd",
+    "mse",
+    "asdm_first",
+    "asdm_other",
+    "asdm_both",
+    "dispersion_first",
+    "dispersion_other",
+    "dispersion_both"
+  ],
+  "representation_groups": 16,
+  "shards": [
+    {
+      "key": "0_0",
+      "path": "shards/0_0.js",
+      "sha256": "e4c78d0f1569c49336ac0d445383b5f7471731c16f83d6574369e81938ace9fc",
+      "rows": 46036
+    },
+    {
+      "key": "0_20",
+      "path": "shards/0_20.js",
+      "sha256": "f4b12e0949907adff63b3cc86cb2ebc63314de41b01ae6288a3334a1eb976398",
+      "rows": 14850
+    },
+    {
+      "key": "0_200",
+      "path": "shards/0_200.js",
+      "sha256": "eef7e7fd9364ffe726efd646184bb488322e1f42369fce794af0bcbf38730a8c",
+      "rows": 46036
+    },
+    {
+      "key": "1_0",
+      "path": "shards/1_0.js",
+      "sha256": "50639d49b04f7e11c16b3f8dcca1cbf05bb469d99a16741e644bbcda8071fb52",
+      "rows": 46036
+    },
+    {
+      "key": "1_20",
+      "path": "shards/1_20.js",
+      "sha256": "214f375789a5212ab0e4a11638387a190a8292488aa93fb09d3c2d06cce6c7a5",
+      "rows": 14850
+    },
+    {
+      "key": "1_200",
+      "path": "shards/1_200.js",
+      "sha256": "25bec577f8241257ceffba155802230d4f3a65b3fc9eecee0c34b5def4fae570",
+      "rows": 46036
+    },
+    {
+      "key": "2_0",
+      "path": "shards/2_0.js",
+      "sha256": "b3fd7b71c960703d79bbba2101e216a7a48710d54371a4c9613f35a27d55e1fa",
+      "rows": 46036
+    },
+    {
+      "key": "2_20",
+      "path": "shards/2_20.js",
+      "sha256": "06144f56b2449c90cd41cd32142682e050dc25e15002fe7040444bd5e6ad366c",
+      "rows": 14850
+    },
+    {
+      "key": "2_200",
+      "path": "shards/2_200.js",
+      "sha256": "39ff74f1d68c06aaaae54f7fa62978f299df442b010545dc5f885afe79405e42",
+      "rows": 46036
+    },
+    {
+      "key": "3_0",
+      "path": "shards/3_0.js",
+      "sha256": "e415932f07fef198050bbaa738419c8e7255d99024ed48da3fb26466c430a9dd",
+      "rows": 46036
+    },
+    {
+      "key": "3_20",
+      "path": "shards/3_20.js",
+      "sha256": "05221c5fa3c6d31fa608890888ca685e339531577d45f6754be9d20225b0362b",
+      "rows": 14850
+    },
+    {
+      "key": "3_200",
+      "path": "shards/3_200.js",
+      "sha256": "27f1f55160673861361d081961def9bd9d6ec67a360f2410a00aa8441511eb15",
+      "rows": 46036
+    },
+    {
+      "key": "4_0",
+      "path": "shards/4_0.js",
+      "sha256": "addaa2e5570e9a8a2bd86fd50057396399319cc056b9613db7462d58b2cd99ba",
+      "rows": 46036
+    },
+    {
+      "key": "4_20",
+      "path": "shards/4_20.js",
+      "sha256": "b1b3ea5c0a0731c87c4c26df5665787e9225e650d8861a3525323e29e418104e",
+      "rows": 14850
+    },
+    {
+      "key": "4_200",
+      "path": "shards/4_200.js",
+      "sha256": "48eb0dc5ca8f51ca0d20b37672762926b769c554206b0c919797ea154781179e",
+      "rows": 46036
+    },
+    {
+      "key": "5_0",
+      "path": "shards/5_0.js",
+      "sha256": "3248a1d0e3dba3b4beb32bcfc2a8bd7af7e3531f298edf89d4dd2b9a2fb19333",
+      "rows": 46036
+    },
+    {
+      "key": "5_20",
+      "path": "shards/5_20.js",
+      "sha256": "760229445cdbb1a9087e31641f527ed9ead7af3760e2d813e34b955f747fe423",
+      "rows": 14850
+    },
+    {
+      "key": "5_200",
+      "path": "shards/5_200.js",
+      "sha256": "4088e538fe82ecca505b8dde8f8383ff3ddf664064e39a138ac17694384633f0",
+      "rows": 46036
+    },
+    {
+      "key": "6_0",
+      "path": "shards/6_0.js",
+      "sha256": "c60a7aa99c5d4c6e5e57ae9cd1cf8270d360ad488322a0096c187bebee56c055",
+      "rows": 46036
+    },
+    {
+      "key": "6_20",
+      "path": "shards/6_20.js",
+      "sha256": "9cf567705ec92e84e1b1f9f13cefe568bf659977977f127337452caec01c05cb",
+      "rows": 14850
+    },
+    {
+      "key": "6_200",
+      "path": "shards/6_200.js",
+      "sha256": "517f4687e72a2a76f6f016386801f46c0988c524926a56bdedbafdc57c391ede",
+      "rows": 46036
+    },
+    {
+      "key": "7_0",
+      "path": "shards/7_0.js",
+      "sha256": "463d6ca8b01ce26a8a3d5b0517954bced4f17292c26f644f001f40c688931ac2",
+      "rows": 46036
+    },
+    {
+      "key": "7_20",
+      "path": "shards/7_20.js",
+      "sha256": "55fe27a8eec2b828ae4726d176ce5d3fc259052a245d7c31258f5f28b94781b6",
+      "rows": 14850
+    },
+    {
+      "key": "7_200",
+      "path": "shards/7_200.js",
+      "sha256": "29551cf01468af4d56821fc81cbe652056453440c9ea3003e853c7a2edbfbdcf",
+      "rows": 46036
+    },
+    {
+      "key": "8_0",
+      "path": "shards/8_0.js",
+      "sha256": "3756d5a33618bd55c145bb270c04481255281b6c1a6c87ea5d0d810c3d085909",
+      "rows": 46036
+    },
+    {
+      "key": "8_20",
+      "path": "shards/8_20.js",
+      "sha256": "52b27d595dcee519968f8e29b0139a9b782d01d63b25ff1dd65ace0f3b4a5903",
+      "rows": 14850
+    },
+    {
+      "key": "8_200",
+      "path": "shards/8_200.js",
+      "sha256": "2bef2b86b67a7ff1bc36c3e77366bb744b029300e83544dad59ba90e2c7bc912",
+      "rows": 46036
+    },
+    {
+      "key": "9_0",
+      "path": "shards/9_0.js",
+      "sha256": "71cb496aeda91b0ab53636bda31b308b17516ee4ca68d591ebf448070cbfac3b",
+      "rows": 46036
+    },
+    {
+      "key": "9_20",
+      "path": "shards/9_20.js",
+      "sha256": "00fb0d02c8878e14a35994fb6937ca3321320c627fc436dc1fc386030b37ce05",
+      "rows": 14850
+    },
+    {
+      "key": "9_200",
+      "path": "shards/9_200.js",
+      "sha256": "43002bb7625f6e006c4cdf57ee2ea057276b904c81ef8f8106b920b899c5e9ac",
+      "rows": 46036
+    },
+    {
+      "key": "10_0",
+      "path": "shards/10_0.js",
+      "sha256": "3cdaaa18c7b8f6e51d0441f8f40bf7ff31ecb75e9d36c8b346d16e4efe6b7f98",
+      "rows": 46036
+    },
+    {
+      "key": "10_20",
+      "path": "shards/10_20.js",
+      "sha256": "2100d18ebc4061a386912e170bfc037cab9d2ea31c955806d091e9eaaa3b3633",
+      "rows": 14850
+    },
+    {
+      "key": "10_200",
+      "path": "shards/10_200.js",
+      "sha256": "d824c79ae60c8ecebb157f41f5aae60655e0536d5b455ac7559e04d8968d4192",
+      "rows": 46036
+    },
+    {
+      "key": "11_0",
+      "path": "shards/11_0.js",
+      "sha256": "8216a3ce4b85053f1675451fc1421dbf4496f38947685b9dadcd8917800f5146",
+      "rows": 46036
+    },
+    {
+      "key": "11_20",
+      "path": "shards/11_20.js",
+      "sha256": "d300e0599e6ea8c4175df65918234f212b66d1b3fbed209d6a2c89a5e14527f1",
+      "rows": 14850
+    },
+    {
+      "key": "11_200",
+      "path": "shards/11_200.js",
+      "sha256": "6cc624f0c51d305476be238c61614d1ef4028420d62ba09faa4c9c788a2088f5",
+      "rows": 46036
+    },
+    {
+      "key": "12_0",
+      "path": "shards/12_0.js",
+      "sha256": "fd8bea6d71933e9c85eba61cdbecd8709e9bdaf2d9927edb222e59ce32063469",
+      "rows": 46036
+    },
+    {
+      "key": "12_20",
+      "path": "shards/12_20.js",
+      "sha256": "312629f6867dfe1f781ccd6a8eac1f1ded47915acc7cf384be7fa2fd4ed75c84",
+      "rows": 14850
+    },
+    {
+      "key": "12_200",
+      "path": "shards/12_200.js",
+      "sha256": "83a0ff538316542119954ad01616b4d201c030e91e5f641d8d65ddd80d099cc3",
+      "rows": 46036
+    },
+    {
+      "key": "13_0",
+      "path": "shards/13_0.js",
+      "sha256": "270bc33871c8e7dc2e467ccf6f63f805c6f3d128f483752ba6a4d8af3dccdb22",
+      "rows": 46036
+    },
+    {
+      "key": "13_20",
+      "path": "shards/13_20.js",
+      "sha256": "164cc354037d31b30a892246faf324d6452af696cd27cd9ba5c3768ce3a68fdb",
+      "rows": 14850
+    },
+    {
+      "key": "13_200",
+      "path": "shards/13_200.js",
+      "sha256": "fb5733f4c27c08c804cc3a5f8644ebda6f53892dc71bf0aea5ad52f8bcdf1e6e",
+      "rows": 46036
+    },
+    {
+      "key": "14_0",
+      "path": "shards/14_0.js",
+      "sha256": "2aff616e506c1e2ada857fb9bb24ec777cd929f5759246bb718089d27657790e",
+      "rows": 46036
+    },
+    {
+      "key": "14_20",
+      "path": "shards/14_20.js",
+      "sha256": "3277ffa228a3efa37e9424d2c8303f2a5a0f74dc98f46085be283a9cd6833a7e",
+      "rows": 14850
+    },
+    {
+      "key": "14_200",
+      "path": "shards/14_200.js",
+      "sha256": "9782e932c2b1e9e7dc9d7b883e4b6c7c523284f6e9a7f9310fa0d38f2fdfd6c1",
+      "rows": 46036
+    },
+    {
+      "key": "15_0",
+      "path": "shards/15_0.js",
+      "sha256": "b670e2183052a6efcd175f1b33de766fa931b36c25e810c8cba74f55d33cd8bf",
+      "rows": 46036
+    },
+    {
+      "key": "15_20",
+      "path": "shards/15_20.js",
+      "sha256": "aa3ac0757b61ff9895959a48b049886d08623150cfd9ac3d81188eb5029f1024",
+      "rows": 14850
+    },
+    {
+      "key": "15_200",
+      "path": "shards/15_200.js",
+      "sha256": "b6584ceb13cc0fd8c80e58967149d5a791581a2d7698496a2a51cb93469d842d",
+      "rows": 46036
+    }
+  ],
+  "word_sense_scope": "Selectable: distinct observed gold synsets in the full eligible corpus or exact selected usage pool; multilabel usages retain all labels",
+  "score_convention": "PRT already cosine distance; APD and dispersion preserved without rescaling",
+  "source_summaries": [
+    {
+      "group": 0,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_0.tsv.gz",
+      "rows": 213844,
+      "sha256": "3424fdea3399954593c90a14169af58147801de249b510dd1a4785b34cb66d6b"
+    },
+    {
+      "group": 1,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_1.tsv.gz",
+      "rows": 213844,
+      "sha256": "14acfbcbb28da6deb2558b3cad5e788edb9652781a6deabed4515e5d9ee2175e"
+    },
+    {
+      "group": 2,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_2.tsv.gz",
+      "rows": 213844,
+      "sha256": "d0b2cc350ddd4b406d492c31e987b64bac1e00a1841aeb14832d3f9cf983fa9c"
+    },
+    {
+      "group": 3,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_3.tsv.gz",
+      "rows": 213844,
+      "sha256": "366d1ea04167979f14869ea4576f7a9d23bd3fe3dec3ca244af52f93b78528ef"
+    },
+    {
+      "group": 4,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_4.tsv.gz",
+      "rows": 213844,
+      "sha256": "31f8b55fb08093a0699cac6de0863c7843d9ceab4a7d73f07fc2d4825bea7946"
+    },
+    {
+      "group": 5,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_5.tsv.gz",
+      "rows": 213844,
+      "sha256": "78da7253cddb1ae10f7aba2d98903c33e3c4080534acc3f64906fd36c22d040f"
+    },
+    {
+      "group": 6,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_6.tsv.gz",
+      "rows": 213844,
+      "sha256": "b368548eccf013377094c3f68b56935910f116e6c58d50a574290fa65dff8b7f"
+    },
+    {
+      "group": 7,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_7.tsv.gz",
+      "rows": 213844,
+      "sha256": "f24b3ea069b6aec69291380f5c8b1f3e29d440966262a1fe12eeff7f0136d473"
+    },
+    {
+      "group": 8,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_8.tsv.gz",
+      "rows": 213844,
+      "sha256": "d7db28463c316767f4f734a7962caa93400bc959c66455b1ce2626189b489996"
+    },
+    {
+      "group": 9,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_9.tsv.gz",
+      "rows": 213844,
+      "sha256": "fc08219f7de7bc8c0335ea47e5561b399aa68c4311076ef9994a26d9a64d1f06"
+    },
+    {
+      "group": 10,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_10.tsv.gz",
+      "rows": 213844,
+      "sha256": "91e005a3b7ba34603be43fb9c87beb1ced161ae3596eea417a6c6bc573eff2b4"
+    },
+    {
+      "group": 11,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_11.tsv.gz",
+      "rows": 213844,
+      "sha256": "4e6545592d13ff44b145656056488e6a12af949400dfe2902f964ef771db6631"
+    },
+    {
+      "group": 12,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_12.tsv.gz",
+      "rows": 213844,
+      "sha256": "13cfdd09881b9da8e98f51784e6b4a302b5a913c0f800a1273b9ac474e085a98"
+    },
+    {
+      "group": 13,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_13.tsv.gz",
+      "rows": 213844,
+      "sha256": "91821a2f8211a40f0f5803b9137b808f19d19f14a5f2d92117d7319fb653ed64"
+    },
+    {
+      "group": 14,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_14.tsv.gz",
+      "rows": 213844,
+      "sha256": "f51dc5b1d7fd29af93aec374264496d89dc275c5292bc3bd7765050cb5c33be9"
+    },
+    {
+      "group": 15,
+      "path": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/summarized/group_15.tsv.gz",
+      "rows": 213844,
+      "sha256": "bfd580dc6180555f7c2015d25ef081f7d9de0bf15d7092190d7fd29a43c140eb"
+    }
+  ],
+  "sampling_indices": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/plans",
+  "individual_repetitions": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/results",
+  "statistics": "/nobackup/proj/disk/cik_data/from-alvis/morger/word-vector-averaging-experiments/data/semcor_fresh_20261204_v3/stats",
+  "effect_policy": "First/other cosine-dispersion Cohen d at n=1 is undefined and omitted; original mean/SD scores are retained"
+}
