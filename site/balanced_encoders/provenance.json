@@ -1,0 +1,13 @@
+{
+  "models": [
+    "FacebookAI_xlm-roberta-base",
+    "FacebookAI_xlm-roberta-large",
+    "google-bert_bert-base-uncased",
+    "pierluigic_xl-lexeme",
+    "llama",
+    "qwen"
+  ],
+  "pool": 20,
+  "selection": "matched six-model vocabulary, equal frequency x sense cells; original selection and stratified uncertainty routines",
+  "pairs": 15
+}

@@ -1,0 +1,190 @@
+{
+  "source_reports": [
+    {
+      "group": 2,
+      "run": "decoder_completion_20261118",
+      "words": 1403,
+      "files": 98,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_2.npz"
+    },
+    {
+      "group": 3,
+      "run": "decoder_completion_20261118",
+      "words": 1403,
+      "files": 98,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_3.npz"
+    },
+    {
+      "group": 1,
+      "run": "decoder_completion_20261118",
+      "words": 3385,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_1.npz"
+    },
+    {
+      "group": 0,
+      "run": "decoder_completion_20261118",
+      "words": 3385,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_0.npz"
+    },
+    {
+      "group": 4,
+      "run": "decoder_completion_20261118",
+      "words": 3063,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_4.npz"
+    },
+    {
+      "group": 5,
+      "run": "decoder_completion_20261118",
+      "words": 3063,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_5.npz"
+    },
+    {
+      "group": 6,
+      "run": "decoder_completion_20261118",
+      "words": 3063,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_6.npz"
+    },
+    {
+      "group": 7,
+      "run": "decoder_completion_20261118",
+      "words": 3143,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_7.npz"
+    },
+    {
+      "group": 8,
+      "run": "decoder_completion_20261118",
+      "words": 3143,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_8.npz"
+    },
+    {
+      "group": 9,
+      "run": "decoder_completion_20261118",
+      "words": 3143,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_9.npz"
+    },
+    {
+      "group": 11,
+      "run": "decoder_completion_20261118",
+      "words": 3385,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_11.npz"
+    },
+    {
+      "group": 10,
+      "run": "decoder_completion_20261118",
+      "words": 670,
+      "files": 98,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_10.npz"
+    },
+    {
+      "group": 12,
+      "run": "decoder_completion_20261118",
+      "words": 3385,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_12.npz"
+    },
+    {
+      "group": 14,
+      "run": "decoder_completion_20261118",
+      "words": 1403,
+      "files": 98,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_14.npz"
+    },
+    {
+      "group": 15,
+      "run": "decoder_completion_20261118",
+      "words": 1403,
+      "files": 98,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_15.npz"
+    },
+    {
+      "group": 18,
+      "run": "decoder_completion_20261118",
+      "words": 137,
+      "files": 71,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_18.npz"
+    },
+    {
+      "group": 13,
+      "run": "decoder_completion_20261118",
+      "words": 4055,
+      "files": 204,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_13.npz"
+    },
+    {
+      "group": 19,
+      "run": "decoder_completion_20261118",
+      "words": 3522,
+      "files": 204,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_19.npz"
+    },
+    {
+      "group": 20,
+      "run": "decoder_completion_20261118",
+      "words": 3522,
+      "files": 204,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_20.npz"
+    },
+    {
+      "group": 21,
+      "run": "decoder_completion_20261118",
+      "words": 3522,
+      "files": 204,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/decoder_completion_20261118_21.npz"
+    },
+    {
+      "group": 0,
+      "run": "qwen_completion_20261130",
+      "words": 4055,
+      "files": 204,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/qwen_completion_20261130_0.npz"
+    },
+    {
+      "group": 2,
+      "run": "qwen_completion_20261130",
+      "words": 3063,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/qwen_completion_20261130_2.npz"
+    },
+    {
+      "group": 3,
+      "run": "qwen_completion_20261130",
+      "words": 3063,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/qwen_completion_20261130_3.npz"
+    },
+    {
+      "group": 1,
+      "run": "qwen_completion_20261130",
+      "words": 4055,
+      "files": 204,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/qwen_completion_20261130_1.npz"
+    },
+    {
+      "group": 4,
+      "run": "qwen_completion_20261130",
+      "words": 3143,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/qwen_completion_20261130_4.npz"
+    },
+    {
+      "group": 5,
+      "run": "qwen_completion_20261130",
+      "words": 3143,
+      "files": 106,
+      "archive": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/all_model_galleries_20261203/decoder_convergence_cache/qwen_completion_20261130_5.npz"
+    }
+  ],
+  "iterations": "actual individual repetitions, no cumulative means",
+  "fixed_words": "complete through n100 in both variants, all 100 repetitions",
+  "prt": "already distance; not inverted",
+  "pool": "requested200, actual >=200"
+}

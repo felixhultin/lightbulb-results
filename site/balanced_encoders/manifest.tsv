@@ -1,0 +1,135 @@
+kind	corpus	pos	metric	scale	support	plot
+Joint coverage	ccoha	ADJ	all	counts	restricted frequency range	figures/coverage__ccoha__ADJ.png
+Joint coverage	ccoha	ADV	all	counts	restricted frequency range	figures/coverage__ccoha__ADV.png
+Joint coverage	ccoha	NOUN	all	counts	all frequency thirds	figures/coverage__ccoha__NOUN.png
+Joint coverage	ccoha	VERB	all	counts	all frequency thirds	figures/coverage__ccoha__VERB.png
+Joint coverage	reddit	ADJ	all	counts	unavailable	figures/coverage__reddit__ADJ.png
+Joint coverage	reddit	ADV	all	counts	unavailable	figures/coverage__reddit__ADV.png
+Joint coverage	reddit	NOUN	all	counts	all frequency thirds	figures/coverage__reddit__NOUN.png
+Joint coverage	reddit	VERB	all	counts	restricted frequency range	figures/coverage__reddit__VERB.png
+Joint coverage	reddit-2015	ADJ	all	counts	all frequency thirds	figures/coverage__reddit-2015__ADJ.png
+Joint coverage	reddit-2015	ADV	all	counts	all frequency thirds	figures/coverage__reddit-2015__ADV.png
+Joint coverage	reddit-2015	NOUN	all	counts	all frequency thirds	figures/coverage__reddit-2015__NOUN.png
+Joint coverage	reddit-2015	VERB	all	counts	all frequency thirds	figures/coverage__reddit-2015__VERB.png
+Joint coverage	reddit-2017	ADJ	all	counts	all frequency thirds	figures/coverage__reddit-2017__ADJ.png
+Joint coverage	reddit-2017	ADV	all	counts	all frequency thirds	figures/coverage__reddit-2017__ADV.png
+Joint coverage	reddit-2017	NOUN	all	counts	all frequency thirds	figures/coverage__reddit-2017__NOUN.png
+Joint coverage	reddit-2017	VERB	all	counts	all frequency thirds	figures/coverage__reddit-2017__VERB.png
+Joint coverage	times	ADJ	all	counts	all frequency thirds	figures/coverage__times__ADJ.png
+Joint coverage	times	ADV	all	counts	all frequency thirds	figures/coverage__times__ADV.png
+Joint coverage	times	NOUN	all	counts	all frequency thirds	figures/coverage__times__NOUN.png
+Joint coverage	times	VERB	all	counts	all frequency thirds	figures/coverage__times__VERB.png
+Encoder curves	ccoha	ADJ	apd	absolute	restricted frequency range	figures/curves__ccoha__ADJ__apd__absolute.png
+Encoder curves	ccoha	ADJ	apd	relative to n=10	restricted frequency range	figures/curves__ccoha__ADJ__apd__relative_n10.png
+Encoder curves	ccoha	ADJ	dispersion_first	absolute	restricted frequency range	figures/curves__ccoha__ADJ__dispersion_first__absolute.png
+Encoder curves	ccoha	ADJ	dispersion_first	relative to n=10	restricted frequency range	figures/curves__ccoha__ADJ__dispersion_first__relative_n10.png
+Encoder curves	ccoha	ADJ	prt	absolute	restricted frequency range	figures/curves__ccoha__ADJ__prt__absolute.png
+Encoder curves	ccoha	ADJ	prt	relative to n=10	restricted frequency range	figures/curves__ccoha__ADJ__prt__relative_n10.png
+Encoder curves	ccoha	ADV	apd	absolute	restricted frequency range	figures/curves__ccoha__ADV__apd__absolute.png
+Encoder curves	ccoha	ADV	apd	relative to n=10	restricted frequency range	figures/curves__ccoha__ADV__apd__relative_n10.png
+Encoder curves	ccoha	ADV	dispersion_first	absolute	restricted frequency range	figures/curves__ccoha__ADV__dispersion_first__absolute.png
+Encoder curves	ccoha	ADV	dispersion_first	relative to n=10	restricted frequency range	figures/curves__ccoha__ADV__dispersion_first__relative_n10.png
+Encoder curves	ccoha	ADV	prt	absolute	restricted frequency range	figures/curves__ccoha__ADV__prt__absolute.png
+Encoder curves	ccoha	ADV	prt	relative to n=10	restricted frequency range	figures/curves__ccoha__ADV__prt__relative_n10.png
+Encoder curves	ccoha	NOUN	apd	absolute	all frequency thirds	figures/curves__ccoha__NOUN__apd__absolute.png
+Encoder curves	ccoha	NOUN	apd	relative to n=10	all frequency thirds	figures/curves__ccoha__NOUN__apd__relative_n10.png
+Encoder curves	ccoha	NOUN	dispersion_first	absolute	all frequency thirds	figures/curves__ccoha__NOUN__dispersion_first__absolute.png
+Encoder curves	ccoha	NOUN	dispersion_first	relative to n=10	all frequency thirds	figures/curves__ccoha__NOUN__dispersion_first__relative_n10.png
+Encoder curves	ccoha	NOUN	prt	absolute	all frequency thirds	figures/curves__ccoha__NOUN__prt__absolute.png
+Encoder curves	ccoha	NOUN	prt	relative to n=10	all frequency thirds	figures/curves__ccoha__NOUN__prt__relative_n10.png
+Encoder curves	ccoha	VERB	apd	absolute	all frequency thirds	figures/curves__ccoha__VERB__apd__absolute.png
+Encoder curves	ccoha	VERB	apd	relative to n=10	all frequency thirds	figures/curves__ccoha__VERB__apd__relative_n10.png
+Encoder curves	ccoha	VERB	dispersion_first	absolute	all frequency thirds	figures/curves__ccoha__VERB__dispersion_first__absolute.png
+Encoder curves	ccoha	VERB	dispersion_first	relative to n=10	all frequency thirds	figures/curves__ccoha__VERB__dispersion_first__relative_n10.png
+Encoder curves	ccoha	VERB	prt	absolute	all frequency thirds	figures/curves__ccoha__VERB__prt__absolute.png
+Encoder curves	ccoha	VERB	prt	relative to n=10	all frequency thirds	figures/curves__ccoha__VERB__prt__relative_n10.png
+Encoder curves	reddit	NOUN	apd	absolute	all frequency thirds	figures/curves__reddit__NOUN__apd__absolute.png
+Encoder curves	reddit	NOUN	apd	relative to n=10	all frequency thirds	figures/curves__reddit__NOUN__apd__relative_n10.png
+Encoder curves	reddit	NOUN	dispersion_first	absolute	all frequency thirds	figures/curves__reddit__NOUN__dispersion_first__absolute.png
+Encoder curves	reddit	NOUN	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit__NOUN__dispersion_first__relative_n10.png
+Encoder curves	reddit	NOUN	prt	absolute	all frequency thirds	figures/curves__reddit__NOUN__prt__absolute.png
+Encoder curves	reddit	NOUN	prt	relative to n=10	all frequency thirds	figures/curves__reddit__NOUN__prt__relative_n10.png
+Encoder curves	reddit	VERB	apd	absolute	restricted frequency range	figures/curves__reddit__VERB__apd__absolute.png
+Encoder curves	reddit	VERB	apd	relative to n=10	restricted frequency range	figures/curves__reddit__VERB__apd__relative_n10.png
+Encoder curves	reddit	VERB	dispersion_first	absolute	restricted frequency range	figures/curves__reddit__VERB__dispersion_first__absolute.png
+Encoder curves	reddit	VERB	dispersion_first	relative to n=10	restricted frequency range	figures/curves__reddit__VERB__dispersion_first__relative_n10.png
+Encoder curves	reddit	VERB	prt	absolute	restricted frequency range	figures/curves__reddit__VERB__prt__absolute.png
+Encoder curves	reddit	VERB	prt	relative to n=10	restricted frequency range	figures/curves__reddit__VERB__prt__relative_n10.png
+Encoder curves	reddit-2015	ADJ	apd	absolute	all frequency thirds	figures/curves__reddit-2015__ADJ__apd__absolute.png
+Encoder curves	reddit-2015	ADJ	apd	relative to n=10	all frequency thirds	figures/curves__reddit-2015__ADJ__apd__relative_n10.png
+Encoder curves	reddit-2015	ADJ	dispersion_first	absolute	all frequency thirds	figures/curves__reddit-2015__ADJ__dispersion_first__absolute.png
+Encoder curves	reddit-2015	ADJ	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit-2015__ADJ__dispersion_first__relative_n10.png
+Encoder curves	reddit-2015	ADJ	prt	absolute	all frequency thirds	figures/curves__reddit-2015__ADJ__prt__absolute.png
+Encoder curves	reddit-2015	ADJ	prt	relative to n=10	all frequency thirds	figures/curves__reddit-2015__ADJ__prt__relative_n10.png
+Encoder curves	reddit-2015	ADV	apd	absolute	all frequency thirds	figures/curves__reddit-2015__ADV__apd__absolute.png
+Encoder curves	reddit-2015	ADV	apd	relative to n=10	all frequency thirds	figures/curves__reddit-2015__ADV__apd__relative_n10.png
+Encoder curves	reddit-2015	ADV	dispersion_first	absolute	all frequency thirds	figures/curves__reddit-2015__ADV__dispersion_first__absolute.png
+Encoder curves	reddit-2015	ADV	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit-2015__ADV__dispersion_first__relative_n10.png
+Encoder curves	reddit-2015	ADV	prt	absolute	all frequency thirds	figures/curves__reddit-2015__ADV__prt__absolute.png
+Encoder curves	reddit-2015	ADV	prt	relative to n=10	all frequency thirds	figures/curves__reddit-2015__ADV__prt__relative_n10.png
+Encoder curves	reddit-2015	NOUN	apd	absolute	all frequency thirds	figures/curves__reddit-2015__NOUN__apd__absolute.png
+Encoder curves	reddit-2015	NOUN	apd	relative to n=10	all frequency thirds	figures/curves__reddit-2015__NOUN__apd__relative_n10.png
+Encoder curves	reddit-2015	NOUN	dispersion_first	absolute	all frequency thirds	figures/curves__reddit-2015__NOUN__dispersion_first__absolute.png
+Encoder curves	reddit-2015	NOUN	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit-2015__NOUN__dispersion_first__relative_n10.png
+Encoder curves	reddit-2015	NOUN	prt	absolute	all frequency thirds	figures/curves__reddit-2015__NOUN__prt__absolute.png
+Encoder curves	reddit-2015	NOUN	prt	relative to n=10	all frequency thirds	figures/curves__reddit-2015__NOUN__prt__relative_n10.png
+Encoder curves	reddit-2015	VERB	apd	absolute	all frequency thirds	figures/curves__reddit-2015__VERB__apd__absolute.png
+Encoder curves	reddit-2015	VERB	apd	relative to n=10	all frequency thirds	figures/curves__reddit-2015__VERB__apd__relative_n10.png
+Encoder curves	reddit-2015	VERB	dispersion_first	absolute	all frequency thirds	figures/curves__reddit-2015__VERB__dispersion_first__absolute.png
+Encoder curves	reddit-2015	VERB	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit-2015__VERB__dispersion_first__relative_n10.png
+Encoder curves	reddit-2015	VERB	prt	absolute	all frequency thirds	figures/curves__reddit-2015__VERB__prt__absolute.png
+Encoder curves	reddit-2015	VERB	prt	relative to n=10	all frequency thirds	figures/curves__reddit-2015__VERB__prt__relative_n10.png
+Encoder curves	reddit-2017	ADJ	apd	absolute	all frequency thirds	figures/curves__reddit-2017__ADJ__apd__absolute.png
+Encoder curves	reddit-2017	ADJ	apd	relative to n=10	all frequency thirds	figures/curves__reddit-2017__ADJ__apd__relative_n10.png
+Encoder curves	reddit-2017	ADJ	dispersion_first	absolute	all frequency thirds	figures/curves__reddit-2017__ADJ__dispersion_first__absolute.png
+Encoder curves	reddit-2017	ADJ	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit-2017__ADJ__dispersion_first__relative_n10.png
+Encoder curves	reddit-2017	ADJ	prt	absolute	all frequency thirds	figures/curves__reddit-2017__ADJ__prt__absolute.png
+Encoder curves	reddit-2017	ADJ	prt	relative to n=10	all frequency thirds	figures/curves__reddit-2017__ADJ__prt__relative_n10.png
+Encoder curves	reddit-2017	ADV	apd	absolute	all frequency thirds	figures/curves__reddit-2017__ADV__apd__absolute.png
+Encoder curves	reddit-2017	ADV	apd	relative to n=10	all frequency thirds	figures/curves__reddit-2017__ADV__apd__relative_n10.png
+Encoder curves	reddit-2017	ADV	dispersion_first	absolute	all frequency thirds	figures/curves__reddit-2017__ADV__dispersion_first__absolute.png
+Encoder curves	reddit-2017	ADV	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit-2017__ADV__dispersion_first__relative_n10.png
+Encoder curves	reddit-2017	ADV	prt	absolute	all frequency thirds	figures/curves__reddit-2017__ADV__prt__absolute.png
+Encoder curves	reddit-2017	ADV	prt	relative to n=10	all frequency thirds	figures/curves__reddit-2017__ADV__prt__relative_n10.png
+Encoder curves	reddit-2017	NOUN	apd	absolute	all frequency thirds	figures/curves__reddit-2017__NOUN__apd__absolute.png
+Encoder curves	reddit-2017	NOUN	apd	relative to n=10	all frequency thirds	figures/curves__reddit-2017__NOUN__apd__relative_n10.png
+Encoder curves	reddit-2017	NOUN	dispersion_first	absolute	all frequency thirds	figures/curves__reddit-2017__NOUN__dispersion_first__absolute.png
+Encoder curves	reddit-2017	NOUN	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit-2017__NOUN__dispersion_first__relative_n10.png
+Encoder curves	reddit-2017	NOUN	prt	absolute	all frequency thirds	figures/curves__reddit-2017__NOUN__prt__absolute.png
+Encoder curves	reddit-2017	NOUN	prt	relative to n=10	all frequency thirds	figures/curves__reddit-2017__NOUN__prt__relative_n10.png
+Encoder curves	reddit-2017	VERB	apd	absolute	all frequency thirds	figures/curves__reddit-2017__VERB__apd__absolute.png
+Encoder curves	reddit-2017	VERB	apd	relative to n=10	all frequency thirds	figures/curves__reddit-2017__VERB__apd__relative_n10.png
+Encoder curves	reddit-2017	VERB	dispersion_first	absolute	all frequency thirds	figures/curves__reddit-2017__VERB__dispersion_first__absolute.png
+Encoder curves	reddit-2017	VERB	dispersion_first	relative to n=10	all frequency thirds	figures/curves__reddit-2017__VERB__dispersion_first__relative_n10.png
+Encoder curves	reddit-2017	VERB	prt	absolute	all frequency thirds	figures/curves__reddit-2017__VERB__prt__absolute.png
+Encoder curves	reddit-2017	VERB	prt	relative to n=10	all frequency thirds	figures/curves__reddit-2017__VERB__prt__relative_n10.png
+Encoder curves	times	ADJ	apd	absolute	all frequency thirds	figures/curves__times__ADJ__apd__absolute.png
+Encoder curves	times	ADJ	apd	relative to n=10	all frequency thirds	figures/curves__times__ADJ__apd__relative_n10.png
+Encoder curves	times	ADJ	dispersion_first	absolute	all frequency thirds	figures/curves__times__ADJ__dispersion_first__absolute.png
+Encoder curves	times	ADJ	dispersion_first	relative to n=10	all frequency thirds	figures/curves__times__ADJ__dispersion_first__relative_n10.png
+Encoder curves	times	ADJ	prt	absolute	all frequency thirds	figures/curves__times__ADJ__prt__absolute.png
+Encoder curves	times	ADJ	prt	relative to n=10	all frequency thirds	figures/curves__times__ADJ__prt__relative_n10.png
+Encoder curves	times	ADV	apd	absolute	all frequency thirds	figures/curves__times__ADV__apd__absolute.png
+Encoder curves	times	ADV	apd	relative to n=10	all frequency thirds	figures/curves__times__ADV__apd__relative_n10.png
+Encoder curves	times	ADV	dispersion_first	absolute	all frequency thirds	figures/curves__times__ADV__dispersion_first__absolute.png
+Encoder curves	times	ADV	dispersion_first	relative to n=10	all frequency thirds	figures/curves__times__ADV__dispersion_first__relative_n10.png
+Encoder curves	times	ADV	prt	absolute	all frequency thirds	figures/curves__times__ADV__prt__absolute.png
+Encoder curves	times	ADV	prt	relative to n=10	all frequency thirds	figures/curves__times__ADV__prt__relative_n10.png
+Encoder curves	times	NOUN	apd	absolute	all frequency thirds	figures/curves__times__NOUN__apd__absolute.png
+Encoder curves	times	NOUN	apd	relative to n=10	all frequency thirds	figures/curves__times__NOUN__apd__relative_n10.png
+Encoder curves	times	NOUN	dispersion_first	absolute	all frequency thirds	figures/curves__times__NOUN__dispersion_first__absolute.png
+Encoder curves	times	NOUN	dispersion_first	relative to n=10	all frequency thirds	figures/curves__times__NOUN__dispersion_first__relative_n10.png
+Encoder curves	times	NOUN	prt	absolute	all frequency thirds	figures/curves__times__NOUN__prt__absolute.png
+Encoder curves	times	NOUN	prt	relative to n=10	all frequency thirds	figures/curves__times__NOUN__prt__relative_n10.png
+Encoder curves	times	VERB	apd	absolute	all frequency thirds	figures/curves__times__VERB__apd__absolute.png
+Encoder curves	times	VERB	apd	relative to n=10	all frequency thirds	figures/curves__times__VERB__apd__relative_n10.png
+Encoder curves	times	VERB	dispersion_first	absolute	all frequency thirds	figures/curves__times__VERB__dispersion_first__absolute.png
+Encoder curves	times	VERB	dispersion_first	relative to n=10	all frequency thirds	figures/curves__times__VERB__dispersion_first__relative_n10.png
+Encoder curves	times	VERB	prt	absolute	all frequency thirds	figures/curves__times__VERB__prt__absolute.png
+Encoder curves	times	VERB	prt	relative to n=10	all frequency thirds	figures/curves__times__VERB__prt__relative_n10.png
+Paired encoder gaps	all	all	prt	mean_score	mixed; see coverage	figures/paired_gaps__prt__mean_score.png
+Paired encoder gaps	all	all	prt	repeat_sd	mixed; see coverage	figures/paired_gaps__prt__repeat_sd.png
+Paired encoder gaps	all	all	apd	mean_score	mixed; see coverage	figures/paired_gaps__apd__mean_score.png
+Paired encoder gaps	all	all	apd	repeat_sd	mixed; see coverage	figures/paired_gaps__apd__repeat_sd.png
+Paired encoder gaps	all	all	dispersion_first	mean_score	mixed; see coverage	figures/paired_gaps__dispersion_first__mean_score.png
+Paired encoder gaps	all	all	dispersion_first	repeat_sd	mixed; see coverage	figures/paired_gaps__dispersion_first__repeat_sd.png
