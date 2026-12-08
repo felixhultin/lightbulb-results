@@ -1,0 +1,14 @@
+{
+  "models": [
+    "FacebookAI_xlm-roberta-base",
+    "FacebookAI_xlm-roberta-large",
+    "google-bert_bert-base-uncased",
+    "pierluigic_xl-lexeme",
+    "llama",
+    "qwen"
+  ],
+  "pool": 200,
+  "selection": "shared across six models and both variants, complete through max n",
+  "metadata": "../../embedding_data/provenance.json",
+  "senses": "original corpus counts with verified WSD overlay; Reddit annotations pooled"
+}

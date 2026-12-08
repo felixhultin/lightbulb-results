@@ -1,0 +1,17 @@
+corpus	pos	candidate_words	matched_words	included
+ccoha	ADJ	131	131	True
+ccoha	ADV	94	94	True
+ccoha	NOUN	555	555	True
+ccoha	VERB	258	258	True
+reddit-2015	ADJ	503	501	True
+reddit-2015	ADV	211	211	True
+reddit-2015	NOUN	1734	1731	True
+reddit-2015	VERB	721	721	True
+reddit-2017	ADJ	500	499	True
+reddit-2017	ADV	211	211	True
+reddit-2017	NOUN	1723	1717	True
+reddit-2017	VERB	714	712	True
+times	ADJ	428	428	True
+times	ADV	176	176	True
+times	NOUN	1348	1348	True
+times	VERB	580	580	True

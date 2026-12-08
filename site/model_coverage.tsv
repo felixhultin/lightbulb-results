@@ -1,0 +1,10 @@
+section	encoders	decoders	scope
+Embedding curves	4 models	Llama and Qwen	See section-specific word cohorts, representations and coverage
+Score differences	4 models	Llama and Qwen	See section-specific word cohorts, representations and coverage
+Separation changes	4 models	Llama and Qwen	See section-specific word cohorts, representations and coverage
+Stability heatmaps	4 models	Llama and Qwen	See section-specific word cohorts, representations and coverage
+Comparison table	4 models	Llama and Qwen	See section-specific word cohorts, representations and coverage
+Word frequency	4 models	Llama and Qwen	See section-specific word cohorts, representations and coverage
+Balanced models	4 models	Llama and Qwen	See section-specific word cohorts, representations and coverage
+Complete-word convergence	4 models	Llama and Qwen	See section-specific word cohorts, representations and coverage
+200 versus 2,000 pools	4 models	Missing 2,000-pool experiments	No decoder pool-size contrast can be calculated from current saved results

@@ -1,0 +1,17 @@
+corpus	pos	words	known_senses	matched_words_per_group	included
+ccoha	ADJ	529	529	136	True
+ccoha	ADV	216	216	63	True
+ccoha	NOUN	1878	1878	499	True
+ccoha	VERB	761	761	201	True
+reddit-2015	ADJ	53	53	13	True
+reddit-2015	ADV	16	16	3	False
+reddit-2015	NOUN	189	189	52	True
+reddit-2015	VERB	66	66	19	True
+reddit-2017	ADJ	37	37	10	True
+reddit-2017	ADV	18	18	6	False
+reddit-2017	NOUN	175	175	50	True
+reddit-2017	VERB	41	41	9	False
+times	ADJ	512	512	142	True
+times	ADV	211	211	57	True
+times	NOUN	1742	1742	478	True
+times	VERB	745	745	203	True
