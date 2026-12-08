@@ -1,0 +1,4322 @@
+{
+  "variant": "standardized",
+  "source_gallery": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/galleries/standardized",
+  "summary_root": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized",
+  "operation": "copy existing figures; verify SHA256; retain fixed-word coverage metadata",
+  "figure_count": 848,
+  "files": [
+    {
+      "path": "ccoha/apd/ccoha__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 259676,
+      "sha256": "47803ad8256d0bd0d761d258f25c5788c8dae7048f34ec41b629ff4529a138ed"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 217450,
+      "sha256": "afb84d1a6bd9510fc2cddf3bcafce4b64079fd4ba2cfb0f9903973dfda3d0f5c"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 236089,
+      "sha256": "173f1463193c45473429ba5cd678a172f10dd3382002876c6e4887f63b683ed3"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 260051,
+      "sha256": "10c146e621f2ebeaab73a68c3b71d9174ec723042e3d75dfcd6f6b5b52e399de"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 203432,
+      "sha256": "955e7947f3d252741c5ad532dc70bd2897837dcc4b3460c1c7e29630beb03b5c"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 244177,
+      "sha256": "c1229fc8d139afb762f9aed5b622af9587cd549bac7508f1d340a113631da6c8"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 251677,
+      "sha256": "72a3151ac961c80b45b0a5de4244ed418fb1fd8d0e02c3df97f5e447ff0dcf2c"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 206024,
+      "sha256": "5f82a94dbbe69c37b963355a71ddc70f2e46ffedf8b682c3c078a08de9db864a"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 196704,
+      "sha256": "4a972dc7d3704e20fa9b45f190ea4cb2607e438d22cbd5341b909e10121fca44"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 251676,
+      "sha256": "28a949c6f219260c09050e05a09913eada2cf161997066669bfa6d8f6fcce5a0"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 259634,
+      "sha256": "aecb2c1d432cebc6e4c5e6157679924bd9eb6dadd21412aa0af46dd3f7208b61"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 225161,
+      "sha256": "3b87887901d3364f556f773ab48b1167ed326c509d4d99c9672fd19f3de33168"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 218523,
+      "sha256": "569cf6de216125f3c6ca4247a42e2714259fef202ff9afd620ea89cfc7a689db"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 234580,
+      "sha256": "75e25d10e4b294a5267a653518487bbbc479124501f2277d55c6823879fb9b50"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 240311,
+      "sha256": "4b4799b8f22a34628c363916be69548e2649ee6613be6b7d87ce4e05c2a6fdc4"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 273559,
+      "sha256": "c000afb3e5a683cb6f199ae0b906bbd59cee4d64370291e76d9a1b7a121f5fdb"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 194038,
+      "sha256": "fa9d3015ab207b22193ec3945dedf8cce2477ac1a8c09315599d0684ddc01cee"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 232304,
+      "sha256": "d6917c81dae8a17d064bf0a903e35258d9666b6a27749bef612e0a6452fbc63d"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 194142,
+      "sha256": "a288e24c8cfa9d4d09e1c2321ecbd504997c62626390a2eeb631228e7f476194"
+    },
+    {
+      "path": "ccoha/apd/ccoha__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 222147,
+      "sha256": "ef3f8d7b820cd7bdd11d6e341921b7a86fd5b3e830d9170c918ec4c8e45a09b6"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 237655,
+      "sha256": "12e475e1732059340be29d674dcdea4112e45d0ff8072249c754437e9d758c70"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 231273,
+      "sha256": "41987aa1fa084b1485e76abfeced712e63414a3d394c202cbe26a05402b1e2c6"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 247995,
+      "sha256": "90f5cd5bed03d4bb96326a5a1c161c6932959886517409cb3be862c0a95a6abc"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 240541,
+      "sha256": "b50f1fa6e792906edf1bb841e6319f8fdd8a61f57c39beaa3f81ea286ea649d8"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 200661,
+      "sha256": "6275380e9cd372084eee167ebf80cfc255c3e45407df6a4def15f7725b8669ad"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 233337,
+      "sha256": "9c729297285bdc9bf45414f7b8bb24de773142eab4df732cc0ce402863c59483"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 194342,
+      "sha256": "b56e910c5e757c0ab088ae28469fa3a9db418a8575ea61b9412dbca10b776a0b"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 202506,
+      "sha256": "69c73338d5f5ab045d5961124d1fdbf09c614f9fbbb5348b9173f4a65ba59177"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 219664,
+      "sha256": "a2e0e470463c65c0907a4963958cbf5574ef2a33974350ade192d327a9d7c94a"
+    },
+    {
+      "path": "ccoha/apd/ccoha__DET__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 233974,
+      "sha256": "e0bcbdb48aeb6084d720356b2e3429a88362bdf356823c2cbae3771575e2b98f"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 202207,
+      "sha256": "f1d1ddcfeb84451e480141870718660c70a5ac7777871f568f5022ace10d68db"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 245551,
+      "sha256": "3d0cfe20d19b391c466cf0640d1292ce42e2981304e6caa4124b5f93b5f284a2"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 216619,
+      "sha256": "8cd47e160c0ee70d54a37939001a444e133efe8b58f054aa0fd39bb2137fc94c"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 224699,
+      "sha256": "82c994a93be801d4adea9e1cf28c4a38d23614c49a141dd93764f61d1f62f5af"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 214484,
+      "sha256": "32aed6fd02deea051691b386fb9e535c40257c3b9cc509e6cd37fb8886620cc8"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 222024,
+      "sha256": "31bc1ec67146d1528323f54815469d41bd9b8d96c531b9bda3d91f8d4ba1bce6"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 260075,
+      "sha256": "9d62411c39ff70c6773c71e5145b2ba52c13a25b6ea42800a2c7f256a1130ff4"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 238387,
+      "sha256": "56921900e709d0930554a518452ca9e8cc73d49849a713ac0f21347c51251b15"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 233187,
+      "sha256": "a5901306636f4c66a0cbdcd8c0055e3233fdda8025c02e9107ea98ded5af9b19"
+    },
+    {
+      "path": "ccoha/apd/ccoha__INTJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 274506,
+      "sha256": "916786594762e2948ad4370c33a8241cab23ed0406ce0a201dc1cc2618e378b9"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 278303,
+      "sha256": "1959bd537c4f6ec7f5c044e01116eae16a2b131dba92e147de601a7c4694048b"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 221615,
+      "sha256": "f49a7fe3d96cfe9624b85ab3f9cc83366f90d72fbf2acb98ddee3bba66f86992"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 222726,
+      "sha256": "a0bcf6c0ee2e7d33f5913a0d3ac98b6435090fb19be241f6a00eafa1b3db9749"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 225060,
+      "sha256": "b1562dccdf10eb62974cf64d084f13ca5afbdaa2181534afe5907fc4c443096b"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 200968,
+      "sha256": "b94887331ad00a90b6e9ab063382869c33dd916b923e13c03d80b63c0141caa9"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 187997,
+      "sha256": "aa41fd76799e0b0cb63cb9bb697b74e2bb8b903aa6775c28d8b754303876950b"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 230528,
+      "sha256": "0e20530c5df96c6d50529aa73dd14391efaee35deb11c9c91541b650257e65ee"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 217130,
+      "sha256": "fb69ec5514b3971d9e4793edddacc12895e37bc3f17e418f79b6075e3e87066a"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 199784,
+      "sha256": "86647a44179991f94512a1576a750b95b2e9bb3b5299c4e22213ae1eaaf65e1b"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 247490,
+      "sha256": "c7abdd5e64613c1a1502e34548900e9522a138fccf67b303157557f932c176ba"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 234926,
+      "sha256": "1a1997dd2b1e2bf8a9d60f0a043053bb87b8c8416656ea7272d4c9cb93c497db"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 259403,
+      "sha256": "45fc37e1aa907a32d6f6a24fb4f555afc4c91ce6a3fa8629bd60c0654268e3b4"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 218529,
+      "sha256": "7db7f60c1dda8dfe91b7fcb0b025c7fd97d89fae95ab0fe1341befd5062b1f01"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 261950,
+      "sha256": "75c83c9b5283180f61d59a57f3dd0bd9613422c1ced0ce79c44b69739939940a"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 192666,
+      "sha256": "17e411b8b8aea17d00097a8031dc945b27a0b7935aa9faf0e7c3ec227615a71d"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 216639,
+      "sha256": "4d1bf254ee56ff9ba2d43e1a446c6da8e4d8d00be41910c0f577856d71c0dcfe"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 189204,
+      "sha256": "7a0c8c46ee81de7fab9872b18660c96693dbba2c400a0a618ca8acb781910e1b"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 207955,
+      "sha256": "71af1af2db84deb7e858b6e5352f56fda6a234762a29c63890e079558280335e"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 227724,
+      "sha256": "04f8f7995070225c40eadf5ca5dd68f984e575da08af75f1240cd1109f9bd785"
+    },
+    {
+      "path": "ccoha/apd/ccoha__NUM__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 220451,
+      "sha256": "956886b161f82bb5be0245fda3677cab29cb7f918ffaa05db663ac44102ff8a7"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 258808,
+      "sha256": "675eb831ab97f7c91d3e14cf9bcdcbbb2b0c84b360bcd9c77cbc4e470ad8434c"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 227503,
+      "sha256": "519370053a8a87b9b316c535df11acf5ee1de9e5eea762157725cd03fbd77a19"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 233526,
+      "sha256": "6d0c8896fd1e4af0ee7c57acbc728d8757fe7ef5b724f48d32968af95f999848"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 272801,
+      "sha256": "291b07d281f9a069e2923083ff564d4fd18d930427f6a804b7d9e5e3f9370d86"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 194627,
+      "sha256": "49bb8c5134d2ed19976761ec9e1e71997e9b062c86323f4ef698ed2fadbed8b0"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 235653,
+      "sha256": "cee416660a2da655c39d0139122ea39f1c08654c641964c192a7441010faeb63"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 204090,
+      "sha256": "a19b4db51983f20c8ae169511a6ec11bc35c2a8f4ce9e62006567bb14e66d767"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 225819,
+      "sha256": "563dfb1579b0dd4888a7115eb5a51f580082ff4f9dedad903a86af8b301a5846"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 207597,
+      "sha256": "30ecbdc7ae4903f84c115466b32ffdf647b4f0cec8b742b9c6bff4afbf332c84"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PART__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 209283,
+      "sha256": "33ee873d0d8fcf98e8ff730d7db87c4a42316b49cbbca385866a5de48168d52c"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 230025,
+      "sha256": "4aab4d0a896c20145d4cef02f70c47b5964daa9e3cf8f65656427a74ffd08d78"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 264728,
+      "sha256": "b6dce9a694faadb4c63ceb058dc6cccd1882e0b0e9a6b357efb2cf02d891111d"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 215883,
+      "sha256": "99f88fd7f5605ebef365fedc576d973abff9aa644ecb13ea331b2af2c9a42879"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 232110,
+      "sha256": "226cc29fa5366879532cee42d4d35c643e774827d6d1ff9cfc4e63fbe52a9a76"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 224200,
+      "sha256": "fbbd9f44f96eabbf80badc9ca83fcbd001a042428b4f4b70c0b3ea055883c2e8"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 208248,
+      "sha256": "96c9f5f89eb64c969be3ead883bdc43cca134d1e6ccdf6eb735f01075943b4d5"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 186252,
+      "sha256": "772d0777314a0a1515903b747399af8f7d973848b62786e447de4b424f01bf05"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 199583,
+      "sha256": "eedcf5c25d606c38eaf646febd18e9edc464c26ee1821224799efd7bb01e5517"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 210325,
+      "sha256": "54fb606cb767579c6b3ed278a5cf6d59d96a354c4326a3cba1fcf138c84a008b"
+    },
+    {
+      "path": "ccoha/apd/ccoha__PRON__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 226929,
+      "sha256": "c1a1ef31a77f1a3fd4146c42490380e7e664587ec77989715fed283e631006bf"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 226978,
+      "sha256": "8e959af87be161eade4622e9b61182658e1e4b5cc0eb89d53d332662420b7b0a"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 190720,
+      "sha256": "2ffc37e58a8146589abd923d2ab69b8a340d0308ff9f31f46adceccf5e645847"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 207107,
+      "sha256": "1041d8c4da7d53a613a0ea5672c3b3972da3f5c40ca9f995b06fec040c7c408d"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 192469,
+      "sha256": "f62dafb4259e4c9f015ef0291886c2c680d34e54635660ffd2e6413efa847790"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 214525,
+      "sha256": "9550ec75d9dda7d74fe3ef58f2f3bebb13a47edde3c57f0f7ec648b2d0d48d44"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 216249,
+      "sha256": "ca68f678db20a0a0d8b3909feaded334244f4fb4f7a7037764cbef26db429c36"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 226700,
+      "sha256": "af3b65bfa6c3841619525ea9b50ecd04b00b69602a3b466271635538bab8caff"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 189389,
+      "sha256": "a1f52fd18bc9a0a14cba8871e58e3e6b0d789211c0450993eb1dd81aa30012fe"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 181895,
+      "sha256": "04b0ae9b27635b78c9b9d3f7e91ed1c80adce2da27a8561529ba5a63b2e98771"
+    },
+    {
+      "path": "ccoha/apd/ccoha__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 194631,
+      "sha256": "bfb67d637d721ec0efcbdf482d0916672fa404dbbfbfdae7fcc9d90fc1e776fc"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 209635,
+      "sha256": "9858c66556aee62657b17e9f39f2fd75ca3945173adaa27a330443acdfbe7572"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 232367,
+      "sha256": "f6f65a8ff78e2c2e7e6a73545c7961dcb1efc80efaa2b9be161842df5b7d67c6"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 204592,
+      "sha256": "3b2a1793fab041f155567945981becc7e1b7fda96474b24c0844124266bb337f"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 226856,
+      "sha256": "225121cbaf6761c4e4d95ec5dd3cf06d8c97175a5f65562dee1a4d1b600dc41a"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 215375,
+      "sha256": "b6138d431452fa6f841520b700a2a6bf921cb89aff91a320d799e9bb18e32cc6"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 248497,
+      "sha256": "8355a8d57fc7611402327d2433b09ad7963524179fd3a5333edeb173b6050a4e"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 200664,
+      "sha256": "891255b37849062268dce034cc3476a82d4ad1cf17e2e8908376c23a45a65c89"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 219161,
+      "sha256": "1459d4eada4335e0a87d3013abdfca7d47786d3faa133f55f7a1abb3afdf7925"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 226830,
+      "sha256": "e0339e7708e6b1051700de95816192bb64698b14744f9e323709e2741f26b29d"
+    },
+    {
+      "path": "ccoha/apd/ccoha__X__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 231212,
+      "sha256": "bffc48b061950848579e5fd7f32830041b25a587a8ed308b4bcb0a2233cc96d8"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 126136,
+      "sha256": "35ea688caa714cc7c910c3ce34a398322f95acda8aa0a872be440bd3b0539937"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 115067,
+      "sha256": "9757a1da131be527ea57152ed85f786093cc3f04d05a0db2436929a2cdc3a401"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 114694,
+      "sha256": "2f21be9cffd9648bd4ef13305e633d2f695040e8598862020ecde79c35866131"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 125572,
+      "sha256": "4f2a592028e20820e64016791a4aed2cd589f5201997e0483603f55cd5e1e81c"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 113014,
+      "sha256": "49055ec8fcc268dc9b16a1d5b1cb0924a31019917141ebd2d13ff32492ac3fb2"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 114741,
+      "sha256": "0af484572ea795a6fc432a8bc19e7059f9b10f8367db92b55c4ee00786686b7a"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 119214,
+      "sha256": "4f8bf925e05559258e4cc6f1f05b57b5ffb326811af24cf5efa2f97470c1c127"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 116390,
+      "sha256": "a202ff267cc73ae199e0b10e949793f50afa1dec79e0863559dc26da33f53e1c"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 115730,
+      "sha256": "21cb80ad49fe74a8d91881974f3a49017d25ff71c30a3d0a2c146aaa8c885cd6"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 121268,
+      "sha256": "c25bc00007885178fff77acf9136dcc376b59f6487a9bae1337b451501a01108"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 132772,
+      "sha256": "c9ffcf20ced97e2163f17f3fbe2fd24487827fce7703fb481125f53f45270dc0"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 116726,
+      "sha256": "d2368ba33639007c7f2322121b9a67dc7f73473ce0d528667e844e74d7ca9619"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 117403,
+      "sha256": "e29fd1d0510085c3d08a7359387dea6de10ba4808da344bd0fca526563a26489"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 130026,
+      "sha256": "76933147cca1e2afca013ded0945983e990318fe5c10075080528c8c2f7aa656"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 117867,
+      "sha256": "1d29e6b7b6062a0d7dd2b3dd2d226687ca61728129738f096dd6a510b7d69658"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 120041,
+      "sha256": "d31ae53557a658463565ef3785e9999c54bfd6da3e02753729d6de75432aa3c5"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 121843,
+      "sha256": "ff3d43ebe7d63935be4b7a6946a6e2ffb5464fdf047f5baae49e63c00dc9a0ab"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 120942,
+      "sha256": "febbf2e6e258c4704d1b0611c97f7fe495a817184efed264eaacd1461992c4ac"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 119921,
+      "sha256": "cf91e59c8d9261c817b483239a95dd744ec538e5f27310cda9e65d82597d88a4"
+    },
+    {
+      "path": "ccoha/prt/ccoha__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 124539,
+      "sha256": "01d81ace4443ce2491ad07e8377440c0c8ba2dd1da9d624386bcfc1d952ff312"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 147829,
+      "sha256": "68373463c02f2cff83a2d110a5bcd43b84898d3e02755f0ef502e543ec86592f"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 131276,
+      "sha256": "419d0b7fb46475060ccac517498b67f6cc660f493f8c54e54c7d1fa9e9542b4d"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 133130,
+      "sha256": "3505ce8d0885bd344f566d6d06733a7533353ccd042d9238f542ef4818193fd1"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 144755,
+      "sha256": "8b64a3282f83518658df3a289a860fce8cb4b53cf7073f35597bcc403045c113"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 132957,
+      "sha256": "13e25bac04495d7482d6dde4c7df0234b2f9f7aba847d54e1164e46645520d0d"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 137380,
+      "sha256": "acc80396ceb7fefb17e566a9b325075db96c81bbb18ef13ccd7747cb8596ba4a"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 130288,
+      "sha256": "f672ac4476d404ea92aaae3bb408134e78c22ddc78d53ffd836a39a00a460611"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 137815,
+      "sha256": "69c8b04b3d50faaa4787bf2516a8deb31e2c47ba3bd4e157a9ab65a52583bbf0"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 136696,
+      "sha256": "3eb9ee5c1afba3356fe82690fd6b639c5aacb96a0baa65afabf6cf88bdee07e4"
+    },
+    {
+      "path": "ccoha/prt/ccoha__DET__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 153180,
+      "sha256": "d3cd5765a3a3bf21353dcbc76e63a36f9a4cfb8c8e5b1ac4ce0ec797622d13e7"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 166325,
+      "sha256": "e2a326288a9795f532453f3224543ac9f78f1408a7b96dc6636be425f8553e06"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 149184,
+      "sha256": "f8b3f2177856c3b9b1a52679b3e6d72221f37311261abc981c6a127381b98be7"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 145628,
+      "sha256": "c82687bc1a83eba36691672e2710722d2f0e64d1c8b4f0fc9ee06904aff340a2"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 168938,
+      "sha256": "b374e26f9f7269798179606b09179054af0228458622c187a8c5d019ad7646fb"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 161744,
+      "sha256": "1952b83f62d1b168feef4cdc5005cb9a00ec1e715dfc9586711923d1c5a495aa"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 165285,
+      "sha256": "fccc6be3d0d3c6c0d307b1562203c88d2d8ff7d3a3b07ef441a32bb433c345e7"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 151222,
+      "sha256": "65058448ab8bc999f3ddf8ae401a69cfd8bd871497b3c2c076c8e80958693c80"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 149167,
+      "sha256": "db9f36756d8beebb8f00ba698d7d205df44fefbb5a66997a7ceb544ba7cff6fb"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 144333,
+      "sha256": "bdcd559c78372f29de5729cb23606ec7316f6cb3be8e2bdc1b695b74f6fe2fc7"
+    },
+    {
+      "path": "ccoha/prt/ccoha__INTJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 147316,
+      "sha256": "3f24ef538f46e67b77f322a2bbc58a1e19c65af9f671f83c5123a298820bb5db"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 116405,
+      "sha256": "d3ced2cf8889b60743a4b02317386e2730c344071e0024146ca4338989f1e492"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 113781,
+      "sha256": "e9a0532c95db587b3e86ec5004771c1cfb81424462ad59cbb1729b306bd1518f"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 113401,
+      "sha256": "70668ca0ab619545fd34d6c40173913d035041d6273537305e1b700e72d5aee2"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 117627,
+      "sha256": "5a58a4e913350581731f9cd661bcb07bd8a7385d4c38fe529b0064d2a533e26f"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 114039,
+      "sha256": "556fbee1075443128fb8f08c94c4aac66dc118fbbcf94286dfdfc02bd6ff0712"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 113429,
+      "sha256": "6206623be30f08ad6b3e15645c4a0f2b19f31eb5cbfdf3c9d12f73b577ec402a"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 123364,
+      "sha256": "3fb8ffcc146a170c3246fb984dcc9b3c80b175dea889c02695463536acd41329"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 115613,
+      "sha256": "a9a2a4626a029b25c586e13b1eb0b58e74b721b893e41c5a9bb5b793a684bf01"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 115151,
+      "sha256": "5763a703a0c89cf64a9432e978c6271a9c3db35ba133f53b8acfd19fbf0abaf9"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 118150,
+      "sha256": "b02fc80ea7e9b5aeaa85cc33150d2870b2259d8c8a5df842e4ea02c1f9e13a32"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 128207,
+      "sha256": "c00af26a28ecdfef3c7780d4bfe369e0fcc403e2bc8451018d9c4f133117bf41"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 120597,
+      "sha256": "8158f506e590e25da1c71488198693cf7bf3414647d189faea09e8b1c35a4c15"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 123039,
+      "sha256": "d77a71313a51d602c12767387c286323fe7844b43a7adbea836830cffdf898d1"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 132086,
+      "sha256": "89e9fd7b125149d4d82573fc34261a328e033fc3d66567c308f2ef4f293bdeba"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 119952,
+      "sha256": "2a1a74b44bef5d48089a721eb842762f7ce2c0b332c69e12fe0ed8c402a12efc"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 121223,
+      "sha256": "e11a446adc28dfb969f94853d3d466a19fa0e324aede8aa266bde03f9c63dd00"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 123082,
+      "sha256": "529942c095f93d70df605a4d23d02f1227e3e479f0be3bdc73ddb00afee440bd"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 124185,
+      "sha256": "8ce3dadb0c8b2d8c59baad5a8a0a5e7bc191bf35b1a09d57331dcffd68fe269b"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 123368,
+      "sha256": "5a84b42ccec5150a8d5021ffd4e1873c6dab97669e8ef96139075dcece89fe9b"
+    },
+    {
+      "path": "ccoha/prt/ccoha__NUM__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 128204,
+      "sha256": "e4ae9d6443258ce74ba5f9bc6fdf456a27bb534a7ed5f022ec2497586e04bd4f"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 158072,
+      "sha256": "a7883d5ffa4ea0bc04d1f20d0093a26a8987766b66e8b7b34584a0cc27615b91"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 149454,
+      "sha256": "58d107e76826363362bc781c8927f36fc62a665e1558cb04afb3cc60cc0bb449"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 154192,
+      "sha256": "e45d968322c9a79f4dccbc264651765cb0abd2982e0087c1ca5358814efc2e54"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 154666,
+      "sha256": "69452971f7b9dfa8cc87d114da39f64d73701e5cd081cadb674cc9cd2b8b2f58"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 161478,
+      "sha256": "3a60933ba923f45f94a97122b69324695f13c98ead194b7b9f1bc60dcd3b39be"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 161093,
+      "sha256": "a93dec6e6cc1805fe480cf6de89a4824f04bbce71a7c17598fce950cfe4dbf13"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 157575,
+      "sha256": "d0f055c9110d10af6a4c825483ab1f08ce42aa94b98a1a9806b81eb638c0412a"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 171525,
+      "sha256": "6b88132b43f3419d986da24009a50c75fb489f9c1761ca6a6f09de6b541fdd54"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 168772,
+      "sha256": "8c4df41e444068f44904ab8fd7cba09aa56d5c3a225a4b13db8ab4a066e3a36b"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PART__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 184512,
+      "sha256": "3080b1c33fb6783de6e5ad1a75582427e740860ae660144d7336f6919c7b032b"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 142101,
+      "sha256": "bc33464e356bbddf00728b76d53518d96ccf15a1c057adc614311022146e6444"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 124323,
+      "sha256": "98330b13d04a8a39602ae30d42e9be9be6a4b75771eb965649e8ebce69db7e97"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 125723,
+      "sha256": "a4ed35725dfff3fa0607614408fd02f4184b985a0036f2ce85922243b76014dd"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 145387,
+      "sha256": "da1b8f28056b85f2f6a1d1b32b12de49c6d08bce05da8fff6acf50dda89c6c3b"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 130425,
+      "sha256": "37472276a25db99e1dfe0d17a6152b1b983ab3ea260422591fbd35f80a35cdcf"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 131667,
+      "sha256": "fb861077b83c516fd215b96956719e76ff90e2643df2330aa3f8b1f7a97b8be2"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 128389,
+      "sha256": "27ce2322e133b2efa0d5881015cd83b75dd5061cea62071959b5d1a5227544f1"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 131094,
+      "sha256": "3254f1198334539a0328d36eb1d89769dd17b979482a58626b7263af9149225e"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 129422,
+      "sha256": "e34a645102b33cd91a56a5b71e4c34e5825897bba658aa2852a6737241cc20e7"
+    },
+    {
+      "path": "ccoha/prt/ccoha__PRON__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 134204,
+      "sha256": "9c836800988242c86b0beefc587709f6d56c3b5cb8ffd5aaf4716eab8c34cad7"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 125027,
+      "sha256": "e707e5585e72926df7aaf4903c3ab7a2629e613416416651883c2b2bed2e4a4e"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 116385,
+      "sha256": "f0b102b0fa79574140ca9e7160926e35fdcfd71b97b06e43e9a1f3d7303c1c79"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 117101,
+      "sha256": "a81f5670b74e43d52098f9afa61b36bc401e4786391d7ad390a41e81333824f0"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 125946,
+      "sha256": "a7db628555b01ca55c3a4806ba9cda638d4225f48dd7e2fcf0c29620939309bd"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 117084,
+      "sha256": "55d42fabb84ede4faec57bc4afdd00309e688e3a9d90e4ff1b7dfa490cd4eac2"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 117765,
+      "sha256": "1087806954ce7b5a1b5abce7f5771f3d1b57a1853cf531e7c56e695b1d0886b3"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 121331,
+      "sha256": "6fe68b8eba9829c11bdf2b270a1d2128b331ae5a4c91113b3dd52a9325060807"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 118042,
+      "sha256": "41eed349809d357b99991b90f84f6ffb7dceaaa7ce03422f51e83b3f75d7aede"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 117513,
+      "sha256": "11c967c4e55395b8811258da929bbbc3d530dd64fe129c1d5a9c4a008c20c736"
+    },
+    {
+      "path": "ccoha/prt/ccoha__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 115371,
+      "sha256": "3dfe6a4de40612a02dc13abbb69eb846dc8882c316a243f5a5eb1bdb82c6732a"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 147792,
+      "sha256": "d7d39a4a8dfb0336199da6e3770ec813b04d2157169a698cfb70b6c7b258521e"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 143169,
+      "sha256": "a63d124a1f911027b97e301a7c7497bc83c6c14eb535ea18a4bbc21032fe5bb4"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 143457,
+      "sha256": "3c7a386cb9b63193a4c41dfdcc35bd7f96637cf16e4d2473f54d121a4a8a5063"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 151690,
+      "sha256": "82ff3c0c84d0fb9c8f1970b368690cafc73fd5f393cab2f38f1c650a7e8976b1"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 147198,
+      "sha256": "926895c077a04581903ed901f31a2ecfdf3269067034c61a1cb104399a683d23"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 148897,
+      "sha256": "2857a35b1027d6d02ee0b33b48d478c7864b3365c1889c2f1eb31408d6ce9171"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 136272,
+      "sha256": "aa0ac3b5ad73292b73e662513710d327bbb1cfa8dd8d9e76b1ab842065b744ae"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 143799,
+      "sha256": "965738b2fba3fea4be14fe3009133fe913bb6682cca0f8adc002e80cfa7e5b30"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 146111,
+      "sha256": "e031a6e8d65b53d2551bb1515af5851f392917412bf77ec9f0abb0f1c70a9f3f"
+    },
+    {
+      "path": "ccoha/prt/ccoha__X__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 156628,
+      "sha256": "b178e05c202d1868f6cac34a5940df3c12d154bdb222385bf75e0091a9bd1649"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 238188,
+      "sha256": "379955b13f86df28940e703c17408e23132efab01e59e2f7fcb5b0c58af55061"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 233460,
+      "sha256": "568d5d779192295dd0aac56c27fb94b7b7b8f2c26ca8746f90d35c78e60a4f1d"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 233729,
+      "sha256": "3e07b11f04acc17c5528326e4e97c27f944fd35a18cf69161f242d458abafc3f"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 267194,
+      "sha256": "ee73c68e5816cb8b97b42667f35ad7c934a12b350e9a90b507f91e68b901bbab"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 234082,
+      "sha256": "fc89c9ce1ea6f92523f2e859be059b54219fc8d459b856ad269b66b3caf5afea"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 236500,
+      "sha256": "6c0b9905bfefa560ca8eada4793fbd2421bbc8a8b51a7c4f2902dc9da44ff4fc"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 224229,
+      "sha256": "b615b161aad493b35e11f13ed702f36d74afd08246e3cdfb54007e5272451467"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 243051,
+      "sha256": "0dd97d78924473be5cd78a4b3d0c5e391942573a6390ee593bdc284df63b5bd3"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 213622,
+      "sha256": "5209714b0e3b96f5cb7bffd213fa9cd6624707c1c1442f756daac9dec2317a59"
+    },
+    {
+      "path": "reddit/apd/reddit__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 238911,
+      "sha256": "a6836286a99237811652a35434964eeacec7dc2692e37e094f48b5d1478ee27c"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 232055,
+      "sha256": "7bae289d99d89528399fbeda684c8fdd7dd58dc0b763ee7d59909603bfc81fa7"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 225254,
+      "sha256": "c71f1002c158fbea13d54aad5ac02f5d39cbcc4a5524dd642f6b96bef959e807"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 245728,
+      "sha256": "4497f26782ee0c4a8e3d8a5a7f7c2f58c0ae93bf896ce161ffa3032219b0e388"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 246078,
+      "sha256": "d34eae8fec2e2d992c2e2ea50d72f0479843e97e6b8f6259f0a339d7c1e4d5bb"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 201901,
+      "sha256": "c1f656d205a0c34bce729b818b874776afa7c56825b7a240c0cb5d6d4539728f"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 223431,
+      "sha256": "b998a4968af177aa90c635003f2f34ec4d85a0556efade890bb067958dd4f494"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 196720,
+      "sha256": "2595a828ca08a268ccdbf099236e2e90b134edfa3a4ddca495a477509f884bd4"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 225351,
+      "sha256": "202cabdea793184d40617e402bddbb0862a20ed7640e5d6625e0230062c6dbe1"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 236118,
+      "sha256": "18102acdfc8f72b93095cb1e183ae540497da97515942a98215038c8c8fde98e"
+    },
+    {
+      "path": "reddit/apd/reddit__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 244035,
+      "sha256": "8c76a950e3208ebf3cfa69deaeaed50fb555a49509f480ee3e9cc3529c58469e"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 233646,
+      "sha256": "d36ca7d7ddb74e9d2a58d1be5cd403b59466bed8e1f6e50dcf23ed412063fc6e"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 275225,
+      "sha256": "4b0784068d40023e23659116ce65c196102c59223d44c8f023102e94b1ca43c9"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 207513,
+      "sha256": "dd91a14a04fb1e6bfd0c0e458bb5f4daa499e566c74fc2b130ec4d95c94d22b1"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 270942,
+      "sha256": "1278aed7b6e2f6dafaab4df06a3afea729a2c26a23daab921301f6c6a6537984"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 219954,
+      "sha256": "6b1f1bd56fb50b4ee4e23aa7a55421a11a036976a94a0fc76d81239a06e1b015"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 247930,
+      "sha256": "dbccb0dca0b3be5912e9acdaf5485faa8404185ce533abf3bf9b2b7b7f42c8f6"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 234851,
+      "sha256": "9918192b6ee03ccf319a6e98c9137cf004f9f2c77285ad7d8e1eb3ea3b2d60a9"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 227795,
+      "sha256": "bbff73942bccba669597ab40c97f628368a6956b0cb1c0bfed1cb0c563223056"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 227183,
+      "sha256": "d7d870dac081e85232bf5de7dd2e0abc09a92c0cbd38cc841def45cb616dc95b"
+    },
+    {
+      "path": "reddit/apd/reddit__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 234077,
+      "sha256": "7e037dd7b450cd37fd0066e28768249da1e853bbb797e37665c2fbebce491bcf"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 226315,
+      "sha256": "dd7883440921146301a52ad264f0d1d2bb2bb6b16d0487bda585d4025ff038c1"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 235620,
+      "sha256": "6513fab9b4c5fc7af39c9c873fc7a7f24bc3f75921c26c85ec33ead88057af46"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 211421,
+      "sha256": "ea96ef7c4c6f9f9454ef8120997eac562aed8453bc071245408d1615b361b709"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 237623,
+      "sha256": "836eb4c3cfe2b7c1ecd32da6167b032261e702e9f0537ae198d0719b1b75e242"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 249288,
+      "sha256": "604ae5658e61d60c310f9a2e5edb7b3675aa4bcd47ccd1a948dee0bcb711f0d8"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 223168,
+      "sha256": "3a13d6e7df816f0442a1b281a3c64e3ecf25e573602e5411354e25f1d8ea5961"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 209620,
+      "sha256": "c4d3f55483f14f1a5d242bebbec2637aaf4501f31afbf1d06faf2975dfa0011a"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 206682,
+      "sha256": "b32089e6f9a67b67bfa3d3d5d05f32031847cb00f279768cbc934b8ca8042d1e"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 244168,
+      "sha256": "f957c87ef3098a5961aaa2b0d01a6bf935e3354ac01592f1f7c6e169cb3bc7cd"
+    },
+    {
+      "path": "reddit/apd/reddit__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 247634,
+      "sha256": "9ba312b0678be73a152c60c089da271c5eaa8b433009f742c8ed21247c16c5e0"
+    },
+    {
+      "path": "reddit/apd/reddit__X__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 216910,
+      "sha256": "0f7bc74a524cdd09977b10d45b35f3f6a4f55aeee2fa01bdbd85cef7f63f6253"
+    },
+    {
+      "path": "reddit/apd/reddit__X__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 224541,
+      "sha256": "36d930d6c4d205fa3bfe13fe6492431e1aaddd862768a7d4341465abadf8e5d1"
+    },
+    {
+      "path": "reddit/apd/reddit__X__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 240787,
+      "sha256": "e7d8b4a470c983a925eb1f1599dc7b5103990dad77207bc4cd406a32fea93f1e"
+    },
+    {
+      "path": "reddit/apd/reddit__X__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 188519,
+      "sha256": "fff2d7123c004bfbeef42266649ecdcf29c19a1d9e4516b8cba9aea2101f84a3"
+    },
+    {
+      "path": "reddit/apd/reddit__X__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 229845,
+      "sha256": "53249a54153c61cf8547b3b8b77cc8e21cf770a46cdcf675e2df4d577b29258a"
+    },
+    {
+      "path": "reddit/apd/reddit__X__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 216015,
+      "sha256": "9e0ea0fb56a8b444cd593b34c206ae30f4df1085348346b883814a41f7e3d9f0"
+    },
+    {
+      "path": "reddit/apd/reddit__X__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 209509,
+      "sha256": "7bd67dca2273781f36f76b46e81e06239de1cecc9c495eab005159090dd79ded"
+    },
+    {
+      "path": "reddit/apd/reddit__X__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 195715,
+      "sha256": "b6a091646cca8e68c16d01e7dc52b61f37c9a821efed9c4b7f53f0131e70caeb"
+    },
+    {
+      "path": "reddit/apd/reddit__X__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 209299,
+      "sha256": "9d1092c50c16aae5bb469361458ededcd74254c9a5da6d27cee2c72b27e62e8c"
+    },
+    {
+      "path": "reddit/apd/reddit__X__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 217154,
+      "sha256": "47e7b2a16f56e913188aa8ca87f05a957f7718cddbf76f8d27501c6d888ff10b"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 123956,
+      "sha256": "2c19b972e501065298cf394e19ff4e4cdbd686a38d71205f3b013bbb8be8a64c"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 122012,
+      "sha256": "8400c0419f02272dd4d8f50bec8360ee7103882e3df2bf12cc651ea4f0dfbf0c"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 116402,
+      "sha256": "4775914cd328ed658ca257b5440432b4bd2a057aed9b0d7574d7e2125772c06c"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 126336,
+      "sha256": "e2dd6816c03fe907a66221d8328acae208230cf6fb1034ce7b85a7fefd4b8178"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 122390,
+      "sha256": "e306c3729d45528059c00ed54fb7d18b1d5404b0c81ea1895f873df38a39d085"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 116063,
+      "sha256": "20b8d6c1d81150b9e5e76290fa25a781b7c34691787594ffb7919a26afbb7b26"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 120616,
+      "sha256": "a7295848658a1be279d2384fe286baaaf75903cdaa51b4dd2ee506d1f84f3509"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 115737,
+      "sha256": "feda7217065b52197f18efd7ec11ecf34006c8b38660f0778b2253b44c8371c7"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 115155,
+      "sha256": "751224253625f31afb7ae2498cd776c271e76a5b5eccc35806ac44c78417bdc5"
+    },
+    {
+      "path": "reddit/prt/reddit__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 128294,
+      "sha256": "8390f203f345b56c00d4b4b3cf0b499ff3342d1b1dd32513e24654c935896a37"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 127783,
+      "sha256": "2ee4a56c033b8f93f468e3c27c090898ab74d8290e5d6e7b8ec2875e90f7e2b4"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 119721,
+      "sha256": "8fdca3ceda7ceb0632754efe7dff228b73705bc2849bb324154a2f6995d6646f"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 120376,
+      "sha256": "dd4dd7dea022466bf641549c01a9360b82bab3e72a837a03d241fbe3b5279875"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 127495,
+      "sha256": "f2948eeb675f43667ece39587a458c0500aa8b88a7c70b04741011cc6e07a5ec"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 126488,
+      "sha256": "54c484fdc9793ada683d20a58d23c1a3bf14b1af1485b5f15dca8d7f2164866e"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 125097,
+      "sha256": "644d4045b83773ba81c675f6cf68a48ef41e474bd9c89fb6595dc04eeb85bca5"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 127984,
+      "sha256": "9ba6dc765d331d846cea6f1662f804ed5bae8c878bc510e2d3d81d0a5641da53"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 120913,
+      "sha256": "b93a7431bef9fa6c90e0d0b1a3802ddc3c47b6244534767eeed174a09494f272"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 120488,
+      "sha256": "baa233539f1ad67a3bd386701147484732bae391f4e6ae95191bb782dee8c52e"
+    },
+    {
+      "path": "reddit/prt/reddit__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 135046,
+      "sha256": "877d9263e45c76976eb5df97177bdf118a36b6703df495bea340e09569ec18a0"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 127586,
+      "sha256": "012168fb4e60e1cceb1817df5a877f19a0dc2ac2d757f9aaf8606a637d02f65b"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 113719,
+      "sha256": "3900a687d4ad530be0408277cbae667859881e9c8036f7dd3164eeea2df882c3"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 114406,
+      "sha256": "0af39d5123ae6ea6f947ef18e1225bb63eafb9cc9d88ef5dce06da2896f8fc32"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 126915,
+      "sha256": "cc577949169a8b0ea16ef47d81d28ba8e69cd51a62406e94c7ead9695e951921"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 113915,
+      "sha256": "488285e3ca03f0a5448697fcaf22cdde437e379615792bb1f50badcafef91b02"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 114461,
+      "sha256": "7ac63c2604560a15186d95c3bb96b38d7e48b56c2b8f22602898cf52bada7437"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 123294,
+      "sha256": "3a57cd4e18343519e7cf886315db845f2f3e232c5287ffb172301e63cb58e0f5"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 113838,
+      "sha256": "c8d6f230e4101a32ab640fa3ae850fbc1ee3643834bfc6b808d9d7b2bb8e6c17"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 114176,
+      "sha256": "175baad3042320b07c6f385b2dd63e13e88e49822022e2f61a908af3406bf08b"
+    },
+    {
+      "path": "reddit/prt/reddit__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 122817,
+      "sha256": "fe6b5ae9c80a9b2408885eaf6ae956ac2c1e36876c96a9903015d479ab714647"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 132059,
+      "sha256": "6719073fc50815af564d76c55d2f7b83aca4229a074a10e366102e33ca2c4d49"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 122512,
+      "sha256": "74df5cae35494a0f1d532c1244b93f3ee6e8465998d1440c299f1f8c9d4f4548"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 121703,
+      "sha256": "94f0cef500f955c07c2d14d60b010a0fefbaf2cf7273c1627f6c5c4187e0711b"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 132596,
+      "sha256": "b1b9cbaf4c95fc0fe64776ec7804b56cc69b37c326a0b9e32193de0044ff53af"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 120928,
+      "sha256": "aff877db4b7d256d60de730b9a920d3e032bc77e99dc89d853b7baa3fcc4ba57"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 121370,
+      "sha256": "b8db663671110adac8151d91f77828f27e9b0eb401c01dea421c79955d348f8d"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 131321,
+      "sha256": "c887236dbc1b2618bab40d4c79ca5452ba3edaf33738b1851da90a6c680a87ac"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 120484,
+      "sha256": "0bfc16ecdaeb95e6d1a185e1487e2830d007d975636a7b6105006754302562d5"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 120692,
+      "sha256": "0661d4d086ef4218c3de5a4e8996c98a0bf3168cc9191a33ff11e1c17686af8d"
+    },
+    {
+      "path": "reddit/prt/reddit__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 127634,
+      "sha256": "9ae6bc3d304c40d08b73afb3f965c6e9bdc3853d1a28ba5e2359957e0aa38e05"
+    },
+    {
+      "path": "reddit/prt/reddit__X__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 170548,
+      "sha256": "1db6952ba0512a10ac84ac50897081c2640ad97762d8fa08d59d464f8efc2bfb"
+    },
+    {
+      "path": "reddit/prt/reddit__X__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 206711,
+      "sha256": "d5346d192a23272abe8aaa0e8d3804c1ec08d8ec877b5222dc099e1d0ed3e7e2"
+    },
+    {
+      "path": "reddit/prt/reddit__X__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 212301,
+      "sha256": "0f87a187a7f8b6c216ce2d0a9d0ed70cb5d426396e78f58211719152582fbe39"
+    },
+    {
+      "path": "reddit/prt/reddit__X__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 160878,
+      "sha256": "abc9a4c658d139bf161a4c9e8560c663841ae6680232d3db4dc11cc8ae664fad"
+    },
+    {
+      "path": "reddit/prt/reddit__X__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 213835,
+      "sha256": "a68ce48d666bfa6ee4718727c7d8e6a00d95ae06107532afad0d29cb5fc6d1ff"
+    },
+    {
+      "path": "reddit/prt/reddit__X__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 211166,
+      "sha256": "fa1b72d290042a8030fd57ef3d32c22930941060e57b8f81dae4a57a07f8d5ac"
+    },
+    {
+      "path": "reddit/prt/reddit__X__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 155900,
+      "sha256": "11f9836ce4fa516e264d61fd752a957c59a3bd4b87773f20a2b475143577f0b9"
+    },
+    {
+      "path": "reddit/prt/reddit__X__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 211755,
+      "sha256": "fa16678207fa3388894edc2043bae4c9635f01f03333ff27d1e8f772a2db0e1d"
+    },
+    {
+      "path": "reddit/prt/reddit__X__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 198908,
+      "sha256": "3d3d03e43da1c9c9634e019eee1eba01344a915f08da153fc04916cd4a767b8b"
+    },
+    {
+      "path": "reddit/prt/reddit__X__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 209088,
+      "sha256": "ae89b4d3c20cd7aee14a7dd0b19982121c4afe64a6cf6206c981b4ebac0b7696"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 238059,
+      "sha256": "629da23fc9c7ca5b93b48d3bceb798e46717cb087e8308ab6b9b2ea3734970e0"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 258906,
+      "sha256": "7b7a663941f590205a681d9e5305d3ced18d06827ecb73b1082fe49818b03449"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 232964,
+      "sha256": "acad3d5de40e1524fa0f0663ff565cc947b7de48a12ed906be6057908ab3ee89"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 231160,
+      "sha256": "473b781ab2663fac2f1ebf98a798a0e7ce7b980a6c22fde344a6d76aca959f72"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 269638,
+      "sha256": "9582a2ab8b3320280f7d1e7355201474afc9e768832e8cc8763d5af4b3f9b67b"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 234116,
+      "sha256": "58445c2860e12b16ac6d3504162ae59c42a5f72b1d953f3ad680fdef2af86a27"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 228623,
+      "sha256": "a1d7f8372580afa66b48e668f700bd0e54d115832da4f18acfbfaa8a215a5d17"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 218810,
+      "sha256": "eff2d420d02c0618573a88d07e8453fec6f82da9de83f31f627b0edccfa53061"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 221552,
+      "sha256": "210c2fc68e1afd55c25f76594a07f8b33c5e9e7e1fc6520b2bc192db33e65dcd"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 259507,
+      "sha256": "84f746fc17972049db6929d6e6d1234e01473aabc43a09b79b8f4e0dd3b001fe"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 248403,
+      "sha256": "bcceed4152ca7e92880a17af1b3003759f5a65d2ddd013a450bc3c86173810f2"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 228258,
+      "sha256": "5fba6e1775de6a31ac212e30755ce90ca2fb3adaad1cb0ec85eee01f85156f96"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 203418,
+      "sha256": "c5389875034bce96f61cb8d895812e57176cce36813c2de57b944f026d9bfef3"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 244562,
+      "sha256": "99c3cda9a3c0b7c852bd3d9f41bc7b9be16848ebecb8d8c50424bfeeae87bf78"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 234014,
+      "sha256": "9c2c34b6424725076718bbbc76e3c3a76a4a85ba5299ef21e2ef867250d0a55c"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 216370,
+      "sha256": "c22695d0bbc74919025558c1b336fc910da0271de0821a091d1c7dc5fe5981f1"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 208507,
+      "sha256": "02ef0bba1033b2a68f920d250499f3d4adfc10ab06e0857fa71f4ede2a045c91"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 216650,
+      "sha256": "cc4025e9ec1180f3e933dab46c8abe5bb48a11820901c4a502ec172ec02325fd"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 232878,
+      "sha256": "e63fa6385e5df7caf32eda48e0026377e99cf2419b94fe6624b4ae1f45884a1e"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 203526,
+      "sha256": "d660194fa5304a8f2ec7569da0fc2f770846677541b44a57f59a628c788ac858"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 231109,
+      "sha256": "6a773159c27abf49913931cd09a27b37dfe7762098e6ccf01b55bdbf1dce7cd5"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 222087,
+      "sha256": "ea687e8d1ae90e37264ea5449ee9669f980cea4d0cac4cd362293a594a4d9376"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 198181,
+      "sha256": "b234bffb3bf4cfd5349f6115041495eaf2defd99e4fcf1f45905c42042e7b6b3"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 223256,
+      "sha256": "0b60f38572c3c7e387dd96ec2799195a5e258552ddf12940203e772600a0f37d"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 220885,
+      "sha256": "d5554b1244064969bcfeff0fcee168aa19232041c7fc68c69d1b5985f340ab9c"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 262991,
+      "sha256": "ebca1d10030d49acbbfb08b0dc1df9add13cb7f9cf4f4a0fa0f196c4ac2f1c87"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 211567,
+      "sha256": "419ad6a0b70883b3b6878696921012e93e65562dc0648908d0d36de69dac1433"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 238557,
+      "sha256": "440ed94e24ee32774ed667b1924abe03d14e229ff8638da6a6f903ad03a4ac66"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 223668,
+      "sha256": "d59c9f909b2718697be21eb3a3d1dad3999d5d6416d416cee593bde63077a555"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__DET__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 195377,
+      "sha256": "73267fe31f56233735aeb358705ed0343f7f35bb66986e01bde11214ca8d2fb6"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 200151,
+      "sha256": "feaacbed45c43064e1a9332f88ce52f6cfe810e1a7b0b0ebb070eb5af92f2f94"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 215437,
+      "sha256": "5f5d4ddb63b06daee4d8fcae0864788e169f44290333b01a43beaae4da47caef"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 219489,
+      "sha256": "82c1223d9a3735388744edc1642506531315e17a847863fea17ddda47fa1f7d9"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 203139,
+      "sha256": "7da6748dbd48c3f6e869f60e1ff8067947816f996eb8450c8479021385a591d9"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 229311,
+      "sha256": "dd3f7d28f14658056b83b70912bdef58d274c26c9540d70b4a7a76ba184eea5f"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 240951,
+      "sha256": "0d60936f6d8c7b776a3185bd38c222399c9e99110eb3dc4439c3123e56b81560"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 231691,
+      "sha256": "30c6179a8b2b99b02e04d438c4a261c693f70d1046a09a5c735acae27c3b2b3e"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 212278,
+      "sha256": "6264ac8bc6bf75bbc52cdbd8280bee9b759257e537f9413f6db9729cd6780ab9"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 190287,
+      "sha256": "8d6d2724e26ce9c7d5dc2c66300a218eeb0843c2e994dd935f7286189b180e6c"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__INTJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 243488,
+      "sha256": "f0d8d8def006fb1ff6fef66a863cb77e261e168f5ca5a960582be5c91c78a813"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 249035,
+      "sha256": "594a08f008e2103ff6af80a688ed7eb1019dd5dbc986b8aabf5f46ea36f40340"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 232647,
+      "sha256": "c38f64ace437380265c5a5a3c7bbdee1765bd7b73bafdf7e8fc9813b2fe88909"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 231854,
+      "sha256": "7676fde04df309d1d28d41f619642448248507d1c9844e0c386262bd9c2192ed"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 224051,
+      "sha256": "cdedc4504cac45bbb22ce08d9d7c47b4422f82b4ff89cc8da9ec9069a59f6c5a"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 187893,
+      "sha256": "8b4a564cdfc05eb6a81804cd7a21abb0ff06ccb6779c2c444a3574799a89ff56"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 239384,
+      "sha256": "02b31d3c21340df301d78dfd4a2636dafc6f89d26c27e66640cfde33693650d2"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 216556,
+      "sha256": "4d203108fee815bd2471b3334170e9bece8eef998c41d6cf008e47dc8c3781fb"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 287636,
+      "sha256": "5e9b2bd59670eaaf94ddef236dbadbfb30f88bd0ae0607fa0bc74b64472bc1c2"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 211536,
+      "sha256": "12bdd60ffb35d19d6e4b1099cc5f6ec3e5eeecf138fa598d683c448186286be9"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 217746,
+      "sha256": "7f9ce646d700c14d43dcb0ff4d016c93d522bf68859f93dc869db5fdc2738f04"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 246476,
+      "sha256": "a8101c0d9bed1761596e9a69aa77b0d1f95be3ce3544315595a3310e0a6a50a6"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 262045,
+      "sha256": "1d9628af878e2fe4abd1027875231f17db005b7d1cf1e6a04dabe8f7e1f80da0"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 246515,
+      "sha256": "afe85918c7067632fc1d3f9254b1e9cffb003ff710f3379edf00195ce362465e"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 225601,
+      "sha256": "68f64886f0a2340e856e5ff7e42121b71c3ce85c5bfa721b6b059870e4101f5c"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 251741,
+      "sha256": "7259f3b8398a5a845ef7ae38b715b802981112b67da838b4fd053d45f8285a90"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 215252,
+      "sha256": "2a8b8d63edf3083064a77fd44700f117d3cfffc65ccb9075b1fc40f48bfdba32"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 201255,
+      "sha256": "48bcb56068bedc28b3a72473df83d71fec9c9f8192d301df944b5f85da80ed0f"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 254180,
+      "sha256": "6d6f54ccd3a04b986a71df745d6a4193253b77b7fbe7a78132c56f5c800a2564"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 233767,
+      "sha256": "89fb5cd521cd6cd79f90b5e0f5cf08c9fbb1028a21ffaf86c918cda2493ae67d"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__NUM__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 216444,
+      "sha256": "e4b0baa7617f4e70e85052a1865798d720e4344b2fc2dda828303346079198e2"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 243974,
+      "sha256": "bd97bec438318af3075d1d9aec41563e660be1bd09b81445328bad0417f71385"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 262961,
+      "sha256": "84ebc2ae5900c308debd53138323fa98d152a67293f0a6e3490575ec3149c1ea"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 249512,
+      "sha256": "500b6d4d9883ea72ee5e762cc8b3db02823158fc189c5e1a6ece31d1d05046f8"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 245940,
+      "sha256": "87f8d6c081bff48927305b69a0751e392f8f980ec3d993dc03e5f974ed4989cd"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 229608,
+      "sha256": "3e2e8daa90faa9cc692abf163d026ab6b7841c627c8e68e4d9aabe6dc9ca585e"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 239360,
+      "sha256": "375c1ffa1d0d50da4ba84d34fa8220dc5552437ef457730bf15c2a29ddafc78d"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 229111,
+      "sha256": "ecf688cd51ef4c86214d21d042af2fd796ceca8e6b22b7c6e640c3c034dc78ce"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 254634,
+      "sha256": "5e50d0edea8cd5a10612b5a0f77efb9b7e32922ab262e87f2109de34ad5dca4b"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 289408,
+      "sha256": "ca6c31c97aee1b229e028e6f02a3a1146f88e9f43c97d24af9b21abfb1532559"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__PART__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 212347,
+      "sha256": "0abc1da58a4b12640bc137d4a93b5e025f088785ad7b9d6a5c3de43a4f3bab3f"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 218488,
+      "sha256": "926dee486e142f111f3e8c9392f664e0b354dd9c54241f7031c9e18bcaa3c9b4"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 217071,
+      "sha256": "c3e72a29d133ced5cce4969f1eb743bca780e228e1b8ec0790e7188b007e0628"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 262672,
+      "sha256": "9194a27d7d6cda4f092a41137808b0352cc12eb345b48a6dee60c766ff17688a"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 218376,
+      "sha256": "a8039002b2c9d23d88642f5ad634c01c631bce976de045aac2867d99b76d748f"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 190216,
+      "sha256": "3d22ab2f49b6dc5112a7f2d3d5ecc7bcb7cec73472f0f2e4029c5846f6fe2d14"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 209810,
+      "sha256": "d6e8ddc176476f403fdf41067e94e79622d2bba24bcea05bbfb9f8ea30d5a817"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 217285,
+      "sha256": "785df238942dbe85fb5456170d6fba2a0a798034947e214218bdadb33feafbac"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 231840,
+      "sha256": "6a07c672226483ddb3b05b2ed70a78bd9179cdda451aae032188b3dc9c5f50ad"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 217020,
+      "sha256": "2276b88944cd36e691d2682430efd7c6f0f987a03a5a26a8c99b14dede8a5316"
+    },
+    {
+      "path": "reddit-2015/apd/reddit-2015__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 221483,
+      "sha256": "7c97bce818c7d927ff9adb15c32241aac1bd14309d740f774e0ec7ca4bc73b5f"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 145489,
+      "sha256": "9202251261cd86ef9de4e3374c372d3af051476f0a52739eac2a0e5318820e57"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 125671,
+      "sha256": "2846ebab26caf427b6b3eaa6dfe2810d78b67d87c7bd844fbb2940e50220aaf9"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 127298,
+      "sha256": "3611448b47e89d9e24f5fd70e55253341cd78367d791cdc0d641e1d937cef905"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 142911,
+      "sha256": "42f0a9457324730460a6454294c56f2c1b5e710f92dc443b03926f7954b83e44"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 125508,
+      "sha256": "59cc4769df858e019eedc49d3b26370c3c091909f736a4fc94dce9e8cb66c0dc"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 127656,
+      "sha256": "8c33c65772da4e542df77e235ad8de75efadb9a389a8b6f37c0f0fc381d1109f"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 134397,
+      "sha256": "6eb3caebe9c0329bedd10f2e74a137c419c7e9caec5a2a9c93dcd4a41937a8a3"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 124342,
+      "sha256": "8cf17196a6624c3683840b3087e2e065b2aaf2ed2890fbeb2bfebb34f6779da7"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 122316,
+      "sha256": "87c67407b2912167b9744348addfb6a5200104ec8c5ee08287d4ad01b72bf2a5"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 122248,
+      "sha256": "98337655b62d4eccfb0c18218b185701ef3d7466ba39a648968e1083b228164f"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 151354,
+      "sha256": "089c2d81e5e140d8ed9fead38ca42ecdac3f9aa4954da16f8902d07d39fd4328"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 138601,
+      "sha256": "24dcd73bf86c5dda8d42f85fac5927dcc57d254d45a2e96dafb90ba5c5c60202"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 136357,
+      "sha256": "9c7529ee23db5963461589e9ac8088c6d64322b598cb51afc0cb19bb5f734e28"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 152793,
+      "sha256": "ca7c99502ca918e7a8c333257d67022ea6a273e829ab3c4a488fc2ea99cf88aa"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 140956,
+      "sha256": "c19bfa9efa24bcc034a2f4722721c27bfd66d73d4bf066f338ec0cca1ced7349"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 137602,
+      "sha256": "64b78450d0fbd27d36e0b43c68ec5e34b5b67a8e910f76629db1f069eed62b99"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 135818,
+      "sha256": "5a7e9c1c8d1accb6f41570ce9cc104e0eee225654335850bd9e01ff5a6fb4410"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 128873,
+      "sha256": "26424e41fa0802524639f7c129822791ddb120ca164dbe6dde732d3c832ccc72"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 130911,
+      "sha256": "1f37f736a0eec95ad6cf35986e7886991061798e12bd9a7431256823f613cdb2"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 126203,
+      "sha256": "7352a269e4cb1dda0381100dd20b5b29df1e00efd5962e38d6aaa63cb014aeb1"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 181314,
+      "sha256": "3cdb2afd4918d73610541df1ff7351012de3359246cab78f9db14f639f3508e2"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 175714,
+      "sha256": "7774356817f816e6a7785fd0b8a0dac78e658400555fe9f3135d95c1ef145953"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 161927,
+      "sha256": "88d85c6634644124a9fad497cabd4f7f6af21828cb5763329035a8e8787458f6"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 173886,
+      "sha256": "ae636db9daeef3adb01d9587810b4f225a7b191787441fcc90e63a95b87287a8"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 187944,
+      "sha256": "34fd423fdef0bd917823699fc23b62dd5f9f36abee8437961bb61c419b1c3ba0"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 203739,
+      "sha256": "520d71e96e937269e08f19b91ea0446b3ed5ffdbc4fa5a1c4efbf7d2b0ee1595"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 152366,
+      "sha256": "6da58f0dc235d5d3c017c6ddeaf5c4e935283f3980ce0989b39b1395c63d505a"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 155138,
+      "sha256": "e0caeedc5a0e25951c200727a5ea521ad0fcac40ceb75dbc17b2b8f6336270f4"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 161893,
+      "sha256": "a86b5432e412755027207f3eb6001615c48dd3559e6368bbd27ff2b1590f09ed"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__DET__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 146649,
+      "sha256": "211915d01f940c6d4756db154117957f36d9dc2aecd6e4065f32edb7192aa923"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 214313,
+      "sha256": "092213fcbd3e3b176368941f27e37ee7f8066745a98a65eab0526c2d31eacbf4"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 185610,
+      "sha256": "33bac24bd921b27d594a8fe038f8d9d905d34aa7ece75185805370da3d46ad9a"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 180214,
+      "sha256": "b2323e6b1e0e642da38cfc65bd6cd4450baba2b2af51fb4f4034fc0440e69d36"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 219727,
+      "sha256": "e7ccaba60a819fd15984f2a4fd45c4d8e7287e7f1d562c4cd9cf517af06c5bbb"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 181951,
+      "sha256": "03f7df9f8b2439467e0a606bb75cf30f2eef1e9a56efa5ea514ba6bcd30656da"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 187715,
+      "sha256": "b61e04b1601af120fefdb0928deef70317e27007cd19042c0e980e0a5a9a5911"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 158775,
+      "sha256": "541a130429185caef45b6bf0e635e80afd2ec4814b6d9261cba3c4f0ec9f440b"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 169649,
+      "sha256": "7095452bec5bacaea06d26d8be08ea64c9556520209e12f9308fb1eec711e24b"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 154081,
+      "sha256": "bcebed7e59c50bdc3091a158342fb06fd5ca8ebc16af0c1c2c3d6bf9d852897e"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__INTJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 142158,
+      "sha256": "95befbf9aaf5d96ee8f7f0ce2b0787763f23c89aa54217a238a6cdfb124a4433"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 129263,
+      "sha256": "6721311a00204b66744031ea19ef96264ec4fbd591e77c4d9916f275b6458912"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 121628,
+      "sha256": "58d1bfb5a29d47ee399f00996f5734f8377c877ac58eac9392cc4038cda5f338"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 120862,
+      "sha256": "4dbfa737cf8e3fdefc633078cf5361f040d8124445ff31c9dadb4cd9e09524b7"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 128339,
+      "sha256": "247cc5e94acdc74249c6fbc240a62c474115ab5b7c236bb734f6064943debba8"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 121806,
+      "sha256": "1a54241e348aa274f09c3b24251692e1ad54e8026e2b7bc3596b84f0ac5d2fee"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 122344,
+      "sha256": "2a0b7494503f36282639211b2c8dbdc9d96c89d758e42a6be6a3fd7dfbb3b790"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 122094,
+      "sha256": "3687ad900b858316e581d0c2e75241f5ef98c7dd4411619470287f9acc983f09"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 117098,
+      "sha256": "070e3497456f5f29bb16546092d2348eb21293d4fe412a14341db4e0395dc75a"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 117053,
+      "sha256": "817b7cfe7afe100809a4ec5e06a5da35d5592eb159a78562be470c47e1302e4c"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 119231,
+      "sha256": "62cfccabcae3bbcd24377523fba116d97899f9959a5092b4a3cb1d4c96a60c97"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 138065,
+      "sha256": "347eedddd0876d3817910dd44c4f35ebaeba7e3ee642eaf4762027d11bb0baf7"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 161656,
+      "sha256": "de4488183b5cd43188cce8af59acfe9031692ec2057f83d3f8f8c00763c251e0"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 142024,
+      "sha256": "be4651aec8deff3591a8ee581a79e4b3788b7b1b85ef48623d874ff4f16c9daf"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 134419,
+      "sha256": "583e96f81ca5ccb90d361a986de440f4a9abb85f4f047ba6cb090e619d2ef19f"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 136151,
+      "sha256": "bdda7ca84aca191fbd84309eaf8cc4117648f5fee76cb3a697a7d66be2386e38"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 138528,
+      "sha256": "e6ec22f0f1e74919fe1af0cfe58d427303ea0ad644198818ad77f14eba75b939"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 137271,
+      "sha256": "3393707768dcdf09a793cb2f6678598b0cfdefcd0cadd3b2e237538425984e62"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 132760,
+      "sha256": "d216a66607b7df18f25165c66a3ae121aa47bf61e8e4d9ac909498d4906a440e"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 134131,
+      "sha256": "dee7eb5ff14508e36d0e3cb931fd45d21e7e7283a90ef326f010863b352a691f"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__NUM__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 133550,
+      "sha256": "08ce61d6ae50dd62dcb214d93f07c077385136986ca19de12159e1d36d463eb3"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 243567,
+      "sha256": "78cbe4536588f18067dc83db35ac7da2df88a9680229e0506f52095e08772d80"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 185748,
+      "sha256": "21c3bc15ed7fb052b6901dbaf75c616785924eaeaedb8b4b07c697115bc41b0f"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 180587,
+      "sha256": "b27101c5f10cdd6ea70050e883834a589b6f2f66ba4d3de655fc7e494f6ac1b5"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 252389,
+      "sha256": "b096bd2d4e90a8ce2dfd86d57fda3cc1469a34f5e1255b05bf53276f6be3436c"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 200145,
+      "sha256": "df816ba175b2253ab369d484eb8c6a0340a9c67170f5360bf18b0ae179b2f561"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 194529,
+      "sha256": "ae823d3560429a59959338fe5235dcb80ea170ae0cb0cdbe1c4e4a826ddc539f"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 248175,
+      "sha256": "4029bb1c3866ca005695ac250cb43d03184147bffe3dbbe4f294f6ddb0771d70"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 207703,
+      "sha256": "62785fb2ad0b70220a3f5f0fc72ddd2e0f075c6db449c9dc4e8a1d58d465ea26"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 211114,
+      "sha256": "3a5930b379a7952955db86b15f3f2968794c7bb1c42509786271c35cfa7b440d"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__PART__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 159444,
+      "sha256": "21c88df39a1e4355f3e27f3ea12abb5127e183ccdc23fe5a184f7bc9f754a122"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 138091,
+      "sha256": "79a3370486b93d26595d5d3ee3e0e2e4d5b27185a0270ee71aa52402ca7302cd"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 130197,
+      "sha256": "fecbd5c025ff43a5891ec41699c62cf5f9bf2691dee738165d1e6568c6f85b72"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 130036,
+      "sha256": "f88d36ccb15c6f954a58255e1763592ee3b1bcf0070f11c23a5135014aa0692a"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 139263,
+      "sha256": "279a046025eb993e795d1832ac2386a9a4f343bd6dd790d16cb582fbd4409b3a"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 131840,
+      "sha256": "5a8764d9aa1f3c3fe903b7f2a3804404807d875df58de716156f67c691d8d6f1"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 129243,
+      "sha256": "3f606a5a628afb478102b07e69473d833764b92f6d46c53e3133426b34983269"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 134449,
+      "sha256": "ac442d4f422f3c170326cdc440292c825980ea2fd3aace795dab984ed1ab07f7"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 124151,
+      "sha256": "8a125e0c39aabb79da4c7a724b74db6eb55603da9c985ba3b48a011540801f19"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 123761,
+      "sha256": "82b1f5ddd81e3775e32ef36d9b9d9220d76b57b19767ba6dcec282122b7ef337"
+    },
+    {
+      "path": "reddit-2015/prt/reddit-2015__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 124922,
+      "sha256": "392e3f377b532f22a4d4cec7f8ba6b788cfa84f07a16e6efbb78d31f2c642a3a"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 217456,
+      "sha256": "9d880b952d3fa7c52a7f31a8c33fbb05faad71f81bf6bda6e9e7f20b92dd4ddd"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 240795,
+      "sha256": "de778563bbffaeecdc9012d5e2f00c4f194853506f8cfb05242f23be430d06ed"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 217428,
+      "sha256": "587d8280fe38e976a990b47d68a6afda47c8c5da3b53bbf5578f78062635bca1"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 247094,
+      "sha256": "b8ed10bc2ba3df2327a199e2fff10226d48b443703422c751266f4159689e0b3"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 211694,
+      "sha256": "d4ff9e2a22eeec45125669c1d4e770cb40a9a50d9e9ad5a24a80b5e2b62f09c2"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 201649,
+      "sha256": "79d8f054546a858bdc19dcddcb371206764f850cf997e7271e27beffc3564f3a"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 265441,
+      "sha256": "25a59f88f0fc02c396a8b6fb487f2bb88ec087ddd1c4b873cd1bdc8f93ef0b12"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 209584,
+      "sha256": "db9d93620024f6e316bde01ff86e5587d17f3c55a2286aef1417730b672f046a"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 210317,
+      "sha256": "5482e41e2212390ec19562f85f70b65a674118537482e743c81c0b6cdca563c1"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 237498,
+      "sha256": "a37db5ba5732400cc300af720155d851fd4c66e66bed046c89b4c0d593bf2d3b"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 257176,
+      "sha256": "4feb1616cffa4219493357072d75197001c0276db56b7e1823b28940aa3891c8"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 231539,
+      "sha256": "b3855d4830dfefc045fa417bc4c9a8fedd85818426fd74f9cbdba5ebec6434a4"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 251865,
+      "sha256": "a28473ab26170710b9fb3820f659e8c13d15a2026600b49f865d9459fdfe479d"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 232907,
+      "sha256": "47a25ec904a6a7c9791096a1c251081b4805c614b317d45993b5da90a410e02a"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 226326,
+      "sha256": "9e2449f360d095412d152c4a25bfc22c22580d19ac5f8a86b38f2aa4607f1389"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 204647,
+      "sha256": "15ed2b381b85e3ec2bbc31849a6b05176e51740b83e4772bac1e2648b9f30f93"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 216997,
+      "sha256": "e3a5275c188902d39ab0bf2d2d95638ae6ba9f1f9c3586528873f87593502c62"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 269626,
+      "sha256": "8b4d76fe3162f20e7adb4d23870d4e122fa7480d8234bb45168164f8db2ac510"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 195675,
+      "sha256": "6401257c41439bf0a416f97d93dd25994bd07a08e2393f92a48b5a08d9c3f91b"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 228574,
+      "sha256": "74c243a737db1d955f9714e47d13da3f9c72529b520fdab3b4468526c314ffe8"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 196244,
+      "sha256": "fecc135d6a57dd7d528171bcdbb24495c2d68ae3951b7d1e2069a9a5a4c303df"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 223978,
+      "sha256": "9463d74e392b918518d0b61beaf60001fc1a6f4fa647d189b8c79fb29d35463f"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 246159,
+      "sha256": "ff1c0e73483d8bdd24e66e43a65dc5db0d8e835a2c8d05cb85960736332a8f55"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 242049,
+      "sha256": "4d2f787ca74f2ec15d2c9ddd1de4137b608f33fb6e066b12a23d4329de328e6f"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 190925,
+      "sha256": "1133dea974aabb82059a039dd841e00ee000792ff1b14b3dca5da9508e233332"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 191725,
+      "sha256": "efc9a7fd07e6735149796dc0b591368724d2169f5e42eb0110174477fb062b34"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 211748,
+      "sha256": "6dd5e285c9e7553482fbaaa5a237ac392b70989da509d58dbd9f1175e1ed0e54"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 222427,
+      "sha256": "dc411362471f80666e9c444de03d62ad6f50280267d01b2342f71d3a59751e68"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 194545,
+      "sha256": "913a69e37d0f96db3f620778bd431898063397b82c0e8c67abd12c36cf79c36a"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__DET__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 242632,
+      "sha256": "a79beacdd61b9fa755ee4305984223111817cda9b18f0c4ca9df87d483f29f77"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 217285,
+      "sha256": "1b523e90dbaf083719e332df271f91aaba4f4a47f3985a164f120a64d856e0e8"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 217929,
+      "sha256": "70a599f2091484d94a25465eaca9d28c42a844a91425e30855cb95595fff4191"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 247383,
+      "sha256": "edcbb09bb6371aa13b3ebd9367f9ba40b6ad027a0155964288e055700d392a07"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 214411,
+      "sha256": "c01e2131bfc70a108ca9e6fbe415742e9c66ab064ce916db83321c73694a236c"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 222195,
+      "sha256": "fb87c6ce3ccf9161bb98937187c03db79e6a9d76211b8f7f1926e669481f7dd1"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 202209,
+      "sha256": "81b0803a71961f57312b88f67fbe14fab72a47963e42a972283b4694d40cd697"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 251469,
+      "sha256": "f52e38b15525d541a35db1020ccf9160428e43d4094f4c361c41b2850300432f"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 195587,
+      "sha256": "8ec59e09aa170f4f068b6e9960d25af0fe7db5a140ffb4fdf6fed5a398908b70"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 214575,
+      "sha256": "8c91e8087ea75bb17d5b21cd10910623fd81d790d58ddde0daebcb6055c54406"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__INTJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 250971,
+      "sha256": "d87220915c2ee48cc100e1bb2da455b854a179930f3b501ef350f47a50cda10f"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 214669,
+      "sha256": "6ffcbcc0bf3766fc48634718fe37cde11f2fb7befe487e616916b764f4cafd6f"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 268331,
+      "sha256": "6463f0f769770d20a6ad44328d8d390e701fe71cc900e7288efc7a107927ee77"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 221306,
+      "sha256": "a9738d8f31f9a9a463d0e51980184f4c08455a47864363918b900b7d19d096dc"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 220915,
+      "sha256": "f9bc988dca490ca25ef92ed20f3bcd07a0df55f513c0eb18ebeb8e277e4c8c50"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 215610,
+      "sha256": "7899b2083aa559e230fc6c825b6c1db93894e13a39221eac65fc1cb6741be976"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 243887,
+      "sha256": "c49849cb9c700ec2774ebdefda70d1c3b3effe3796d87f76acdad7d1e8d07c4a"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 207482,
+      "sha256": "dca7124137fa6ac92f7a97c8801b8c7ae402204238287ca1f8875dfdecac0c46"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 235641,
+      "sha256": "2cb1e3d07148dab340fd02cf3512c650f1fb8bcba39d951f14db7d1bec639251"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 228728,
+      "sha256": "2daf82bdf70957c0c4eefb3eaee24756a3fa7a6c3cad9ae7f79d063f19cbca25"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 210573,
+      "sha256": "6d43bb1f562d5b3c5f1a73c1f3d22ada9c77bd21a3a0b3b1f825ed016e00cb49"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 235435,
+      "sha256": "0aa85f612a5956cc52614b7ea65b63fcc107d6b6a9594d9550cd9fde84592cf7"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 276486,
+      "sha256": "452f6f8f99177502c01167c3ecd5f1ed502b6a2439f13f442e842958288ada44"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 207872,
+      "sha256": "ab7e13d87d8d10b18ed51f79a989b41823b002d350bea4bc570a669be4f42c49"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 204510,
+      "sha256": "488fdf8f4e7215de4973a8cfa563f8ef5ded6c07c85b78be8126523c361b7ac5"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 244877,
+      "sha256": "0a6d2d2133951eaf1391c907b65d5f04f874767c39401d4727a3262d1ad71df7"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 250506,
+      "sha256": "7372073bbea42e72c688653b7bcee103d49ced9906fc15b7aca109ec85f58436"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 192035,
+      "sha256": "71f76729b6d6917a186c1fe419870914fd7204ec77ca313c16a3cd0d49dbdb44"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 224430,
+      "sha256": "4e24e62b58761f648747a60f95092ae12ce33a01858e865b1454e6969ec00aff"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 244561,
+      "sha256": "3f3c06be7341f034e1e6a54b22ff4ddd3554f04a8dee0e09d7df6c8b0d0de391"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__NUM__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 208719,
+      "sha256": "15fa73a4f6e2ddba84464e5dbf7282a822635aa336547e681432282ce801d87c"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__PART__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 201968,
+      "sha256": "43fb66b67d65645fdbf151e597f27ccda29cfa023ef96f5869ff852e39482b0e"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__PART__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 233432,
+      "sha256": "740e0c9590c7d8ed3607f7fdc256c8ccd0321662072291cb6a4578170db0198d"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__PART__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 213272,
+      "sha256": "45b0871e2028471589742a5d167690df877828ea2a789ed9bf12232418346735"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__PART__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 278761,
+      "sha256": "d7f022309b9109aa4f5cccf930c3dceb6235bd246147d7fe23f345e55874acdf"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 215414,
+      "sha256": "14beb3983a17b2351ed84429537e048ffb162400df1520f885486eb508a2a1e4"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 233247,
+      "sha256": "31761a98c8e8c06d4c4b7073f2327ec60a618133dbb054d8b96c7f41a6c6ba46"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 214685,
+      "sha256": "2cfb8d914589de587b00be503edb845b78877caae9731a17d5741d656783dc80"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 197100,
+      "sha256": "0df859ca059ad35f46eb85b10453b8aa23fe076f59df9263ec494e22ef13d035"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 221142,
+      "sha256": "136d0ec7af71ff08649c34fc8c8d97167efbc7871873a9ac39203805a6a3115e"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 221111,
+      "sha256": "adb5d5bf7ec6fa1e40ff300aa244c454652e8e407c59cc5588bca219201bb258"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 233418,
+      "sha256": "a60136b711e66eb0aba40c4ac0b88f6e18e5f2aa05fc5b5f5e17b2c465c2fb67"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 230466,
+      "sha256": "239bc36ff8339a6bad43a1816d5fe15bd6ca6bf0dc0ee059be1c646adcc56a50"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 229604,
+      "sha256": "d3b2ea33aa355a5403096174b0a3e3460cb9e6eb7f453dd11e559311f7f9d408"
+    },
+    {
+      "path": "reddit-2017/apd/reddit-2017__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 194590,
+      "sha256": "941eaf281033db44c564a2fa4fb6535eaa1fe381fd1070b3d2b22306dae5c67c"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 141349,
+      "sha256": "702371cdd42d0807549885c340b91075eae48287a3d604159f0419da8e1cb6d0"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 130335,
+      "sha256": "8f01eeb8262dedb75fb655a1f429cef47e1d78b4bacd564a64aa7ef703937b85"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 131319,
+      "sha256": "18737d2d80bc46cea7dbff98a82bc89b09e3740e8b94075c0d29662fdb7f8917"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 151746,
+      "sha256": "2e8b6383955e6b435169ae92546855863efc8275bf1ccbf12f891c8e6d6df4a1"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 131756,
+      "sha256": "d89e06abb7e680da5975c78a05d16eee3d74c97d7b2ee7a14e6fa71c97ef816d"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 129567,
+      "sha256": "31143436a44e1ddc570f42ef355c98a26ddd7b9e0f14489c2e4302cec9bc2e86"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 135828,
+      "sha256": "93248df4f1d6199b89d7a78d70842619f1cd50dca93c569030389c3beb997c51"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 124715,
+      "sha256": "1b8755f70c7eca32a301945149c64bde486bf5410366dc1af01471083760fa5f"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 122606,
+      "sha256": "5c3b75b162d8608798165a8d3455ab830e586fcbf36108105c34989e97aa9fa9"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 122479,
+      "sha256": "9bcacdf498c84df37804cc4ba103fee285cad483f939a9e1d3b82fffb7bce0f1"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 149422,
+      "sha256": "30063b97771da969a88543d4b7677e60fe2ae4af33ca49b0df3aa3ea48a7228f"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 135754,
+      "sha256": "76b6333d0c17f8d8830c5a5ed54ba7b2a90b99210ef299e7c999b70628d54621"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 138462,
+      "sha256": "0699e66aa44225c4309e91ecf159a694ddaddc792b86c495d540f81829a30e1b"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 149039,
+      "sha256": "34e3a71b47e9f296888f2a62ec8d9648cfa11bdbf177de32e43fa743d35e685d"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 139844,
+      "sha256": "de576c43a3d2c7907a4c9cc934275609eea44378de74fb2ec824eaaacf0ea341"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 135991,
+      "sha256": "25261989c6549caa0dccbf00e72fcf1d054d4f87a97ce767a986c18723457677"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 134902,
+      "sha256": "d37f09a7da7bb53933e801e04367567fad82d2ea4702bd05226c366964a995fb"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 131636,
+      "sha256": "6a36a9f2fa9f85ffbcab41656cdc649eba766a3cc8e4d49c56502881e92c397f"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 131318,
+      "sha256": "b4712292ae22c2aff1315a3cc27bbafef8f1de619136861f72b89c8741836c4a"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 126309,
+      "sha256": "93992be1f4462fab29406e013ad086c81ba03b21f99be80af5a978ea14ef5a0b"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 142634,
+      "sha256": "d75f4de334c82af9370411435bb935157c11e1c39aefa1b129f83cbd28434ba6"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 148650,
+      "sha256": "05c47b97c9604b8033582241788677648a03006559e278deed65ecde30328fbc"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 148707,
+      "sha256": "36c807f7a42a6d8e7d31a6f7c8f45b6993a9a874b4c9d43baa1a6a42757f2604"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 174190,
+      "sha256": "038ad7c4c9395f5a6526069190d89a99f422c2554144394a0fde7f9d6eb3fdc7"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 165226,
+      "sha256": "c1236ab99b052e61b6dc517a7478ac7de5e0dc9b81f2e79484a1a613491b7c37"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 171725,
+      "sha256": "f3b09fdc0bb9d313eb28e2a0cd05585b965093e6adfa61fcc1653de7ac471262"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 139544,
+      "sha256": "4764f1561405720950ad4222723bee312c1a926a784724fd892c7f8339b245f6"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 144934,
+      "sha256": "93fac4319b5a1fc383c6a6cba7625862b66b40450355946357325512b6227977"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 143209,
+      "sha256": "cc217e2937abd2374d4f58aefe48bc74ad78380bc563a672d8a5168f00e261bc"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__DET__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 147290,
+      "sha256": "9c17262a5ec87a1c5cb3deaefe75d3c9a17eac0bf7ec81c3ada20ebb329f3ec1"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 215113,
+      "sha256": "321054f60560b98b4158c4bb6b1da0ec243a062826b5b26d7d070a510660e7ea"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 173044,
+      "sha256": "b765c467f44a669bf7251a3d364ba3193910124bb829c892f717b19a732c58d3"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 172568,
+      "sha256": "e853ecb1ffc40ce11e2bce683c41e440025b9c10d284f9ca0b96bdb4538b9a1f"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 221300,
+      "sha256": "ffb127450d63c696fef2ca1529b3a0199abae5183c2e52143b31b4ed170fa73b"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 187804,
+      "sha256": "19e35c753624c7bfc60d5750ef681e9ff13845c12f9b5ca188bbcaaf7c4ee982"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 185262,
+      "sha256": "8c0f30c06b7b9b0ee5d2ef3bb23bc2c1dd09329beb540be52673a6d600e37fe2"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 158173,
+      "sha256": "1fa7766d15f14c467ef42b3061cf554213a6fea920818e2619f49e1d57a05305"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 158209,
+      "sha256": "f4ebf0850e10e9257ee1d3a66dd452994e868ff7d3a8fe4b2dc82d1e88723200"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 148971,
+      "sha256": "3ca169ccc3d2f6c6c816df2fa9b0e055285c413920d3f6e5a43b0c7a30529bf5"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__INTJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 144301,
+      "sha256": "48492814aed616559f43d180c7818010eaccb321e5f28dc36bfe9951565a8976"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 129389,
+      "sha256": "5992ee414b25fe429917d43151827d84454db61265390fee5aa4850426342eb8"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 120762,
+      "sha256": "df1fd7fdd5483ca96a45abb4617f5592775cf511589c6a062ec42176ce9f636e"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 122021,
+      "sha256": "210d7a1677aae5f28315c977d07250d4eed255584e4ce9dc09ae346b329b1daa"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 130336,
+      "sha256": "5974045771b3a5ab04af3318928f8779e0a0893c97bf0e22d22ab4c33603889d"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 120755,
+      "sha256": "f57791cb0bf54bff153b5cead4cff7df4ccfc3b7e3d7a4c1ec66030f10568d93"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 121949,
+      "sha256": "b976d0b57abcfa977f2451f0703276c59870f1882d68ca096a25e1ea8c3df20e"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 123974,
+      "sha256": "bf893c22c2e4f015c8f4c3f8f951ac4a62c79be1772a71f606702c0e998e7111"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 118164,
+      "sha256": "e8f92f8d3953f6f787cf48152b6b03dea688a475b68331a2bc5b89ca338bfd8d"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 118201,
+      "sha256": "7624c1a3c4c9212745f88ed866ecf2edb2c7e0f53c043cc57f28c6259f206452"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 118052,
+      "sha256": "d6695c7e5bf2b96bff916ac9d67ee39a3b28f40b518f3974078322384927919e"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 150500,
+      "sha256": "786fd44f10f9255652c95e005dcf26bf6702f45a7dbb286c49625256707e58c2"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 143023,
+      "sha256": "c2d6f42c2bb51162820b3eeba9168e0fa004b7393c775404a527523aae0f5b18"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 143489,
+      "sha256": "437a6f24344160b4ce99344eea265ea13b145f3b7edc01b28fad0f9e596f929a"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 135199,
+      "sha256": "82dcb8150e967a0ce9e4b63830c295a168d8c2965ca0deff07f9c079d704f46f"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 135889,
+      "sha256": "60bc7d6136a9c79249dd3fc92725307520551b047a9b6005037e9e305834371d"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 140560,
+      "sha256": "96ac55d676408450ec19601ced74893cb89abd0f9d4909d776d68c0410b2ed06"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 140160,
+      "sha256": "b4af8cee4bcc669950c826e0b80c3ba221fc8c3e8b0cc709b2eaf3676770c207"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 140027,
+      "sha256": "ac617b0cdef890cac3cb02c67e1eb0fe862451e59dc66627e0947cc71eee836e"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 140835,
+      "sha256": "b55c169a3f7c20b8a51276e163810d837742649bcefb0007a1a847471ff85887"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__NUM__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 134364,
+      "sha256": "a3df7d0364aca3fe1599f03fb6b321caa51f31b28ef1ef1f3c2365658be2ae7e"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__PART__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 225967,
+      "sha256": "b0c68191c1201335058ed47d9b444b4522daab68ec383e3afdfd0393615f918c"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__PART__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 190316,
+      "sha256": "777c2bb252c2d69c7363618f83e039968abd74171123b6f5ca96265d9406af6c"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__PART__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 192079,
+      "sha256": "393832c1c8191595f37f8901a110656e882f04523ac61e7c359f275293db7e2e"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__PART__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 169826,
+      "sha256": "71594a4c15616c8847550c8c1c364799cc542141c79712e85a0ed54148c9ae04"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 145250,
+      "sha256": "3fb04128f03405478da4d27d712b6fefae28f17134a0547ad1df24410ac2d3ec"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 134088,
+      "sha256": "d94bfa3d01ca51a631033daf7c37ce3a0456d663c7b7993f67e4717ca46410a3"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 133049,
+      "sha256": "eafa3f60ebb4781db35ab80ba7e4f4225b1c0ba4ba974aedb22c32d908b0e192"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 141394,
+      "sha256": "9c2441679d364e510051ffe5471a4924488569037a289da56bacf166412a766b"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 134533,
+      "sha256": "f0912049ab1111a7760fb1f3b8ade038a71ee99624c39cba12d416b3081a7688"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 133829,
+      "sha256": "e4e4df314413dd7427414cdb9ae87d3b4f930e5521e2d39a6dcc844823aa6716"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 136245,
+      "sha256": "f74a5271cd5acb31ca20818e7003023a02e488a179a8f385c34056d0d90ca2b6"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 126912,
+      "sha256": "c53e7952dc45679f43cf01438270ad3891420a8c98f459eb6e75b5b8e41a9fb4"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 127717,
+      "sha256": "a92135009acdb085e0df51b5ba7a203a18b2a3133661227604ef8c3c2a29da8f"
+    },
+    {
+      "path": "reddit-2017/prt/reddit-2017__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 124221,
+      "sha256": "3fbb177f291caa0a98658c25851b13ac4d130a8bb895d64c06e9480de0e68464"
+    },
+    {
+      "path": "times/apd/times__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 226179,
+      "sha256": "93b14fe40b8fc690db6f59dbbc58275bd67277f6373d9f186533130025f88c9f"
+    },
+    {
+      "path": "times/apd/times__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 241864,
+      "sha256": "15a9cdda994cb2e5b75b9d20cb796b7d782126cf53ae30bf2a67d659cf40d663"
+    },
+    {
+      "path": "times/apd/times__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 260814,
+      "sha256": "93605807bbc5132d7bc39beddd1a9206af356caff4054919b7aa2fb32691dbd9"
+    },
+    {
+      "path": "times/apd/times__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 225992,
+      "sha256": "d4bea84e0132c800b41679de20fe1b968117bb9ba2a039a07dcb169ef34c44c7"
+    },
+    {
+      "path": "times/apd/times__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 241024,
+      "sha256": "6bae6131531c822cbf7ef92849df429f1c4a009c213c896992a096069b8424fd"
+    },
+    {
+      "path": "times/apd/times__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 212586,
+      "sha256": "9fe988843292e3e41067503fefc99834dfe37342d2cb49b1ab3e9bcb6a78f288"
+    },
+    {
+      "path": "times/apd/times__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 224523,
+      "sha256": "8796d1c2bca7140743f676fb861d983122766ea364681174ff3aff69fd013a07"
+    },
+    {
+      "path": "times/apd/times__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 233067,
+      "sha256": "5ae4852e078648b40132dee1eb624b00e2fd5474fb8dc5d5837fea4e596916fc"
+    },
+    {
+      "path": "times/apd/times__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 202798,
+      "sha256": "7df4ba5cbd26c95eb371aaa50afdc268c246bba3af9d186a27c1e65b65442307"
+    },
+    {
+      "path": "times/apd/times__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 220481,
+      "sha256": "fd500a075aaeef8a3cb6d6adf83d3f5fe7f497a80ac9086b9e3fd0da2cd609f5"
+    },
+    {
+      "path": "times/apd/times__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 225086,
+      "sha256": "184b13faee8895ab20770f94e0973ceb1c79dfa02081552df111776171cda9dd"
+    },
+    {
+      "path": "times/apd/times__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 229894,
+      "sha256": "f25c9d8c66ffd562d4bb0c9a523699590f52cfa5df05301e9061879d3eb3f59f"
+    },
+    {
+      "path": "times/apd/times__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 211365,
+      "sha256": "d4309b7401a4d3cc47028f803e3dd6a45dc84fa9b18c86637e4fb8328ec9da9a"
+    },
+    {
+      "path": "times/apd/times__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 280110,
+      "sha256": "7f6097fc274e37d23c96c8239f6d94b5cd27f1c1440709d2484a03d8ca68fe8c"
+    },
+    {
+      "path": "times/apd/times__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 231252,
+      "sha256": "d4fdae87803adb4c907a82bb72e5903bf153968a01d36c0f69d98a3191d3ec70"
+    },
+    {
+      "path": "times/apd/times__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 192606,
+      "sha256": "4e76234e3c729a39b76fbe588fea0c5f9b642faabbd580fbeeea73512e96c6a3"
+    },
+    {
+      "path": "times/apd/times__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 222543,
+      "sha256": "1659eb0bf0d025a7c6992f380c729cc0851e862df4cd373ae48e831df54a8e6a"
+    },
+    {
+      "path": "times/apd/times__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 224052,
+      "sha256": "9a5b028f9ee37b302e7697810408b571f5908175a578a621729626cd6369d931"
+    },
+    {
+      "path": "times/apd/times__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 198422,
+      "sha256": "b18d7926b4b70172f51fe3c829e0236030ff4229a55077cc4ed0003d38c21f7b"
+    },
+    {
+      "path": "times/apd/times__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 226895,
+      "sha256": "ab31c3be35eb046467228b9e1293cbd9635d99fbc9f4eec67d71dbee6a219439"
+    },
+    {
+      "path": "times/apd/times__DET__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 180479,
+      "sha256": "795454207a2d90544f29d28584aa842e490d5a52b2122e1144161adbdd98238e"
+    },
+    {
+      "path": "times/apd/times__DET__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 228930,
+      "sha256": "1c95763d6aa7bd368f6929297784192894b05755a631379c4964ec9e051867b1"
+    },
+    {
+      "path": "times/apd/times__DET__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 228431,
+      "sha256": "1c7a471e0b29cb3a8b8317e7ed2d60c8d2a87497572e57b6b75aa8997afce002"
+    },
+    {
+      "path": "times/apd/times__DET__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 200162,
+      "sha256": "56931dd83d7132429633e48afe393775a827fe69cdcbe76fad866ae4a7d43219"
+    },
+    {
+      "path": "times/apd/times__DET__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 234889,
+      "sha256": "b8c7f9cb69435cacd7450884fb9dd209f1df20c669eca6a7485f842b4696a382"
+    },
+    {
+      "path": "times/apd/times__DET__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 258697,
+      "sha256": "437925742155150636761b4730cce28b70aa4d54b14325fc61f6731574c35fa7"
+    },
+    {
+      "path": "times/apd/times__DET__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 196620,
+      "sha256": "754795d46e5b401a91d3f6a3a66446886cdb51d8b1ee5fb1b641fc7bd948abb9"
+    },
+    {
+      "path": "times/apd/times__DET__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 188359,
+      "sha256": "a173d80f606d8329217efd6560075cf8e0d5a468f87c2a3abfbad2881de62e5f"
+    },
+    {
+      "path": "times/apd/times__DET__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 202811,
+      "sha256": "80b7684a7ea6a8b4dfcfea75802af6bfb2fa0e75a8594a42727218d621ca616b"
+    },
+    {
+      "path": "times/apd/times__DET__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 218740,
+      "sha256": "46292fc322788b29c134e899638c6d0607f25ce1d14ba1e882a605c24e70218a"
+    },
+    {
+      "path": "times/apd/times__INTJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 192375,
+      "sha256": "47f1c713e5780dff37b1d03101c54ca3c4098178c572b56b8e8cdc6b018c7840"
+    },
+    {
+      "path": "times/apd/times__INTJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 220749,
+      "sha256": "ecff856f187f4bbca0732f9d66bfd2c35453675b3caf2e5330e5407c66626636"
+    },
+    {
+      "path": "times/apd/times__INTJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 208400,
+      "sha256": "e9e4d8db77f03a2314de35b05a0ef06ddeaee98b52476f0de658d5fa5e52b3e4"
+    },
+    {
+      "path": "times/apd/times__INTJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 191919,
+      "sha256": "ad0d2db296360ebbd1fa3f8874b7bf09eda2b087a4b4c8572b3cd822cf51a484"
+    },
+    {
+      "path": "times/apd/times__INTJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 246952,
+      "sha256": "1c9b10bfff0edc686820a558f58697a61f468342c13f59851a2333aa81d15f29"
+    },
+    {
+      "path": "times/apd/times__INTJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 202334,
+      "sha256": "357f49403097e8c2939da9154f3ca17d833426b5cb74f7eec03a04e000a14482"
+    },
+    {
+      "path": "times/apd/times__INTJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 188685,
+      "sha256": "0f2d699bb0a9314ec0d98becc17fc383063b12fda153cd2efb72a4c78c1e0e85"
+    },
+    {
+      "path": "times/apd/times__INTJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 237550,
+      "sha256": "26c9236f062526d54ed89524ad78eb02a0cdb1dd33d7ed8d492f22de15fca2dc"
+    },
+    {
+      "path": "times/apd/times__INTJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 188289,
+      "sha256": "735e04f96939fbdd49eaadcf0bfa4ad45d0fffa2d7e3af84b458d7841de48d02"
+    },
+    {
+      "path": "times/apd/times__INTJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 208935,
+      "sha256": "b1d9d697d5affa0f8bb3ae720c80d28e24044ad15518e63c8ab7685ea4a93f5d"
+    },
+    {
+      "path": "times/apd/times__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 220559,
+      "sha256": "d5ff26906f6f2aa16aadeb32acdb260391ce4894c821aecebf1b5a553d3c61cc"
+    },
+    {
+      "path": "times/apd/times__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 236768,
+      "sha256": "91f763c3a3b4a58c9b3d635d4f797f9e18ef4d0d5d39c6ad969df545441410f0"
+    },
+    {
+      "path": "times/apd/times__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 235164,
+      "sha256": "b1fd0fb7b1eaa41a32e7c0492911a7e2dbc187df53d4a4426c136f8e7da78088"
+    },
+    {
+      "path": "times/apd/times__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 222366,
+      "sha256": "8abc553bf9d9404fd2bbace5c362619e37e1987043ed54baa1ca887197a36ab5"
+    },
+    {
+      "path": "times/apd/times__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 203143,
+      "sha256": "b6b13d9e7de42b601dc95dc42e9afb28e18de1edfd9024dbd9d2d6fe32fa561d"
+    },
+    {
+      "path": "times/apd/times__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 216617,
+      "sha256": "47eb60ba1ac44b49d7f41c799a92a6a95ba586b1fe95bc65afaf17399cbf6bdf"
+    },
+    {
+      "path": "times/apd/times__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 196479,
+      "sha256": "082e211b6aed67754ebe0ab4d1545b3aaa549d4f5970295413a1938da39aa3e4"
+    },
+    {
+      "path": "times/apd/times__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 218618,
+      "sha256": "ae15c726e08f648d4d524cd20e4c65900cb3d761ae1b351ba688d9e2a60ff3fb"
+    },
+    {
+      "path": "times/apd/times__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 206071,
+      "sha256": "0c08340257b8acb82969c4835bf0cbdd07b1a85274d84558c438152cf1e4ee66"
+    },
+    {
+      "path": "times/apd/times__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 251973,
+      "sha256": "937e9d2585833ddd345f7bb91bd4aa051db42740f6a762bdf0b1031bc6496b99"
+    },
+    {
+      "path": "times/apd/times__NUM__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 198803,
+      "sha256": "d6aeaa0d3df01c28d7d939277ae0aa67670325cb967e027957a9ef6315a34180"
+    },
+    {
+      "path": "times/apd/times__NUM__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 223961,
+      "sha256": "75e79a668a3763d5c9b2fcc694b3e18081af6cb0e91cd1ec4ec7d447cb9c822b"
+    },
+    {
+      "path": "times/apd/times__NUM__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 232244,
+      "sha256": "8ef90a99aea63ca77adaac221ed7d0e043f0efa7f95112e5de1bf20f006e19d3"
+    },
+    {
+      "path": "times/apd/times__NUM__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 209905,
+      "sha256": "f4faa0ed906d503db01614b100474964863c1232bcc8352a761c5d0bf673337c"
+    },
+    {
+      "path": "times/apd/times__NUM__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 230737,
+      "sha256": "8841d5427a0d854772b0747e5ef1b6476344d0d1bdccf30d6f6b7c804356f112"
+    },
+    {
+      "path": "times/apd/times__NUM__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 192140,
+      "sha256": "cdf7a4f800699045bfd7679d9a356f6869a09e2a27d64bb8b0f426e82487ab89"
+    },
+    {
+      "path": "times/apd/times__NUM__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 200181,
+      "sha256": "04774fe3b7e43d21f6b6f07a1207bb8515f65914a57bdc508be6143a6b87faf9"
+    },
+    {
+      "path": "times/apd/times__NUM__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 212896,
+      "sha256": "f0fa456c088c428dd0d35e56a28082d5bb9e649bcc1ec5c048ba8a523effe376"
+    },
+    {
+      "path": "times/apd/times__NUM__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 196971,
+      "sha256": "46dd8f44cfb3bb7228e66556b45de5d83db782b38a439000597faff86539cc04"
+    },
+    {
+      "path": "times/apd/times__NUM__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 217580,
+      "sha256": "38d2816a133bcf8d4a7e6d3463183737d3d4cfe9e7c523def29a7edf9082a5db"
+    },
+    {
+      "path": "times/apd/times__PART__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 262729,
+      "sha256": "03cc003a9ecac5e1d92e02a418da9eef0da201f047fb2a57b7ce93223684dcef"
+    },
+    {
+      "path": "times/apd/times__PART__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 232856,
+      "sha256": "5b50f446ddad74f89024da4e88445d9a91549ee0208f46e6031523ed9d71f36c"
+    },
+    {
+      "path": "times/apd/times__PART__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 232750,
+      "sha256": "2e98a7127321967a0cf03afbd01a2ce0c1234e27a7f3d48e1de687a549fb4eb7"
+    },
+    {
+      "path": "times/apd/times__PART__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 265693,
+      "sha256": "2dfa69ee518b60aa4d103b6485e5c3d1f06a849fd746050634a905edb93f6312"
+    },
+    {
+      "path": "times/apd/times__PART__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 245161,
+      "sha256": "686a8947a6e02a67db87b1899320868f8b5e38d5ec8342c9896447aae792e9c9"
+    },
+    {
+      "path": "times/apd/times__PART__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 180393,
+      "sha256": "fe5c46c2e062ab2f652b99f0aec784637b5121edba9bc04047dbd7416d2746c9"
+    },
+    {
+      "path": "times/apd/times__PART__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 256085,
+      "sha256": "f0bc39e8064699186ab01f823d5c76fb34d605a0067ec8cffb517f7a15bb4515"
+    },
+    {
+      "path": "times/apd/times__PART__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 187133,
+      "sha256": "117081e984f17e3d62f35c5d2649a2262c00ecff9e0d7c327f7097f017a6ac12"
+    },
+    {
+      "path": "times/apd/times__PART__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 196582,
+      "sha256": "a621a1c1e11dc5a0243995ddfe75d72ce3ecace17a3afacc1a9f05d6dc9671b2"
+    },
+    {
+      "path": "times/apd/times__PART__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 211988,
+      "sha256": "4366b892220bb497c7baa07e8c86f1ad897c0ee17bb81839d98ffdf26aff609d"
+    },
+    {
+      "path": "times/apd/times__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 186744,
+      "sha256": "de4caa22fcbb4c158d5cc50840c4e6debcd581091f960438e98aa7b4a3a0e73c"
+    },
+    {
+      "path": "times/apd/times__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 195900,
+      "sha256": "d785d9bd086ba619618b8c5542a43442d95777844f600f894a2ea41d56545095"
+    },
+    {
+      "path": "times/apd/times__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 219146,
+      "sha256": "79d710f1b51e77943d504bc91673cf92f15c94dbaaac33c9297feac8a9c4e0c8"
+    },
+    {
+      "path": "times/apd/times__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 193401,
+      "sha256": "a1cc7bc776bafd66eb83a0bb6b2c669b98566074fb6c5aabeb548b0605e0f2ac"
+    },
+    {
+      "path": "times/apd/times__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 207505,
+      "sha256": "e4d7755b4d62991c869469b95abf04d058aaab1b9f6c65b8e5ef55d038d66599"
+    },
+    {
+      "path": "times/apd/times__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 211776,
+      "sha256": "1fbb5f1bf3cdd4d47705cce1382210c5786e107012d02454dc67a2d7952aa6fb"
+    },
+    {
+      "path": "times/apd/times__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 189830,
+      "sha256": "10566670db50f169afdf702c130eba057f15c7864fa15b299970899016600ff7"
+    },
+    {
+      "path": "times/apd/times__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 222473,
+      "sha256": "8a81350dc6f58f7b049fc7f8b2eedac559ee01f06ff9accc32071ad1e79d7091"
+    },
+    {
+      "path": "times/apd/times__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 197098,
+      "sha256": "0c81b3d74e56eae550f7480eb5bc4140356c823e188e6688b9818796ddb5e870"
+    },
+    {
+      "path": "times/apd/times__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 223703,
+      "sha256": "f717fd24e6f958512e5b9d5b703301e2f9c93f7b7e2708ac6713f241bdbc1d9a"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 231719,
+      "sha256": "005c0cc552bb43095fe6ddd7e21f87110c2dd421e8e819eb9bdecc43ec3146c3"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 239568,
+      "sha256": "6ef7a4338a900264cd92eb7952ac3e1d55a3be200e5ec2e653d976d3f05383fa"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 240445,
+      "sha256": "9a9cedb264e0574809a5c42d35068b470b84157cfb304e7325078b4de9cdbf4e"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 232459,
+      "sha256": "6679c1cb6558d98222b1be6e2cd5b36b89155d050b1e6e03f1f27b6da4778826"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 222482,
+      "sha256": "9536ab922639b0e1c81872c0ceaee3def0d4b2a9c6b867ebd945d0d363d5602e"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 207321,
+      "sha256": "26f46adc60e7333a88769e3fd085ceb85432e5ad42c5526705c0df91d35eb04b"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 203623,
+      "sha256": "f336288b25258c3ad67d5fb543bce6175a0db97e6c12d9926da95948c8901ff6"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 244551,
+      "sha256": "2aae2e5d71bc835068c5fa09750a12ec648790bf663cfa009504641a9c182923"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 242251,
+      "sha256": "9f441c02a9ccf2ddc46db7a4a8194a60141ba57eed92e3b2287dbf3e10a6f5b3"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 239898,
+      "sha256": "20dbbd0fb7403096db0340e7c663be17f3cad88664042b24afeda87a11352836"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 192294,
+      "sha256": "3019239978b79ca33317b73b49bd154d7f8177066d5d4c56b3d174c82f90060e"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 238360,
+      "sha256": "cc07eae2ab5a1bc5d3df035481f585b79a5dd95a5dec9c9243221e413f0d35e8"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 220844,
+      "sha256": "614724aab8ccad21568485715b66651facae0d7e7f859003cccfae0fb32df508"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 189614,
+      "sha256": "d261639f316e11006d69c9348504eef8cc134e027ad16101090135906310bb7d"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 216023,
+      "sha256": "0c88aca490a08c224a9ffd0d184cc8b97f1e58f825f786bae759d45d7cd771fb"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 213384,
+      "sha256": "610cffd7fcf6a438685ecff6c5a0e69c3b7d3c72a7829edaf9d3aa5e4518ec9f"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 189916,
+      "sha256": "4de2b74e4de8b273706e41692aa5e170dd2484ff971e809731213c9e20eb5f56"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 231131,
+      "sha256": "7dccdacd61522cc457d8be4e3864402e528122d3e8af6c5510d9109c4826f64f"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 224526,
+      "sha256": "0f1e557e96ed9d854b3c49ce36e9228b67803413abc72d0dfc1a0ab113efa5bc"
+    },
+    {
+      "path": "times/apd/times-2000-2008__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 219846,
+      "sha256": "9f47dce5d648d233853abc1ca8e0d5cfac13c9b6a7c8fdc81dbb23c90cc7cd99"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 204148,
+      "sha256": "6732034842a6d5bac66962ade7cca1383ac6160c675168b8fd6d6a2524f6ddbc"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 229692,
+      "sha256": "f10d50361caaee3d50e5f9d68a2ecff6fe39b0193ee7391611770c64341eb3c8"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 236977,
+      "sha256": "7a9db19ac64b74f3731c1b31c3233aa7596819b0b30a33dbd94d4e58af9221f3"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 212642,
+      "sha256": "5a20dbc562abaa007942a1d8cafde671dbf5a37511c216e308453be053bd3a50"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 239183,
+      "sha256": "47111fa4198f53d82d3d0343a70da194af01be02e72e4a4676ba46e493d524a2"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 228255,
+      "sha256": "2523a3df22280064f08c24d3f7060fb15dcacef730477e83832312dfa71e9690"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 231297,
+      "sha256": "7c0699be8f9b2d603db7976ea467ea266d8785cd94a1ed471e833106915f0b7d"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 239565,
+      "sha256": "c14f361d8b595167add910a8478cec13d0aff88a2e8536689884eda73bd38313"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 225743,
+      "sha256": "262bf1b4f631679bf7f214dc97c4d73394003c37bf1fc9199a0a0d43ccd2cbe6"
+    },
+    {
+      "path": "times/apd/times-2000-2008__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 289389,
+      "sha256": "18ed8b7c03d2788f6a3d6d59b5e46453f4ca249d6de4f9aeadf7e66db20c123e"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 243849,
+      "sha256": "1dfb171899c0072371993102895581ef83f39ee4be89a4cf20b0a2b7331f353d"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 215567,
+      "sha256": "05eaa168f0f5cbce69dc7e8b3f6b2afae4fb89425c7b15cd5ae474d4eadfa45b"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 224294,
+      "sha256": "a2f52b31d75afa2d4e1420fc2852f4655eacb836c52d262581f8382702488081"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 222918,
+      "sha256": "81d72384631bac37662af068e53f4ed4287fcf4ed30791cf0c83eb1a5e9ca542"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 239153,
+      "sha256": "878bdbe7649e5c4d7f5cbd2872a5a778921f09067cbf2c7b78bdbdcaccb5d460"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 213436,
+      "sha256": "194641843ce7f6ce579d2c35decae46971922cc2a9d127242bbc8ed791047140"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 252916,
+      "sha256": "9b0f3c4b51370767d7ab012f6a6b1871999214ad391622ed9f7cb32774c4bdc5"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 242431,
+      "sha256": "f89bbf07f7b0898849293e919baa53077adcf141d602506cbc09b77097f1339a"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 231290,
+      "sha256": "2737358bd730ae97a0ebbf1d171a062d33aedc582bc4df6d3f983f1b6fe396db"
+    },
+    {
+      "path": "times/apd/times-2000-2008__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 205124,
+      "sha256": "83381e434dd9d8a182cb383381dd383126c75ccf5b173db8aa7a69d703c17a07"
+    },
+    {
+      "path": "times/prt/times__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 120540,
+      "sha256": "8b427ebb1f3d67e312af9520c0a3a598eb495d431c189334e2b6486aeb2987c8"
+    },
+    {
+      "path": "times/prt/times__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 114081,
+      "sha256": "2404c4415670169cc4b12bac2fd7cce1665d34334076c7ce0e3cc36a7b534a11"
+    },
+    {
+      "path": "times/prt/times__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 114143,
+      "sha256": "57f34e1e5b52926c5399a1565f3740bdcb2603b835c436529f6a980b2f495e89"
+    },
+    {
+      "path": "times/prt/times__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 119909,
+      "sha256": "a863097fd8755db3ceedbc6d8a12134049ed1ba36ecd5412cd0a66756eb9a1f3"
+    },
+    {
+      "path": "times/prt/times__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 112748,
+      "sha256": "0d145212474921cdfa2913d4a17aba94ee410619011aaf95b76e3103a8c96c1a"
+    },
+    {
+      "path": "times/prt/times__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 114558,
+      "sha256": "71ff399f20aa19920853e90a30a7bd898e3d01a3f3442f9bb762876c5e836878"
+    },
+    {
+      "path": "times/prt/times__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 120361,
+      "sha256": "ab1e92e43f0a9a934bc2ed658196b4e0c7cd5bf323012bdcc118d4e8f2ce74e9"
+    },
+    {
+      "path": "times/prt/times__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 116418,
+      "sha256": "e656799e1e2b776fbf55257a9a1d4527c30ace9543552574182a794e28f492cd"
+    },
+    {
+      "path": "times/prt/times__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 115799,
+      "sha256": "62b00b979cb3dd8a5b2320a9c67f23b38bc52b5b2a3a0bf8af66afd1f3dd27ce"
+    },
+    {
+      "path": "times/prt/times__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 121662,
+      "sha256": "202265eaed4b13da3f69456eb26e384a72ed6c7418f156e4b570d35a73543fa2"
+    },
+    {
+      "path": "times/prt/times__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 128943,
+      "sha256": "50882531bc823d67711c4eb8f84f70a5e661cdcf72f15bb808df68d628fe8851"
+    },
+    {
+      "path": "times/prt/times__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 115903,
+      "sha256": "e8af755d0fa3fd570534d1edabc081dac9b26b79394cc10b09a5de814d4e55ec"
+    },
+    {
+      "path": "times/prt/times__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 118059,
+      "sha256": "de46b83d2be2fed984e75c645f9ad0426c294aa9df05f71f9426a12c61a9c7fb"
+    },
+    {
+      "path": "times/prt/times__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 129452,
+      "sha256": "27401b763bfc00937f553bbc1964e3ef7620cd508454facc6150a2547315a084"
+    },
+    {
+      "path": "times/prt/times__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 116748,
+      "sha256": "8fb03fa4bb9e0daaa3b233b02c79740b6dbf2047e8863d46791bc70b61f99f9f"
+    },
+    {
+      "path": "times/prt/times__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 119422,
+      "sha256": "b47a83460c0e6608b37d0c8a701513004ca9acb256810df99e4c40e147d9fb9b"
+    },
+    {
+      "path": "times/prt/times__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 122868,
+      "sha256": "cc888ef561fbb7a5df9f80897fea5f1747e9022fa3032bd975eed31631c54a5a"
+    },
+    {
+      "path": "times/prt/times__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 121224,
+      "sha256": "0fffd7d9a9c462545ca95b6b927198fd1f3074f3bbc0d3da3295b9e3d934dbc7"
+    },
+    {
+      "path": "times/prt/times__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 119656,
+      "sha256": "cb81f5d331ab7866aac7624c7589fb799b0bd2039c929132704767c019bb9e25"
+    },
+    {
+      "path": "times/prt/times__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 126565,
+      "sha256": "3beaf3d463ab9e4392a5fa4cee5345ffb92bfdb04982e2827053c4fca71c1780"
+    },
+    {
+      "path": "times/prt/times__DET__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 132665,
+      "sha256": "a41645f4d221526d84a4a19de7969ac9e5adb51cbf258239f7c475ea0046c9b4"
+    },
+    {
+      "path": "times/prt/times__DET__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 126945,
+      "sha256": "d6b8a502607d360ffa88c80420cadf991353f859596bec1335e3ff7d67d9f8a8"
+    },
+    {
+      "path": "times/prt/times__DET__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 131832,
+      "sha256": "b720d200492528d2ffb77655a35f5c7a8952d59b3539cda7511abeab6664af75"
+    },
+    {
+      "path": "times/prt/times__DET__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 132180,
+      "sha256": "c2c60a414986f1283708497cda2027c2d417387255fbf0eabc97a2f0fa2e71b3"
+    },
+    {
+      "path": "times/prt/times__DET__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 138449,
+      "sha256": "9c5f24b7786126bb2cb9ef1f2c0b321f9ae13b78e446ac338d98d713a04757f5"
+    },
+    {
+      "path": "times/prt/times__DET__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 138320,
+      "sha256": "3c2d0aa02432c69bf6a13be0951e1f1d9ec4cba39ce11d6070ba6ac999bfafb2"
+    },
+    {
+      "path": "times/prt/times__DET__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 130596,
+      "sha256": "dce198b2cbd73b56c579b46f61f7d8ceef5ff14f0ea0ce6680f7881357f36f4e"
+    },
+    {
+      "path": "times/prt/times__DET__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 135471,
+      "sha256": "2db2b8420cac6d3adf2cf2ab31b0af0299d40e3af640c364369978b9cbe22b83"
+    },
+    {
+      "path": "times/prt/times__DET__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 133759,
+      "sha256": "08c2ecf413cc7b64f1b9255b5add9f92496db331fc8d6ed8e60a786f4a506869"
+    },
+    {
+      "path": "times/prt/times__DET__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 143415,
+      "sha256": "8a5ff2419b62876d9148d32ad794395cbef26dcf8b94f0020f518b5e4ec1d9ea"
+    },
+    {
+      "path": "times/prt/times__INTJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 145963,
+      "sha256": "0fb4e6f034d105037dc8a0d6dd9f2e67b1ef809282b72ee67dd0d8fd27edee89"
+    },
+    {
+      "path": "times/prt/times__INTJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 154253,
+      "sha256": "102335c62d83a5133d86038b5005d40c8492da67502a877ea5e63a31cb0c578f"
+    },
+    {
+      "path": "times/prt/times__INTJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 151285,
+      "sha256": "1472191f0477e3ddf26ff1f7402e37df6ad3f0e9c9a3dbeed3835cc5bc98422b"
+    },
+    {
+      "path": "times/prt/times__INTJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 143382,
+      "sha256": "37acaa1aec2a2a5e7a3a30dc9bcf5ddde4344fd8b0b5ec183d19bbcf572722e8"
+    },
+    {
+      "path": "times/prt/times__INTJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 159586,
+      "sha256": "ef1a0667fd17cd555d52d0873f3677e27af59d16e413599be6bd990bb6173b94"
+    },
+    {
+      "path": "times/prt/times__INTJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 163929,
+      "sha256": "92fac43ce607098d276f4f09111fe56361f56677b3f3f66fe57e1a936e83bc45"
+    },
+    {
+      "path": "times/prt/times__INTJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 145539,
+      "sha256": "00b65f5ee066c7c5da1eb6da103cdd4ec2fff766e66324d08946d8df6a175edb"
+    },
+    {
+      "path": "times/prt/times__INTJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 152542,
+      "sha256": "238f361f744d0c41ec9466f6a1589f38322fece516f877a95ea7e5fef3e4e826"
+    },
+    {
+      "path": "times/prt/times__INTJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 147046,
+      "sha256": "d8bfac7e5ef7733c6d8aec122e1a1983bd9a521eebe5e04cccb901f7056977e6"
+    },
+    {
+      "path": "times/prt/times__INTJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 157260,
+      "sha256": "015661638583c143aba4878f5f7c98cc92f39e51cd44a01be9dcf2ccfa84a121"
+    },
+    {
+      "path": "times/prt/times__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 121486,
+      "sha256": "00e7c1117e3ea06bf0bf9d0c65f9d1fa56830ade97f55cf5dabbc80917a040e0"
+    },
+    {
+      "path": "times/prt/times__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 112807,
+      "sha256": "ccbbb7b25db8f884c7f7f0b52c18be6cf8ef1ae4fdf5bbc81bf7efd474998307"
+    },
+    {
+      "path": "times/prt/times__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 112881,
+      "sha256": "529c68d89229a7d6f16d58e018db4d1d2864de0d6adf02c86b41a19eb5e6b76b"
+    },
+    {
+      "path": "times/prt/times__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 121386,
+      "sha256": "62d248842e8c04d22d947d2e6b59fea6e312d23f76674e26af6107bb89290f30"
+    },
+    {
+      "path": "times/prt/times__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 113390,
+      "sha256": "9c695b125a4bd0bb7c72568ecc2b9e9d69c054db261ba5e8b0b1ad49e00671aa"
+    },
+    {
+      "path": "times/prt/times__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 113312,
+      "sha256": "4e95df5126849709969148191154a77a806fa135aa4d896739137dc6309ebe61"
+    },
+    {
+      "path": "times/prt/times__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 115498,
+      "sha256": "4f8f854de9af0a3c003eb807e3fff553937921b85f9655d65efafa3fd767dfbc"
+    },
+    {
+      "path": "times/prt/times__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 114989,
+      "sha256": "d99d14889a7468e542f831c4c501fb983fe31ddffd6f2698730700b0f4cc73cc"
+    },
+    {
+      "path": "times/prt/times__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 114939,
+      "sha256": "7a2f87f59f1ac4572b8c3848e5c351fe71c0e3719599ca73811b7edc4350e9e0"
+    },
+    {
+      "path": "times/prt/times__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 117976,
+      "sha256": "547185d185a614b791a1bba43fb07eed19b2c3561256b19d174c46399ce7e96b"
+    },
+    {
+      "path": "times/prt/times__NUM__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 125813,
+      "sha256": "6af714d9c77c7e8f369694e1ca45bc52e6e44eaa0aa43b42996610bab33c77d1"
+    },
+    {
+      "path": "times/prt/times__NUM__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 120801,
+      "sha256": "4159f42d2fca6ce9617cb7a3611d5e022a73edce6079592642fe64d8aa76b2ff"
+    },
+    {
+      "path": "times/prt/times__NUM__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 120155,
+      "sha256": "7df2e5e50562f80fca765e29e9452e1ee24ca78567a961fbd223eb3ee0605aec"
+    },
+    {
+      "path": "times/prt/times__NUM__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 123074,
+      "sha256": "599e2b6c1d15141456ef77f1a7b5862b989d33a71d621e4206040a3c542f7a3a"
+    },
+    {
+      "path": "times/prt/times__NUM__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 118786,
+      "sha256": "588313c62fdbe0e3f6a8c5cbed1e4291d5bef9f19a4313f4a822eeffc1244143"
+    },
+    {
+      "path": "times/prt/times__NUM__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 121221,
+      "sha256": "5945dcbb2a2b51be797b463e1072542bc4010ce1c0ddadc75eb631d2cb9bc1d2"
+    },
+    {
+      "path": "times/prt/times__NUM__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 124842,
+      "sha256": "8dba2c536bb28b2c47dc27042e982db439b274546e5bf91e591810e1c0aed1ee"
+    },
+    {
+      "path": "times/prt/times__NUM__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 123141,
+      "sha256": "3d784229de1823f897ff489512fbf738c5aa5bd8c658d7082b96e0ab96b6da6e"
+    },
+    {
+      "path": "times/prt/times__NUM__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 122408,
+      "sha256": "637ccd32fee49bacbf336b25a434d80a99a9034d2b410e9d9a036378d811d77d"
+    },
+    {
+      "path": "times/prt/times__NUM__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 124477,
+      "sha256": "ee07185255e89af7e000b865cca6f0b7f726855f3c6fca74bf0cca66d9702e0c"
+    },
+    {
+      "path": "times/prt/times__PART__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 171709,
+      "sha256": "9bff2c326e93f4790e19246eae62ecb04666036e949c1b8bcccb16e33f5dd1aa"
+    },
+    {
+      "path": "times/prt/times__PART__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 165274,
+      "sha256": "1abf51d355c8df345f5f28c657a1154857e8bad5b05e4eadd4427c6e93d7623e"
+    },
+    {
+      "path": "times/prt/times__PART__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 163951,
+      "sha256": "b6f2ee9bfa54a49e885ebeebb22e7a087018037113c8c731ec9bbdb2e829e83b"
+    },
+    {
+      "path": "times/prt/times__PART__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 172477,
+      "sha256": "09951e2cc35f3a6d2dcb2fd00ac7ef128f80bd892ad92c55c68e5935584e8be4"
+    },
+    {
+      "path": "times/prt/times__PART__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 171108,
+      "sha256": "8e1b221a3afa5680b51730213dc3fac0b6baa770bace7dde08b177475742fc38"
+    },
+    {
+      "path": "times/prt/times__PART__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 167449,
+      "sha256": "735d34faef3a22020837571327deeb082ef85e66f6c8efb9959cf517be60dbb4"
+    },
+    {
+      "path": "times/prt/times__PART__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 164532,
+      "sha256": "7d265d1896b2d252629bd9bd6e906cde6c10a2c69edb8ed8ac5b01ea2e798500"
+    },
+    {
+      "path": "times/prt/times__PART__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 170408,
+      "sha256": "8c8e92a7570ee0e351858055eae2b268da6bd588c368aee56684b4acc10fbc46"
+    },
+    {
+      "path": "times/prt/times__PART__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 172485,
+      "sha256": "b9f3f95ab7cd34c0b3d853bec3ffd00cfc9012d2b95b26109bff83d9ee48458c"
+    },
+    {
+      "path": "times/prt/times__PART__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 169895,
+      "sha256": "77e222b70e320c4c5cbd7ed18dd14014066c1301ca64e9fbabf25e591df42617"
+    },
+    {
+      "path": "times/prt/times__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 125615,
+      "sha256": "b583d7f77951869aa88da9d60b6cca3a446e032a92c3db91916480b5088d1b14"
+    },
+    {
+      "path": "times/prt/times__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 116404,
+      "sha256": "2a66f5782b2e8060403d8d96adc8deac0a58ebcc6caad5111cf9f037fb24593a"
+    },
+    {
+      "path": "times/prt/times__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 116558,
+      "sha256": "7962687357dd51276dfa51aa26f677d57ad0cf2f82769260b160958ca99dd0f8"
+    },
+    {
+      "path": "times/prt/times__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 124014,
+      "sha256": "47e476c3e745fe78c48fb76622326c531aa565b1048f8e5728523245db17edb9"
+    },
+    {
+      "path": "times/prt/times__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 117756,
+      "sha256": "1a7b7fb18ddfa1ebbd13c62cf08fa94bad185252083e67a810c1877731f7c016"
+    },
+    {
+      "path": "times/prt/times__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 116436,
+      "sha256": "925c6b63d5fefb262b559c8ec8061bcbf1cb69236102076809be1d5316ad11ff"
+    },
+    {
+      "path": "times/prt/times__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 121994,
+      "sha256": "8308db3c87d168bcada4966bbcfa0c1c4d2d5d862758c69410f318344c483007"
+    },
+    {
+      "path": "times/prt/times__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 117109,
+      "sha256": "8d503f361b0203435d7fa72c073d92febc2f37a6f96882dfbf96a23a007e18ad"
+    },
+    {
+      "path": "times/prt/times__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 117273,
+      "sha256": "9542f7072002c8b2e8e0b3903ca461070c7bb7c7b5a6f400e628f61d09bc0d8c"
+    },
+    {
+      "path": "times/prt/times__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 116419,
+      "sha256": "a5247bbc5d2e900ab0897b29c41e3c88b4d54091b1d4f4d602e0f0c8856e1264"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 123210,
+      "sha256": "6994b73f8a184db21bbe3bef8835b43ecb772562e574a2fa2d3051cd8087e2aa"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 126199,
+      "sha256": "7964bcae2e2775f33ecf4159b8f37a696f0fb6d5d8b76113df0b5d8137485103"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 118723,
+      "sha256": "626ea9d8942498b0596d00be7dc9dae840677e7388564428ccfa013a16319f0f"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 121869,
+      "sha256": "70f594e343bd2c006a30f210da1aa075a421ba9cf50100d94f8c7388030be146"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 128224,
+      "sha256": "ee7a658b7b61f477888e387365c90559605e29c1adc75ba8353808cba9318f0e"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 120841,
+      "sha256": "7709147cf09f4d82ba27a2a1793712a3f97ec7dfdcef6782af08b3f7ff87474a"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 123141,
+      "sha256": "42f8bf351af5bb63960f79c2d6f105666009991831ddb905695a15679cc0df35"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 120590,
+      "sha256": "a8e27f3dfbedd1812da4c921c2466f8e4910a7f623bd909aba120b463070b564"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 118835,
+      "sha256": "7fa3d6231f7a476684bbed9badfe8bee35fce3e20a619246d19d67ce425bb73e"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADJ__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 135314,
+      "sha256": "88c9641528948de0a2712f953be8fc0f18cc760cafa3bf11bb95edaa1ffb8cdd"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 130794,
+      "sha256": "4f9ac3fd6866429df7e44f818c2c017fee461d2d8203fc4341f76eb798614c64"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 126710,
+      "sha256": "eb3570df2687d60a7b38e32eaf4baac5e1908b54b11ba2c56629e054d0b416e4"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 127372,
+      "sha256": "5b8659c0319a9880a5d1a6169da312a303e08dae32a70832f9494195d2309d9f"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 128886,
+      "sha256": "da0ed05411581a1cd0bd63b065b159af4ca5034b3c7d06956d850c7da85b74ac"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 136080,
+      "sha256": "7074611cc17ce92020a1361f620ca91d8785ff849b43670b06434ad7a3f2581a"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 135979,
+      "sha256": "8bee2cf3d5a6b737d9c32b4bab25162b4fa953a830279e6321dd28ff8b43e681"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 130133,
+      "sha256": "dcd2247278344a3d5b8c618e665372473438297e838d8751286660e4db0a4b41"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 127870,
+      "sha256": "211a92e499d2f0028df89e15d0e4095208f122b7c8e0cf2f4212f661efb06a1b"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 126871,
+      "sha256": "152a51b0f3deaebf5c31a85062595a74655079f82a3a3afd2537fe177e78ba6e"
+    },
+    {
+      "path": "times/prt/times-2000-2008__ADV__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 135252,
+      "sha256": "38f77d7986ea9a320bad72106bacef91043abb8122daffe3361367b0691c3c91"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 130855,
+      "sha256": "93416e23fc89d6e7d6678a757173597f0563b011b44ac0088c78f8f078720f35"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 118944,
+      "sha256": "64a0a3fe43d7c2d0ee379c6b1fc8f8b9058a1547e492e8334206acc03c734385"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 119348,
+      "sha256": "f3ef73a5551ea297ef69616877e60c73a0029e3995abf029ce4a72735e41030b"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 130184,
+      "sha256": "0ebf5e2dbfe192169e037a34b74104838619a2b15d8dc93f39a5ce5e70027299"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 118681,
+      "sha256": "b0849265495134c19f13f1c5cc0bc08c62734fd14ddb9252aa054012c9786010"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 119742,
+      "sha256": "9448af60b39a73ee42035029198a89f32b3d01b2ed40912b69a1772b4d8ec25e"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 130809,
+      "sha256": "cf564d3c6fbe2611a2f562c91ca077b08c258b8ac1c44e92b9b09f506576f6be"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 118822,
+      "sha256": "acb2ad4dea8b71276c079a7df72a82ca38e46acc1eccee15f1347858c9febc39"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 118559,
+      "sha256": "da8a7c5ded725d6f5bc05c20584203fa5c2b9eddb6a7bc93e463c00c4065360d"
+    },
+    {
+      "path": "times/prt/times-2000-2008__NOUN__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 128978,
+      "sha256": "92c6d415f29b596c32331fe6b47fec57bf015711892b8fcf44f301b7c07fe764"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__FacebookAI_xlm-roberta-base__first.png",
+      "size_bytes": 139808,
+      "sha256": "2d028f02f53475c69298aea46b9f288109f82c80de3e8edcdfb8e3edf44dd79e"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__FacebookAI_xlm-roberta-base__last.png",
+      "size_bytes": 127457,
+      "sha256": "b0eed7acf6b0e0f4e681ad43036674a396042d192f1e166c10a7ae058bc42527"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__FacebookAI_xlm-roberta-base__last4.png",
+      "size_bytes": 127660,
+      "sha256": "54cd87ff6aaac26765f9b94eba6cf208abec05d8f60ae785e34e6a16ca08846d"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__FacebookAI_xlm-roberta-large__first.png",
+      "size_bytes": 141306,
+      "sha256": "242ee2d4ffa41d78916efb1cb4ac543f83af75a7fc62584eb67dd51fac22ec7b"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__FacebookAI_xlm-roberta-large__last.png",
+      "size_bytes": 129929,
+      "sha256": "9f41d4aabcfd1aae609f81ee7a9342bfe1617fdc650d7b3c8d1a4a96e043135f"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__FacebookAI_xlm-roberta-large__last4.png",
+      "size_bytes": 128312,
+      "sha256": "420614b1e5e2ad5536aa48689bcdb103767c5f5b09853ab29fd22986df7870e7"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__google-bert_bert-base-uncased__first.png",
+      "size_bytes": 139756,
+      "sha256": "e0c1a899b1bbdf98d83b35de2698bbafd53908c43088e4724510571271b11c79"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__google-bert_bert-base-uncased__last.png",
+      "size_bytes": 129683,
+      "sha256": "4687ceedc4e804a2682de5a216a988f613d02de4b648df31a0c03c8ecea50221"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__google-bert_bert-base-uncased__last4.png",
+      "size_bytes": 129725,
+      "sha256": "a5a3d07e4a5fb49bbd44e234c1f6f5ff03e30a96d878651d1adfbc3fbe2f34f9"
+    },
+    {
+      "path": "times/prt/times-2000-2008__VERB__pierluigic_xl-lexeme__last.png",
+      "size_bytes": 134456,
+      "sha256": "a5e2bb02beecb18bbbfc401cdf0abdf5569a32552e8a2f73dd8757d592b6d6de"
+    }
+  ],
+  "summaries": [
+    {
+      "folder": "ccoha",
+      "metric": "apd",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/ccoha_apd_by_pos_complete_words.tsv",
+      "source_sha256": "cd3e07172829949f81c56e46515db96119c3cc3142d118470d60e3c32cda3ddd",
+      "download": "data/ccoha_apd_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "ccoha",
+      "metric": "prt",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/ccoha_prt_by_pos_complete_words.tsv",
+      "source_sha256": "00f8c11960ee82744b3d06078d911ca97a75ee662fa6b0a437e704a606183b6c",
+      "download": "data/ccoha_prt_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "reddit",
+      "metric": "apd",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/reddit_apd_by_pos_complete_words.tsv",
+      "source_sha256": "36e71c37650bfd8493446ca5f356c14d7162f7c3bf83e5570fe9225b9d508123",
+      "download": "data/reddit_apd_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "reddit",
+      "metric": "prt",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/reddit_prt_by_pos_complete_words.tsv",
+      "source_sha256": "7cbec26d973ea91fbf633274893faba3d49f6b29f014ca73e07593937b3280cc",
+      "download": "data/reddit_prt_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "reddit-2015",
+      "metric": "apd",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/reddit-2015_apd_by_pos_complete_words.tsv",
+      "source_sha256": "37cd5e50458af93d94de6c3cdd05df41ce11e171e8ec6c069ca1cd841c8c6c62",
+      "download": "data/reddit-2015_apd_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "reddit-2015",
+      "metric": "prt",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/reddit-2015_prt_by_pos_complete_words.tsv",
+      "source_sha256": "c6223d57d344103afaedcd18054cc51605e9129a077db24fbadc6560a7458917",
+      "download": "data/reddit-2015_prt_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "reddit-2017",
+      "metric": "apd",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/reddit-2017_apd_by_pos_complete_words.tsv",
+      "source_sha256": "0844945a9438401b87806b258cd43ee7f71ea31e46bbead9249dc42463c52f21",
+      "download": "data/reddit-2017_apd_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "reddit-2017",
+      "metric": "prt",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/reddit-2017_prt_by_pos_complete_words.tsv",
+      "source_sha256": "02775352f0c87a40279714004a11cccc53121597685e926fe5a6cdbd73b12964",
+      "download": "data/reddit-2017_prt_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "times",
+      "metric": "apd",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/times_apd_by_pos_complete_words.tsv",
+      "source_sha256": "0f7303b6e76a1d96d59673533e3bffe703bb437486584e7f5587dec14f74b982",
+      "download": "data/times_apd_by_pos_complete_words.tsv.gz"
+    },
+    {
+      "folder": "times",
+      "metric": "prt",
+      "source": "/nobackup/proj/disk/cik_data/from-alvis/morger/lightbulb-visualizations/data/complete_word_individual_20261118/summaries/standardized/times_prt_by_pos_complete_words.tsv",
+      "source_sha256": "5f334789a6504cb1164a0df907da8ae335036592e26995ad81b44020d3d3eb7b",
+      "download": "data/times_prt_by_pos_complete_words.tsv.gz"
+    }
+  ],
+  "notes": "APD and PRT cosine distance for the labelled embedding variant. Each curve is the across-word mean at individual iteration i. Each corpus/POS/model/layer uses a fixed eligible word set with complete sample-size and iteration coverage through 100. Word sets may differ between embedding variants, models, layers, and corpora; these are not the high/low-sense cohorts used in the other galleries. All available POS and encoder layers are retained; corpus/year labels remain separate. Curves interpolate measured sample sizes; dots mark measurements. Downloadable PRT summaries store cosine similarity; the figures display distance (1 \u2212 similarity)."
+}
