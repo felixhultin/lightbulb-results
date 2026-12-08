@@ -1,0 +1,10 @@
+{
+  "raw": {
+    "figures": 958,
+    "provenance": "provenance.json"
+  },
+  "standardized": {
+    "figures": 848,
+    "provenance": "standardized/provenance.json"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "models": [
+    "FacebookAI_xlm-roberta-base",
+    "FacebookAI_xlm-roberta-large",
+    "google-bert_bert-base-uncased",
+    "pierluigic_xl-lexeme",
+    "llama",
+    "qwen"
+  ],
+  "cohorts": "matched six primary models; supplementary definition cohorts labelled separately",
+  "score_difference": "standardized minus raw within word, then equal-word averaging",
+  "bands": "sample SD of paired within-word differences",
+  "separation": "signed pooled Cohen d, high minus low",
+  "effect_changes": "standardized d minus raw d at n100",
+  "knees": "original kneed S=1.0; max of high and low knees",
+  "metadata": "representation_metadata.tsv"
+}

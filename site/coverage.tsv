@@ -1,0 +1,85 @@
+corpus	pos	pool	model	eligible_words	reason
+ccoha	ADJ	200	all	545	
+ccoha	ADJ	200	llama__legacy_definition_crop	529	
+ccoha	ADJ	200	llama__hidden_state	529	
+ccoha	ADJ	200	llama__definition_fixed_padding	16	Fewer than two words in a sense group
+ccoha	ADJ	200	qwen__definition_fixed_padding	545	
+ccoha	ADV	200	all	219	
+ccoha	ADV	200	llama__legacy_definition_crop	216	
+ccoha	ADV	200	llama__hidden_state	216	
+ccoha	ADV	200	llama__definition_fixed_padding	3	Fewer than two words in a sense group
+ccoha	ADV	200	qwen__definition_fixed_padding	219	
+ccoha	NOUN	200	all	1982	
+ccoha	NOUN	200	llama__legacy_definition_crop	1879	
+ccoha	NOUN	200	llama__hidden_state	1879	
+ccoha	NOUN	200	llama__definition_fixed_padding	103	Fewer than two words in a sense group
+ccoha	NOUN	200	qwen__definition_fixed_padding	1982	
+ccoha	VERB	200	all	776	
+ccoha	VERB	200	llama__legacy_definition_crop	761	
+ccoha	VERB	200	llama__hidden_state	761	
+ccoha	VERB	200	llama__definition_fixed_padding	15	Fewer than two words in a sense group
+ccoha	VERB	200	qwen__definition_fixed_padding	776	
+reddit	ADJ	200	all	280	Fewer than two words in a sense group
+reddit	ADJ	200	llama__definition_fixed_padding	290	Fewer than two words in a sense group
+reddit	ADJ	200	qwen__definition_fixed_padding	290	Fewer than two words in a sense group
+reddit	ADV	200	all	66	Fewer than two words in a sense group
+reddit	ADV	200	llama__definition_fixed_padding	70	Fewer than two words in a sense group
+reddit	ADV	200	qwen__definition_fixed_padding	70	Fewer than two words in a sense group
+reddit	NOUN	200	all	803	Fewer than two words in a sense group
+reddit	NOUN	200	llama__definition_fixed_padding	835	Fewer than two words in a sense group
+reddit	NOUN	200	qwen__definition_fixed_padding	835	Fewer than two words in a sense group
+reddit	VERB	200	all	207	Fewer than two words in a sense group
+reddit	VERB	200	llama__definition_fixed_padding	208	Fewer than two words in a sense group
+reddit	VERB	200	qwen__definition_fixed_padding	208	Fewer than two words in a sense group
+reddit-2015	ADJ	200	all	53	
+reddit-2015	ADJ	200	llama__legacy_definition_crop	495	
+reddit-2015	ADJ	200	llama__hidden_state	495	
+reddit-2015	ADJ	200	qwen__definition_fixed_padding	495	
+reddit-2015	ADV	200	all	16	
+reddit-2015	ADV	200	llama__legacy_definition_crop	213	
+reddit-2015	ADV	200	llama__hidden_state	213	
+reddit-2015	ADV	200	qwen__definition_fixed_padding	213	
+reddit-2015	NOUN	200	all	189	
+reddit-2015	NOUN	200	llama__legacy_definition_crop	1639	
+reddit-2015	NOUN	200	llama__hidden_state	1639	
+reddit-2015	NOUN	200	qwen__definition_fixed_padding	1639	
+reddit-2015	VERB	200	all	66	
+reddit-2015	VERB	200	llama__legacy_definition_crop	716	
+reddit-2015	VERB	200	llama__hidden_state	716	
+reddit-2015	VERB	200	qwen__definition_fixed_padding	716	
+reddit-2017	ADJ	200	all	37	
+reddit-2017	ADJ	200	llama__legacy_definition_crop	499	
+reddit-2017	ADJ	200	llama__hidden_state	499	
+reddit-2017	ADJ	200	qwen__definition_fixed_padding	499	
+reddit-2017	ADV	200	all	18	Fewer than two words in a sense group
+reddit-2017	ADV	200	llama__legacy_definition_crop	213	
+reddit-2017	ADV	200	llama__hidden_state	213	
+reddit-2017	ADV	200	qwen__definition_fixed_padding	213	
+reddit-2017	NOUN	200	all	175	
+reddit-2017	NOUN	200	llama__legacy_definition_crop	1704	
+reddit-2017	NOUN	200	llama__hidden_state	1704	
+reddit-2017	NOUN	200	qwen__definition_fixed_padding	1704	
+reddit-2017	VERB	200	all	41	
+reddit-2017	VERB	200	llama__legacy_definition_crop	727	
+reddit-2017	VERB	200	llama__hidden_state	727	
+reddit-2017	VERB	200	qwen__definition_fixed_padding	727	
+times	ADJ	200	all	673	
+times	ADJ	200	llama__definition_fixed_padding	161	Fewer than two words in a sense group
+times	ADJ	200	llama__legacy_definition_crop	529	
+times	ADJ	200	llama__hidden_state	529	
+times	ADJ	200	qwen__definition_fixed_padding	690	
+times	ADV	200	all	256	
+times	ADV	200	llama__definition_fixed_padding	45	Fewer than two words in a sense group
+times	ADV	200	llama__legacy_definition_crop	216	
+times	ADV	200	llama__hidden_state	216	
+times	ADV	200	qwen__definition_fixed_padding	261	
+times	NOUN	200	all	2118	
+times	NOUN	200	llama__definition_fixed_padding	376	Fewer than two words in a sense group
+times	NOUN	200	llama__legacy_definition_crop	1879	
+times	NOUN	200	llama__hidden_state	1879	
+times	NOUN	200	qwen__definition_fixed_padding	2255	
+times	VERB	200	all	833	
+times	VERB	200	llama__definition_fixed_padding	88	Fewer than two words in a sense group
+times	VERB	200	llama__legacy_definition_crop	761	
+times	VERB	200	llama__hidden_state	761	
+times	VERB	200	qwen__definition_fixed_padding	849	
