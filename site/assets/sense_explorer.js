@@ -109,7 +109,7 @@
     const y = value => top + (limits[1] - value) / (limits[1] - limits[0]) * (height - top - bottom);
     const card = document.createElement('section'); card.className = 'sense-chart';
     const title = `${data.variants[variant] === 'raw' ? 'Raw' : 'Standardized'} · ${config.metric_names[data.metrics[metric]]}`;
-    let svg = `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${escape(title)}"><rect width="${width}" height="${height}" fill="white"/><text x="${width / 2}" y="22" text-anchor="middle" class="chart-title">${escape(title)}</text>`;
+    let svg = `<svg viewBox="0 0 ${width} ${height}" data-axis-zoom="${JSON.stringify([data.n[0],data.n[data.n.length-1],limits[0],limits[1],left,right,top,bottom])}" role="img" aria-label="${escape(title)}"><rect width="${width}" height="${height}" fill="white"/><text x="${width / 2}" y="22" text-anchor="middle" class="chart-title">${escape(title)}</text>`;
     for (let i = 0; i <= 4; i++) {
       const value = limits[0] + (limits[1] - limits[0]) * i / 4;
       svg += `<line x1="${left}" x2="${width-right}" y1="${y(value)}" y2="${y(value)}" class="grid"/><text x="${left-8}" y="${y(value)+4}" text-anchor="end">${escape(Number(value.toPrecision(3)))}</text>`;
@@ -131,8 +131,10 @@
     const graphic = card.querySelector('svg'), hoverLine = card.querySelector('.hover-line'), caption = card.querySelector('.sense-hover');
     graphic.addEventListener('mousemove', event => {
       const rect = graphic.getBoundingClientRect(), position = (event.clientX - rect.left) / rect.width * width;
-      const j = data.n.reduce((best, n, i) => Math.abs(x(n) - position) < Math.abs(x(data.n[best]) - position) ? i : best, 0);
-      hoverLine.setAttribute('x1', x(data.n[j])); hoverLine.setAttribute('x2', x(data.n[j])); hoverLine.setAttribute('visibility', 'visible');
+      const j = graphic.axisZoom ? graphic.axisZoom.nearest(data.n,event) : data.n.reduce((best, n, i) => Math.abs(x(n) - position) < Math.abs(x(data.n[best]) - position) ? i : best, 0);
+      if(j===null){hoverLine.setAttribute('visibility','hidden');caption.textContent='No sampled n in the displayed x range.';return;}
+      const markerX=graphic.axisZoom?graphic.axisZoom.pixelX(data.n[j]):x(data.n[j]);
+      hoverLine.setAttribute('x1', markerX); hoverLine.setAttribute('x2', markerX); hoverLine.setAttribute('visibility', 'visible');
       caption.textContent = `n=${data.n[j]} · ${labels.high}: ${format(high.mean[j])} (SD ${format(high.sd[j])}) · ${labels.low}: ${format(low.mean[j])} (SD ${format(low.sd[j])})`;
     });
     graphic.addEventListener('mouseleave', () => hoverLine.setAttribute('visibility', 'hidden'));

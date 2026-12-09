@@ -203,7 +203,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
   function plot(ns,title,series,limits,showBand){
     const W=600,H=340,L=72,R=18,T=35,B=53,min=ns[0],max=ns[ns.length-1];
     const x=n=>max===min?(L+W-R)/2:L+(n-min)/(max-min)*(W-L-R),y=v=>T+(limits[1]-v)/(limits[1]-limits[0])*(H-T-B);
-    let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}"><text x="300" y="22" text-anchor="middle" font-weight="600">${esc(title)}</text>`;
+    let svg=`<svg viewBox="0 0 ${W} ${H}" data-axis-zoom="${JSON.stringify([min,max,limits[0],limits[1],L,R,T,B])}" role="img" aria-label="${esc(title)}"><text x="300" y="22" text-anchor="middle" font-weight="600">${esc(title)}</text>`;
     for(let k=0;k<=4;k++){const v=limits[0]+(limits[1]-limits[0])*k/4;svg+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#e6ebef"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${Number(v.toPrecision(3))}</text>`;}
     for(const n of [...new Set([min,...[5,10,20,40,60,80,100].filter(n=>n>min&&n<max),max])])svg+=`<text x="${x(n)}" y="${H-B+21}" text-anchor="middle">${n}</text>`;
     svg+=`<path d="M${L},${T}V${H-B}H${W-R}" fill="none" stroke="#456"/><text x="300" y="${H-10}" text-anchor="middle">Usages per sample (n)</text>`;
@@ -213,8 +213,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
       svg+=ns.map((n,j)=>`<circle cx="${x(n)}" cy="${y(s.mean[j])}" r="2" fill="${color}"/>`).join('');
       if(s.knee)svg+=`<circle class="d-knee" data-model="${esc(s.model)}" data-group="${esc(s.group)}" data-n="${s.knee.n}" cx="${x(s.knee.n)}" cy="${y(s.knee.value)}" r="6" fill="white" stroke="${color}" stroke-width="2.5"><title>${esc(s.name)}: knee n=${s.knee.n}, value=${s.knee.value.toPrecision(6)}</title></circle>`;
     });
-    svg+='</svg>';const card=document.createElement('section');card.className='d-chart';card.innerHTML=svg+'<p>Hover for exact values.</p>';
-    card.querySelector('svg').onmousemove=event=>{const r=event.currentTarget.getBoundingClientRect(),position=(event.clientX-r.left)/r.width*W,j=ns.reduce((a,n,i)=>Math.abs(x(n)-position)<Math.abs(x(ns[a])-position)?i:a,0);card.querySelector('p').textContent=`n=${ns[j]} · `+series.map(s=>`${s.name}: ${s.mean[j].toPrecision(5)} (across-word SD ${Number.isFinite(s.sd[j])?s.sd[j].toPrecision(5):'unavailable'})`).join(' · ');};return card;
+    svg+='</svg>';const card=document.createElement('section');card.className='d-chart';card.innerHTML=svg+'<p class="d-chart-hover">Hover for exact values.</p>';
+    card.querySelector('svg').onmousemove=event=>{const r=event.currentTarget.getBoundingClientRect(),position=(event.clientX-r.left)/r.width*W,j=event.currentTarget.axisZoom?event.currentTarget.axisZoom.nearest(ns,event):ns.reduce((a,n,i)=>Math.abs(x(n)-position)<Math.abs(x(ns[a])-position)?i:a,0);if(j===null){card.querySelector('.d-chart-hover').textContent='No sampled n in the displayed x range.';return;}card.querySelector('.d-chart-hover').textContent=`n=${ns[j]} · `+series.map(s=>`${s.name}: ${s.mean[j].toPrecision(5)} (across-word SD ${Number.isFinite(s.sd[j])?s.sd[j].toPrecision(5):'unavailable'})`).join(' · ');};return card;
   }
   function render(){
     clear();const datasets=activeKeys.map(key=>cache.get(key));if(!datasets.length||datasets.some(d=>!d)){status('Loading embedding scores…');return;}

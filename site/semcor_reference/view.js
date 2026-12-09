@@ -44,7 +44,7 @@ $('model-controls').innerHTML=data.models.map((m,i)=>'<label>'+escape(m.name)+'<
 function graph(series,ns,ylabel){
  const finite=series.flatMap(s=>s.values.filter(Number.isFinite));if(!finite.length)return '<p>No estimable values for this selection.</p>';
  const W=630,H=340,L=72,R=20,T=18,B=52;let lo=Math.min(0,...finite),hi=Math.max(0,...finite);if(hi===lo){lo-=.1;hi+=.1;}else{const pad=(hi-lo)*.08;hi+=pad;if(lo<0)lo-=pad;}
- const x=n=>L+(n-ns[0])/(ns[ns.length-1]-ns[0]||1)*(W-L-R),y=v=>T+(hi-v)/(hi-lo)*(H-T-B);let out='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+escape(ylabel)+'"><rect width="100%" height="100%" fill="white"/>';
+ const x=n=>L+(n-ns[0])/(ns[ns.length-1]-ns[0]||1)*(W-L-R),y=v=>T+(hi-v)/(hi-lo)*(H-T-B);let out='<svg viewBox="0 0 '+W+' '+H+'" data-axis-zoom="'+JSON.stringify([ns[0],ns[ns.length-1]===ns[0]?ns[0]+1:ns[ns.length-1],lo,hi,L,R,T,B])+'" role="img" aria-label="'+escape(ylabel)+'"><rect width="100%" height="100%" fill="white"/>';
  for(let t=0;t<=5;t++){const v=lo+(hi-lo)*t/5,yy=y(v);out+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy+'" y2="'+yy+'" stroke="#e1e6e9"/><text x="'+(L-8)+'" y="'+(yy+4)+'" text-anchor="end" font-size="12">'+v.toPrecision(3)+'</text>';}
  for(const n of ns.filter((n,i)=>i===0||i===ns.length-1||n%(ns[ns.length-1]<=10?2:ns[ns.length-1]<=20?5:20)===0)){out+='<text x="'+x(n)+'" y="'+(H-B+22)+'" text-anchor="middle" font-size="12">'+n+'</text>';}
  out+='<text x="'+(W/2)+'" y="'+(H-8)+'" text-anchor="middle" font-size="13">Usages per sample (n)</text><text transform="translate(17 '+(H/2)+') rotate(-90)" text-anchor="middle" font-size="13">'+escape(ylabel)+'</text>';
